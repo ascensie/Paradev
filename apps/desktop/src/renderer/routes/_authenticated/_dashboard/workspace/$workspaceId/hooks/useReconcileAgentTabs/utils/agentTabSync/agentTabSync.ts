@@ -1,3 +1,4 @@
+import { presetForAcpHarness } from "@superset/chat/core";
 import type { WorkspaceState, WorkspaceStore } from "@superset/panes";
 import { getTerminalBackgroundMarkerIdsKey } from "renderer/lib/terminal/terminal-background-intents";
 import type { StoreApi } from "zustand/vanilla";
@@ -47,6 +48,7 @@ interface ReadArgs<T> {
 	stores: WorkspacePaneStores;
 	workspaceId: string;
 	signal: AbortSignal;
+	showChats: boolean;
 	read: () => Promise<T>;
 }
 
@@ -56,7 +58,13 @@ export function createAgentTabSync(): AgentTabSync {
 
 export async function showStoredChats(
 	sync: AgentTabSync,
-	{ stores, workspaceId, signal, read }: ReadArgs<readonly ListedChatSession[]>,
+	{
+		stores,
+		workspaceId,
+		signal,
+		showChats,
+		read,
+	}: ReadArgs<readonly ListedChatSession[]>,
 ): Promise<void> {
 	noteWorkspaceOpened(sync, stores);
 	const chats = await read();
@@ -67,7 +75,10 @@ export async function showStoredChats(
 	}
 	apply(
 		stores,
-		reconcileAgentTabs({ ...baseInput(stores, workspaceId, true), chats }),
+		reconcileAgentTabs({
+			...baseInput(stores, workspaceId, true, showChats),
+			chats,
+		}),
 	);
 	sync.host = {
 		kind: "showedStored",
@@ -77,7 +88,7 @@ export async function showStoredChats(
 
 export async function syncWithHost<Lists extends HostLists>(
 	sync: AgentTabSync,
-	{ stores, workspaceId, signal, read }: ReadArgs<Lists>,
+	{ stores, workspaceId, signal, showChats, read }: ReadArgs<Lists>,
 ): Promise<{ changed: boolean; lists: Lists }> {
 	noteWorkspaceOpened(sync, stores);
 	const lists = await read();
@@ -88,7 +99,7 @@ export async function syncWithHost<Lists extends HostLists>(
 	const stored =
 		sync.host.kind === "showedStored" ? sync.host.sessionIds : null;
 	const result = reconcileAgentTabs({
-		...baseInput(stores, workspaceId, sync.openedEmpty === true),
+		...baseInput(stores, workspaceId, sync.openedEmpty === true, showChats),
 		chats,
 		terminals,
 		...(chats && stored?.size ? { shownFromStoredChats: stored } : {}),
@@ -114,11 +125,12 @@ function baseInput(
 	stores: WorkspacePaneStores,
 	workspaceId: string,
 	openedEmpty: boolean,
+	showChats: boolean,
 ): ReconcileAgentTabsInput {
 	return {
 		main: layoutOf(stores.main),
 		linked: stores.linked.map(layoutOf),
-		presetFor: () => null,
+		presetFor: showChats ? presetForAcpHarness : () => null,
 		hiding: hidingIn(workspaceId),
 		openedEmpty,
 	};

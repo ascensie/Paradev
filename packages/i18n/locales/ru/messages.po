@@ -6521,6 +6521,9 @@ msgstr "Не удалось сохранить Dev"
 msgid "Couldn't save the routine"
 msgstr "Не удалось сохранить рутину"
 
+msgid "Couldn't save your choice. Try again."
+msgstr "Не удалось сохранить выбор. Попробуйте ещё раз."
+
 msgid "Couldn't save. Edit or click away to retry"
 msgstr "Не удалось сохранить. Измените или кликните вне поля, чтобы повторить"
 
@@ -10293,6 +10296,9 @@ msgstr "Как начать?"
 msgid "How do the paid plans work?"
 msgstr "Как работают платные тарифы?"
 
+msgid "How do you want to work?"
+msgstr "Как вы хотите работать?"
+
 msgid "How does pricing work?"
 msgstr "Как устроена цена?"
 
@@ -10352,6 +10358,9 @@ msgstr "Как мы защищаем код"
 
 msgid "How we work"
 msgstr "Как мы работаем"
+
+msgid "How you run agents"
+msgstr "Как вы запускаете агентов"
 
 msgid "How you work"
 msgstr "Как вы работаете"
@@ -23834,6 +23843,9 @@ msgstr "Вы просматриваете версию {version}, только �
 
 msgid "You can attach up to {MAX_ATTACHMENTS} files"
 msgstr "Можно прикрепить не более {MAX_ATTACHMENTS} файлов"
+
+msgid "You can change this later in Settings."
+msgstr "Это можно изменить позже в настройках."
 
 msgid "You can close this tab."
 msgstr "Эту вкладку можно закрыть."

@@ -6521,6 +6521,9 @@ msgstr "Tidak dapat menyimpan Dev"
 msgid "Couldn't save the routine"
 msgstr "Tidak dapat menyimpan rutinitas"
 
+msgid "Couldn't save your choice. Try again."
+msgstr "Pilihan Anda tidak dapat disimpan. Coba lagi."
+
 msgid "Couldn't save. Edit or click away to retry"
 msgstr "Tidak bisa menyimpan. Edit atau klik di luar untuk mencoba lagi"
 
@@ -10293,6 +10296,9 @@ msgstr "Bagaimana cara memulai?"
 msgid "How do the paid plans work?"
 msgstr "Bagaimana cara kerja paket berbayar?"
 
+msgid "How do you want to work?"
+msgstr "Bagaimana Anda ingin bekerja?"
+
 msgid "How does pricing work?"
 msgstr "Bagaimana skema harganya?"
 
@@ -10352,6 +10358,9 @@ msgstr "Cara kami melindungi kode"
 
 msgid "How we work"
 msgstr "Cara kami bekerja"
+
+msgid "How you run agents"
+msgstr "Cara Anda menjalankan agen"
 
 msgid "How you work"
 msgstr "Cara Anda bekerja"
@@ -23834,6 +23843,9 @@ msgstr "Anda melihat versi {version}, hanya-baca"
 
 msgid "You can attach up to {MAX_ATTACHMENTS} files"
 msgstr "Anda dapat melampirkan hingga {MAX_ATTACHMENTS} file"
+
+msgid "You can change this later in Settings."
+msgstr "Anda dapat mengubahnya nanti di Pengaturan."
 
 msgid "You can close this tab."
 msgstr "Anda dapat menutup tab ini."

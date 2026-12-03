@@ -6521,6 +6521,9 @@ msgstr "Dev se nepodařilo uložit"
 msgid "Couldn't save the routine"
 msgstr "Rutinu se nepodařilo uložit"
 
+msgid "Couldn't save your choice. Try again."
+msgstr "Volbu se nepodařilo uložit. Zkuste to znovu."
+
 msgid "Couldn't save. Edit or click away to retry"
 msgstr "Nepodařilo se uložit. Upravte pole nebo klikněte jinam a zkuste to znovu"
 
@@ -10293,6 +10296,9 @@ msgstr "Jak začít?"
 msgid "How do the paid plans work?"
 msgstr "Jak fungují placené tarify?"
 
+msgid "How do you want to work?"
+msgstr "Jak chcete pracovat?"
+
 msgid "How does pricing work?"
 msgstr "Jak funguje cena?"
 
@@ -10352,6 +10358,9 @@ msgstr "Jak chráníme kód"
 
 msgid "How we work"
 msgstr "Jak pracujeme"
+
+msgid "How you run agents"
+msgstr "Jak spouštíte agenty"
 
 msgid "How you work"
 msgstr "Jak pracujete"
@@ -23834,6 +23843,9 @@ msgstr "Prohlížíte si verzi {version}, jen pro čtení"
 
 msgid "You can attach up to {MAX_ATTACHMENTS} files"
 msgstr "Můžete přiložit nejvýše {MAX_ATTACHMENTS} souborů"
+
+msgid "You can change this later in Settings."
+msgstr "Později to můžete změnit v Nastavení."
 
 msgid "You can close this tab."
 msgstr "Tuto kartu můžete zavřít."

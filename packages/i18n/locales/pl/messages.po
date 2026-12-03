@@ -6521,6 +6521,9 @@ msgstr "Nie udało się zapisać Deva"
 msgid "Couldn't save the routine"
 msgstr "Nie udało się zapisać rutyny"
 
+msgid "Couldn't save your choice. Try again."
+msgstr "Nie udało się zapisać wyboru. Spróbuj ponownie."
+
 msgid "Couldn't save. Edit or click away to retry"
 msgstr "Nie udało się zapisać. Edytuj lub kliknij poza polem, aby ponowić"
 
@@ -10293,6 +10296,9 @@ msgstr "Jak zacząć?"
 msgid "How do the paid plans work?"
 msgstr "Jak działają płatne plany?"
 
+msgid "How do you want to work?"
+msgstr "Jak chcesz pracować?"
+
 msgid "How does pricing work?"
 msgstr "Jak działa cennik?"
 
@@ -10352,6 +10358,9 @@ msgstr "Jak chronimy kod"
 
 msgid "How we work"
 msgstr "Jak pracujemy"
+
+msgid "How you run agents"
+msgstr "Jak uruchamiasz agentów"
 
 msgid "How you work"
 msgstr "Jak pracujesz"
@@ -23834,6 +23843,9 @@ msgstr "Przeglądasz wersję {version}, tylko do odczytu"
 
 msgid "You can attach up to {MAX_ATTACHMENTS} files"
 msgstr "Możesz dołączyć maksymalnie {MAX_ATTACHMENTS} plików"
+
+msgid "You can change this later in Settings."
+msgstr "Możesz to później zmienić w Ustawieniach."
 
 msgid "You can close this tab."
 msgstr "Możesz zamknąć tę kartę."

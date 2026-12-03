@@ -11,6 +11,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { openQuickOpen } from "renderer/commandPalette";
 import { useQuickOpenStore } from "renderer/commandPalette/ui/QuickOpen";
 import { useWorkspaceHostTarget } from "renderer/hooks/host-service/useWorkspaceHostUrl";
+import { useAcpChatEnabled } from "renderer/hooks/useAcpChatEnabled";
 import { useParadevShell } from "renderer/hooks/useParadevShell";
 import { useUserPreferences } from "renderer/hooks/useUserPreferences";
 import { useHotkey } from "renderer/hotkeys";
@@ -301,8 +302,16 @@ function WorkspaceContent() {
 		enabled: isRightPaneAreaEnabled && isRightLayoutReady,
 	});
 	const launcher = useTerminalLauncher();
-	const { createNewAgentSession, openAgentChat, focusAgentTerminal } =
-		useAgentSessionLauncher({ workspaceId, store });
+	const {
+		createNewAgentSession,
+		openAgentChat,
+		openNewChat,
+		focusAgentTerminal,
+	} = useAgentSessionLauncher({ workspaceId, store });
+	const chatEnabled = useAcpChatEnabled();
+	const addChatTab = useCallback(() => {
+		void openNewChat();
+	}, [openNewChat]);
 	const {
 		matchedPresets,
 		newTabPresets,
@@ -612,6 +621,7 @@ function WorkspaceContent() {
 		activeAreaRef,
 	});
 	useHotkey("QUICK_OPEN", handleQuickOpen);
+	useHotkey("NEW_CHAT", addChatTab, { enabled: chatEnabled });
 	useHotkey("RUN_WORKSPACE_COMMAND", () => {
 		void workspaceRun.toggleWorkspaceRun();
 	});
@@ -782,6 +792,7 @@ function WorkspaceContent() {
 											<AddTabMenu
 												onAddTerminal={addTerminalTab}
 												runAfterClose={runAfterClose}
+												onAddChat={chatEnabled ? addChatTab : undefined}
 												onAddBrowser={
 													isRightPaneAreaEnabled ? undefined : addBrowserTab
 												}
@@ -848,6 +859,7 @@ function WorkspaceContent() {
 												<WorkspaceEmptyState
 													onOpenBrowser={addBrowserTab}
 													onOpenChanges={openChanges}
+													onOpenChat={chatEnabled ? addChatTab : undefined}
 													onOpenQuickOpen={handleQuickOpen}
 													onOpenTerminal={addTerminalTab}
 												/>
