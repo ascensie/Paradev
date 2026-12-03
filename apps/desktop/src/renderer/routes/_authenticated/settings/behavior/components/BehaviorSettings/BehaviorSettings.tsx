@@ -18,7 +18,6 @@ import {
 	SETTING_ITEM_ID,
 	type SettingItemId,
 } from "../../../utils/settings-search";
-import { AcpChatSetting } from "./components/AcpChatSetting";
 import { AgentSessionPlacementSetting } from "./components/AgentSessionPlacementSetting";
 import { ChatSendModeSetting } from "./components/ChatSendModeSetting";
 import { GithubStarRow } from "./components/GithubStarRow";
@@ -244,7 +243,6 @@ export function BehaviorSettings({ visibleItems }: BehaviorSettingsProps) {
 							{showAgentSessionPlacement && (
 								<AgentSessionPlacementSetting searchQuery={searchQuery} />
 							)}
-							{showAcpChat && <AcpChatSetting />}
 							{showChatSendMode && <ChatSendModeSetting />}
 							{showChangesOpenTarget && (
 								<div className="flex items-center justify-between gap-6 p-4">
