@@ -27,6 +27,7 @@ import {
 	SANDBOX_USER,
 	type SandboxIdentity,
 	sandboxAgentToolsDrive,
+	sandboxTags,
 } from "@superset/shared/sandbox/contract";
 import {
 	APIError,
@@ -200,26 +201,20 @@ export interface SandboxClaim {
 	vcpus: number;
 }
 
-/** Vercel allows 5 tags per sandbox. */
-function sandboxTags(
+function claimTags(
 	kind: typeof SANDBOX_KINDS.workspace | typeof SANDBOX_KINDS.internal,
 	identity: SandboxIdentity,
 ): Record<string, string> {
-	const org = identity.SUPERSET_SANDBOX_ORGANIZATION_ID;
+	const organizationId = identity.SUPERSET_SANDBOX_ORGANIZATION_ID;
 	// An internal box's workspace id is made up for its boot, not a row.
-	if (kind === SANDBOX_KINDS.internal) {
-		return {
-			[SANDBOX_TAG_KEYS.kind]: kind,
-			[SANDBOX_TAG_KEYS.organizationId]: org,
-		};
-	}
-	const user = identity.SUPERSET_SANDBOX_CREATOR_USER_ID;
-	return {
-		[SANDBOX_TAG_KEYS.kind]: kind,
-		[SANDBOX_TAG_KEYS.organizationId]: org,
-		[SANDBOX_TAG_KEYS.workspaceId]: identity.SUPERSET_SANDBOX_WORKSPACE_ID,
-		...(user ? { [SANDBOX_TAG_KEYS.userId]: user } : {}),
-	};
+	if (kind === SANDBOX_KINDS.internal)
+		return sandboxTags({ kind, organizationId });
+	return sandboxTags({
+		kind,
+		organizationId,
+		workspaceId: identity.SUPERSET_SANDBOX_WORKSPACE_ID,
+		userId: identity.SUPERSET_SANDBOX_CREATOR_USER_ID,
+	});
 }
 
 const publishedAgentToolsDrives = new Set<string>();
@@ -442,7 +437,7 @@ export async function provisionSandbox(args: {
 	name: string;
 	environment: SandboxEnvironment;
 	claim: SandboxClaim;
-	kind?: Parameters<typeof sandboxTags>[0];
+	kind?: Parameters<typeof claimTags>[0];
 	/** The workspace's own drive, made if missing and mounted read-write. */
 	workspaceDrive?: string;
 }): Promise<{
@@ -464,7 +459,7 @@ export async function provisionSandbox(args: {
 		// Vercel never expires a snapshot: the retention reaper decides when a box goes.
 		snapshotExpiration: 0,
 		keepLastSnapshots: { count: 1 },
-		tags: sandboxTags(kind, args.claim.identity),
+		tags: claimTags(kind, args.claim.identity),
 	};
 	if (args.workspaceDrive) {
 		await ensureWorkspaceDrive(args.workspaceDrive, args.environment.region);
@@ -1065,11 +1060,11 @@ export async function promoteSandboxToEnvironment(args: {
 		persistent: true,
 		snapshotExpiration: 0,
 		keepLastSnapshots: { count: 1 },
-		tags: {
-			[SANDBOX_TAG_KEYS.kind]: SANDBOX_KINDS.environmentGolden,
-			[SANDBOX_TAG_KEYS.organizationId]: args.organizationId,
-			[SANDBOX_TAG_KEYS.environmentId]: args.environmentId,
-		},
+		tags: sandboxTags({
+			kind: SANDBOX_KINDS.environmentGolden,
+			organizationId: args.organizationId,
+			environmentId: args.environmentId,
+		}),
 	});
 	await stripWorkspaceIdentity(golden);
 	const created = golden.currentSnapshotId;
@@ -1147,12 +1142,12 @@ export async function createBuildBox(args: {
 		persistent: true,
 		snapshotExpiration: 0,
 		keepLastSnapshots: { count: 1 },
-		tags: {
-			[SANDBOX_TAG_KEYS.kind]: SANDBOX_KINDS.environmentBuild,
-			[SANDBOX_TAG_KEYS.organizationId]: args.organizationId,
-			[SANDBOX_TAG_KEYS.environmentId]: args.environmentId,
-			[SANDBOX_TAG_KEYS.buildId]: args.buildId,
-		},
+		tags: sandboxTags({
+			kind: SANDBOX_KINDS.environmentBuild,
+			organizationId: args.organizationId,
+			environmentId: args.environmentId,
+			buildId: args.buildId,
+		}),
 		resources: { vcpus: GOLDEN_BOX_VCPUS },
 	};
 	if (await getSandbox(args.name)) return;
