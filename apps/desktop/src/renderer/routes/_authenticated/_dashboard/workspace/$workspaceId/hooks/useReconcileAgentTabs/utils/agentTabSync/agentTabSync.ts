@@ -1,4 +1,3 @@
-import { presetForAcpHarness } from "@superset/chat/core";
 import type { WorkspaceState, WorkspaceStore } from "@superset/panes";
 import { getTerminalBackgroundMarkerIdsKey } from "renderer/lib/terminal/terminal-background-intents";
 import type { StoreApi } from "zustand/vanilla";
@@ -119,7 +118,7 @@ function baseInput(
 	return {
 		main: layoutOf(stores.main),
 		linked: stores.linked.map(layoutOf),
-		presetFor: presetForAcpHarness,
+		presetFor: () => null,
 		hiding: hidingIn(workspaceId),
 		openedEmpty,
 	};
