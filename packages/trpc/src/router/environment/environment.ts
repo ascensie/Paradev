@@ -641,6 +641,7 @@ export const environmentRouter = {
 				sourceSandbox: workspace.providerSandboxId,
 				goldenName,
 				organizationId: workspace.organizationId,
+				environmentId,
 			});
 			const { stopped } = golden;
 			const restart = async () => {

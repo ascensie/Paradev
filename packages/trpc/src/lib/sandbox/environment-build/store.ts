@@ -107,12 +107,24 @@ export async function recordBuildCommit(
 		.where(eq(environmentBuilds.id, buildId));
 }
 
+/** Written before the box is created, so a build whose create fails still names it. */
+export async function recordBuildSandbox(
+	buildId: string,
+	sandboxName: string,
+): Promise<void> {
+	await db
+		.update(environmentBuilds)
+		.set({ sandboxName })
+		.where(eq(environmentBuilds.id, buildId));
+}
+
 /** The release's running build of an environment image; the one-running-build index refuses a second. */
 export async function startImageBuild(args: {
 	environmentId: string;
 	organizationId: string;
 	repositoryId: string;
 	commitSha: string;
+	golden: string;
 }): Promise<string> {
 	const [row] = await db
 		.insert(environmentBuilds)
@@ -124,6 +136,7 @@ export async function startImageBuild(args: {
 			repositoryIds: [args.repositoryId],
 			primaryRepositoryId: args.repositoryId,
 			commitSha: args.commitSha,
+			sandboxName: args.golden,
 		})
 		.returning({ id: environmentBuilds.id });
 	if (!row) throw new Error("Could not record the build");

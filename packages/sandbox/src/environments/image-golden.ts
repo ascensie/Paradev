@@ -5,7 +5,10 @@
  * layer. These goldens keep 3 apart from the environment's own.
  */
 import { SANDBOX_IMAGE_NAME } from "@superset/shared/constants";
-import { SANDBOX_PATHS } from "@superset/shared/sandbox/contract";
+import {
+	SANDBOX_KINDS,
+	SANDBOX_PATHS,
+} from "@superset/shared/sandbox/contract";
 import { pruneGoldens } from "@superset/trpc/lib/sandbox/environment-build/prune";
 import {
 	failBuild,
@@ -56,7 +59,7 @@ export async function createImageGolden(args: {
 		try {
 			await provisionSandbox({
 				name: args.name,
-				kind: "environment",
+				kind: SANDBOX_KINDS.internal,
 				environment,
 				claim: args.claim,
 			});
