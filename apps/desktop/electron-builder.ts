@@ -67,8 +67,8 @@ const config: Configuration = {
 	// Generate latest-mac.yml for auto-update (workflow handles actual upload)
 	publish: {
 		provider: "github",
-		owner: "paradevai",
-		repo: "paradev",
+		owner: "ascensie",
+		repo: "Paradev",
 	},
 
 	// Directories
