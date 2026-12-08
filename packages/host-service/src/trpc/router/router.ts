@@ -20,6 +20,7 @@ import { portsRouter } from "./ports";
 import { projectRouter } from "./project";
 import { pullRequestsRouter } from "./pull-requests";
 import { sandboxRouter } from "./sandbox";
+import { sessionQuestionsRouter } from "./session-questions";
 import { sessionStatusRouter } from "./session-status";
 import { sessionsRouter } from "./sessions";
 import { settingsRouter } from "./settings";
@@ -39,6 +40,7 @@ export const appRouter = router({
 	agentJobs: agentJobsRouter,
 	sessions: sessionsRouter,
 	sessionStatus: sessionStatusRouter,
+	sessionQuestions: sessionQuestionsRouter,
 	agentTooling: agentToolingRouter,
 	attachments: attachmentsRouter,
 	browser: browserRouter,
