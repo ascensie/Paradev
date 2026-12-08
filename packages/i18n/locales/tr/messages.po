@@ -3753,6 +3753,10 @@ msgstr "Blog"
 msgid "Blue"
 msgstr "Mavi"
 
+msgctxt "tab color"
+msgid "Blue"
+msgstr "Mavi"
+
 msgid "Blue/Yellow (Tritanopia)"
 msgstr "Mavi/Sarı (Tritanopi)"
 
@@ -4588,6 +4592,9 @@ msgstr "Bir MCP sunucusu seçin"
 
 msgid "Choose app"
 msgstr "Uygulama seç"
+
+msgid "Choose emoji…"
+msgstr "Emoji seç…"
 
 msgid "Choose how the Changes view opens from the top bar"
 msgstr "Değişiklikler görünümünün üst çubuktan nasıl açılacağını seçin"
@@ -10034,6 +10041,10 @@ msgstr "Gri Tonlama"
 msgid "Green"
 msgstr "Yeşil"
 
+msgctxt "tab color"
+msgid "Green"
+msgstr "Yeşil"
+
 msgid "Green/Red (Deuteranopia)"
 msgstr "Yeşil/Kırmızı (Döteranopi)"
 
@@ -14995,6 +15006,10 @@ msgstr "veya .env içeriğini Anahtar alanına yapıştırın"
 msgid "Orange"
 msgstr "Turuncu"
 
+msgctxt "tab color"
+msgid "Orange"
+msgstr "Turuncu"
+
 msgid "Orca details are from its public docs and repository. See the <0>full comparison</0>."
 msgstr "Orca bilgileri herkese açık belgelerinden ve deposundan alınmıştır. <0>Tam karşılaştırmaya</0> bakın."
 
@@ -15788,6 +15803,10 @@ msgstr "Seçili çalışma alanlarını sabitle"
 msgid "Pink"
 msgstr "Pembe"
 
+msgctxt "tab color"
+msgid "Pink"
+msgstr "Pembe"
+
 msgid "Pinned"
 msgstr "Sabitlenmiş"
 
@@ -16442,6 +16461,10 @@ msgstr "Paradev'den yapılan pull request'ler, yorumlar ve push'lar artık sizin
 msgid "Purple"
 msgstr "Mor"
 
+msgctxt "tab color"
+msgid "Purple"
+msgstr "Mor"
+
 msgid "Push"
 msgstr "Push"
 
@@ -16910,6 +16933,10 @@ msgstr "Kaydediliyor"
 msgid "Red"
 msgstr "Kırmızı"
 
+msgctxt "tab color"
+msgid "Red"
+msgstr "Kırmızı"
+
 msgid "Red/Green (Protanopia)"
 msgstr "Kırmızı/Yeşil (Protanopi)"
 
@@ -17104,6 +17131,9 @@ msgstr "#{prNumber} birleştirme kuyruğundan çıkarılsın mı?"
 
 msgid "Remove attachment"
 msgstr "Eki kaldır"
+
+msgid "Remove emoji"
+msgstr "Emojiyi kaldır"
 
 msgid "Remove filter"
 msgstr "Filtreyi kaldır"
@@ -20771,6 +20801,10 @@ msgstr "Vergi kimliği"
 msgid "Teal"
 msgstr "Deniz yeşili"
 
+msgctxt "tab color"
+msgid "Teal"
+msgstr "Deniz yeşili"
+
 msgid "team"
 msgstr "takım"
 
@@ -23969,6 +24003,10 @@ msgstr "Y Combinator dönemi"
 msgid "Yearly"
 msgstr "Yıllık"
 
+msgid "Yellow"
+msgstr "Sarı"
+
+msgctxt "tab color"
 msgid "Yellow"
 msgstr "Sarı"
 

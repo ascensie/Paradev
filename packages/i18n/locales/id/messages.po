@@ -3753,6 +3753,10 @@ msgstr "Blog"
 msgid "Blue"
 msgstr "Biru"
 
+msgctxt "tab color"
+msgid "Blue"
+msgstr "Biru"
+
 msgid "Blue/Yellow (Tritanopia)"
 msgstr "Biru/Kuning (Tritanopia)"
 
@@ -4588,6 +4592,9 @@ msgstr "Pilih server MCP"
 
 msgid "Choose app"
 msgstr "Pilih aplikasi"
+
+msgid "Choose emoji…"
+msgstr "Pilih emoji…"
 
 msgid "Choose how the Changes view opens from the top bar"
 msgstr "Pilih cara membuka tampilan perubahan dari bilah atas"
@@ -10034,6 +10041,10 @@ msgstr "Skala abu-abu"
 msgid "Green"
 msgstr "Hijau"
 
+msgctxt "tab color"
+msgid "Green"
+msgstr "Hijau"
+
 msgid "Green/Red (Deuteranopia)"
 msgstr "Hijau/Merah (Deuteranopia)"
 
@@ -14995,6 +15006,10 @@ msgstr "atau tempel isi .env di kolom Kunci"
 msgid "Orange"
 msgstr "Oranye"
 
+msgctxt "tab color"
+msgid "Orange"
+msgstr "Oranye"
+
 msgid "Orca details are from its public docs and repository. See the <0>full comparison</0>."
 msgstr "Detail Orca diambil dari dokumentasi publik dan repositorinya. Lihat <0>perbandingan lengkap</0>."
 
@@ -15788,6 +15803,10 @@ msgstr "Sematkan workspace yang dipilih"
 msgid "Pink"
 msgstr "Merah muda"
 
+msgctxt "tab color"
+msgid "Pink"
+msgstr "Merah muda"
+
 msgid "Pinned"
 msgstr "Tersemat"
 
@@ -16442,6 +16461,10 @@ msgstr "Pull request, komentar, dan push dari Paradev tidak lagi dibuat atas nam
 msgid "Purple"
 msgstr "Ungu"
 
+msgctxt "tab color"
+msgid "Purple"
+msgstr "Ungu"
+
 msgid "Push"
 msgstr "Push"
 
@@ -16910,6 +16933,10 @@ msgstr "Merekam"
 msgid "Red"
 msgstr "Merah"
 
+msgctxt "tab color"
+msgid "Red"
+msgstr "Merah"
+
 msgid "Red/Green (Protanopia)"
 msgstr "Merah/Hijau (Protanopia)"
 
@@ -17104,6 +17131,9 @@ msgstr "Hapus #{prNumber} dari antrean merge?"
 
 msgid "Remove attachment"
 msgstr "Hapus lampiran"
+
+msgid "Remove emoji"
+msgstr "Hapus emoji"
 
 msgid "Remove filter"
 msgstr "Hapus filter"
@@ -20771,6 +20801,10 @@ msgstr "Tax ID"
 msgid "Teal"
 msgstr "Tosca"
 
+msgctxt "tab color"
+msgid "Teal"
+msgstr "Tosca"
+
 msgid "team"
 msgstr "tim"
 
@@ -23969,6 +24003,10 @@ msgstr "Angkatan Y Combinator"
 msgid "Yearly"
 msgstr "Tahunan"
 
+msgid "Yellow"
+msgstr "Kuning"
+
+msgctxt "tab color"
 msgid "Yellow"
 msgstr "Kuning"
 
