@@ -20,6 +20,7 @@ import {
 	GitPullRequest,
 	GitPullRequestArrow,
 	Globe,
+	LayoutList,
 	MessageSquare,
 	Monitor,
 	Plus,
@@ -122,6 +123,7 @@ import { PendingCloudLaunchPane } from "./components/PendingCloudLaunchPane";
 import { PullRequestPane } from "./components/PullRequestPane";
 import { PullRequestPaneHeaderExtras } from "./components/PullRequestPane/components/PullRequestPaneHeaderExtras";
 import { ReviewPane } from "./components/ReviewPane";
+import { SessionsPane } from "./components/SessionsPane";
 import { SubagentPane } from "./components/SubagentPane";
 import { TerminalPaneHeaderExtras } from "./components/TerminalPane/components/TerminalPaneHeaderExtras";
 import { TerminalPaneIcon } from "./components/TerminalPane/components/TerminalPaneIcon";
@@ -876,6 +878,11 @@ export function usePaneRegistry({
 							onSearch={onSearch}
 						/>
 					),
+				},
+				sessions: {
+					getIcon: () => <LayoutList className="size-3.5" />,
+					getTitle: () => t({ message: "Sessions" }),
+					renderPane: () => <SessionsPane workspaceId={workspaceId} />,
 				},
 				"changes-list": {
 					getIcon: () => <Files className="size-3.5" />,
