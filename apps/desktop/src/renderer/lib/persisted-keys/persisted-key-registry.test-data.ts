@@ -99,6 +99,10 @@ export const PERSISTED_KEY_REGISTRY: ReadonlyArray<
 		["rail-pins"],
 	],
 	[
+		"src/renderer/components/EmojiPicker/hooks/useSkinTone/useSkinTone.ts",
+		["emoji-skin-tone"],
+	],
+	[
 		"src/renderer/stores/sidebar-sections-collapse.ts",
 		["sidebar-workspaces-collapse"],
 	],
