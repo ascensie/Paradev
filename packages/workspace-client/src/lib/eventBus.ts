@@ -26,7 +26,8 @@ type EventType =
 	| "project:changed"
 	| "tag-folders:changed"
 	| "page-watch:changed"
-	| "chat:sessions-changed";
+	| "chat:sessions-changed"
+	| "questions:changed";
 
 interface FsEventsPayload {
 	events: FsWatchEvent[];
@@ -122,6 +123,10 @@ export interface ChatSessionsChangedPayload {
 	occurredAt: number;
 }
 
+export interface QuestionsChangedPayload {
+	occurredAt: number;
+}
+
 type TagFoldersChangedMessage = Extract<
 	ServerMessage,
 	{ type: "tag-folders:changed" }
@@ -177,7 +182,12 @@ type EventListener<T extends EventType> = T extends "fs:events"
 															workspaceId: string,
 															payload: ChatSessionsChangedPayload,
 														) => void
-													: never;
+													: T extends "questions:changed"
+														? (
+																workspaceId: string,
+																payload: QuestionsChangedPayload,
+															) => void
+														: never;
 
 interface ListenerEntry {
 	type: EventType;
@@ -364,7 +374,8 @@ function handleMessage(state: ConnectionState, data: unknown): void {
 			message.type === "workspace:create-settled" ||
 			message.type === "workspace:naming-failed" ||
 			message.type === "page-watch:changed" ||
-			message.type === "chat:sessions-changed"
+			message.type === "chat:sessions-changed" ||
+			message.type === "questions:changed"
 				? message.workspaceId
 				: message.type === "project:changed"
 					? message.projectId
@@ -445,6 +456,11 @@ function handleMessage(state: ConnectionState, data: unknown): void {
 			});
 		} else if (message.type === "chat:sessions-changed") {
 			(entry.callback as EventListener<"chat:sessions-changed">)(
+				message.workspaceId,
+				{ occurredAt: message.occurredAt },
+			);
+		} else if (message.type === "questions:changed") {
+			(entry.callback as EventListener<"questions:changed">)(
 				message.workspaceId,
 				{ occurredAt: message.occurredAt },
 			);

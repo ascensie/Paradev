@@ -20,6 +20,7 @@ import { NavigationControls } from "../NavigationControls";
 import { NAVIGATION_RAIL_WIDTH } from "../NavigationRail";
 import { OfflineBadge } from "../OfflineBadge";
 import { PortsDropdown } from "../PortsDropdown";
+import { QuestionsBell } from "../QuestionsBell";
 import { SidebarToggle } from "../SidebarToggle";
 import {
 	WINDOW_CONTROLS_INSET_WIDTH,
@@ -131,6 +132,7 @@ export function TitleBar() {
 							<SidebarToggle />
 							{isListPanelCollapsed && <WorkspaceSwitcherButton />}
 							{isListPanelCollapsed && <NewWorkspaceButton />}
+							<QuestionsBell />
 							<PortsDropdown align="start" />
 							<OfflineBadge />
 						</ZoomStable>
