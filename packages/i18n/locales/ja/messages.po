@@ -558,6 +558,10 @@ msgstr "{0} はこの組織のタスクですでに使われています。"
 msgid "{0} is building self-improving software. It starts with giving engineers the best tools that adapt to their needs over time. We're 3 ex-YC CTOs building a tool that we love."
 msgstr "{0}は自己改善するソフトウェアを作っています。その第一歩は、時間とともにニーズに適応していく最高のツールをエンジニアに届けることです。私たちはYC出身の元CTO3人で、自分たちが気に入って使えるツールを作っています。"
 
+#. placeholder {0}: model.plan.title
+msgid "{0} is marked as done"
+msgstr "{0} を完了にしました"
+
 #. placeholder {0}: params?.repoFullName
 msgid "{0} is not a repository the GitHub App is installed on"
 msgstr "{0} は GitHub App がインストールされているリポジトリではありません"
@@ -2092,6 +2096,10 @@ msgstr "トークン単位で課金される別プロファイルです。キー
 
 msgid "A separate profile that shares your skills, plugins, MCP servers, and settings."
 msgstr "スキル、プラグイン、MCPサーバー、設定を共有する別プロファイルです。"
+
+#. placeholder {0}: target.name
+msgid "A session starts in {0}"
+msgstr "{0} でセッションを開始します"
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "タスクキーは英字で始まる 1〜5 文字の英数字です。"
@@ -9601,6 +9609,9 @@ msgstr "このページでは検索を使用できません"
 msgid "Finder"
 msgstr "Finder"
 
+msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
+msgstr "計画 {title}（{key}）を仕上げてください。未完了のフェーズのセッションを開始または再開し、チェックをすべて成功させ、ブランチを dev にマージしてください。"
+
 msgid "Finish review"
 msgstr "レビューを完了"
 
@@ -12378,6 +12389,9 @@ msgstr "長めのホバーでショートカットだけを出すtooltip。そ�
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "開発サーバーなど、実行し続けるコマンドです。各ワークスペースは起動時にデフォルトのターミナルを開きます。"
 
+msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
+msgstr "計画 {title}（{key}）を確認してください。何を待っていますか？進めてください。Tim には本人がやるべきことだけを伝えてください。"
+
 #. placeholder {0}: row.name
 #. placeholder {1}: row.branch
 #. placeholder {2}: activity.needs
@@ -14169,6 +14183,9 @@ msgstr "バージョンはまだありません"
 
 msgid "No versions yet."
 msgstr "バージョンはまだありません。"
+
+msgid "No voorman and no workspace for this plan"
+msgstr "この計画には voorman もワークスペースもありません"
 
 msgid "no word"
 msgstr "応答なし"
@@ -16212,6 +16229,9 @@ msgstr "プラン"
 msgctxt "Name of an agent chat view in the app mockup"
 msgid "Plan"
 msgstr "計画"
+
+msgid "Plan {title} ({key}) is done. Check that workspace {workspace} is in dev and clean, then clean it up with your usual five checks. If one fails, tell Tim why."
+msgstr "計画 {title}（{key}）は完了しました。ワークスペース {workspace} が dev に入っていてクリーンであることを確認し、いつもの 5 つのチェックで片付けてください。どれかが失敗したら、その理由を Tim に伝えてください。"
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "計画とステップはエージェントが保持するステータスファイルから、チェックはテストサーバーのスクリプトから、ワークツリーはgitから取得します。"
@@ -22642,6 +22662,9 @@ msgstr "チケットから本番まで中央値1日未満"
 
 msgid "Tier"
 msgstr "ティア"
+
+msgid "Tim marked plan {title} ({key}) as done. Set plan.md and every phase to completed, and close its task."
+msgstr "Tim が計画 {title}（{key}）を完了にしました。plan.md とすべてのフェーズを completed にし、そのタスクを閉じてください。"
 
 msgid "Time"
 msgstr "時間"

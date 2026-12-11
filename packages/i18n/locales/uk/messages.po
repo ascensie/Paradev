@@ -552,6 +552,10 @@ msgstr "{0} уже використовується для завдань у ц�
 msgid "{0} is building self-improving software. It starts with giving engineers the best tools that adapt to their needs over time. We're 3 ex-YC CTOs building a tool that we love."
 msgstr "{0} створює програмне забезпечення, що самовдосконалюється. Усе починається з того, щоб дати інженерам найкращі інструменти, які з часом підлаштовуються під їхні потреби. Нас троє, ми колишні CTO з YC і створюємо інструмент, який самі любимо."
 
+#. placeholder {0}: model.plan.title
+msgid "{0} is marked as done"
+msgstr "{0} позначено як готовий"
+
 #. placeholder {0}: params?.repoFullName
 msgid "{0} is not a repository the GitHub App is installed on"
 msgstr "GitHub App не встановлено в репозиторії {0}"
@@ -2086,6 +2090,10 @@ msgstr "Окремий профіль з оплатою за токени. Кл�
 
 msgid "A separate profile that shares your skills, plugins, MCP servers, and settings."
 msgstr "Окремий профіль, який використовує ваші навички, плагіни, MCP-сервери й налаштування."
+
+#. placeholder {0}: target.name
+msgid "A session starts in {0}"
+msgstr "У {0} запускається сесія"
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Ключ завдань містить від 1 до 5 літер або цифр і починається з літери."
@@ -9595,6 +9603,9 @@ msgstr "Пошук недоступний для цієї сторінки"
 msgid "Finder"
 msgstr "Finder"
 
+msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
+msgstr "Заверши план {title} ({key}): запусти або віднови сесію для відкритих фаз, доведи перевірки до зеленого і злий гілку в dev."
+
 msgid "Finish review"
 msgstr "Завершити рев'ю"
 
@@ -12372,6 +12383,9 @@ msgstr "Підказка лише з комбінацією клавіш піс�
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Довготривалі команди, як-от dev-сервер. Кожен робочий простір під час запуску відкриває термінал за замовчуванням."
 
+msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
+msgstr "Подивись на план {title} ({key}). На що він чекає? Зрушь його з місця і скажи Тіму лише те, що він має зробити сам."
+
 #. placeholder {0}: row.name
 #. placeholder {1}: row.branch
 #. placeholder {2}: activity.needs
@@ -14163,6 +14177,9 @@ msgstr "Версій ще немає"
 
 msgid "No versions yet."
 msgstr "Версій ще немає."
+
+msgid "No voorman and no workspace for this plan"
+msgstr "Для цього плану немає ні voorman, ні робочого простору"
 
 msgid "no word"
 msgstr "немає вістей"
@@ -16206,6 +16223,9 @@ msgstr "Тариф"
 msgctxt "Name of an agent chat view in the app mockup"
 msgid "Plan"
 msgstr "План"
+
+msgid "Plan {title} ({key}) is done. Check that workspace {workspace} is in dev and clean, then clean it up with your usual five checks. If one fails, tell Tim why."
+msgstr "План {title} ({key}) готовий. Перевір, що робочий простір {workspace} уже в dev і чистий, потім прибери його зі своїми звичними п’ятьма перевірками. Якщо одна не проходить, скажи Тіму чому."
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "План і крок беруться з файлу статусу, який веде агент, перевірки зі скриптів тестового сервера, worktree з git."
@@ -22636,6 +22656,9 @@ msgstr "Від тікета до продакшену менше ніж за д�
 
 msgid "Tier"
 msgstr "Рівень"
+
+msgid "Tim marked plan {title} ({key}) as done. Set plan.md and every phase to completed, and close its task."
+msgstr "Тім позначив план {title} ({key}) як готовий. Постав plan.md і кожній фазі статус completed і закрий його завдання."
 
 msgid "Time"
 msgstr "Час"

@@ -558,6 +558,10 @@ msgstr "{0} se v této organizaci pro úkoly už používá."
 msgid "{0} is building self-improving software. It starts with giving engineers the best tools that adapt to their needs over time. We're 3 ex-YC CTOs building a tool that we love."
 msgstr "{0} staví software, který se sám zlepšuje. Začíná to tím, že dá inženýrům nejlepší nástroje, které se časem přizpůsobí jejich potřebám. Jsme tři bývalí CTO z YC a stavíme nástroj, který sami milujeme."
 
+#. placeholder {0}: model.plan.title
+msgid "{0} is marked as done"
+msgstr "{0} je označen jako hotový"
+
 #. placeholder {0}: params?.repoFullName
 msgid "{0} is not a repository the GitHub App is installed on"
 msgstr "{0} není repozitář, ve kterém je nainstalována aplikace GitHub App"
@@ -2092,6 +2096,10 @@ msgstr "Samostatný profil účtovaný za tokeny. Klíč zůstává v CLI {0}."
 
 msgid "A separate profile that shares your skills, plugins, MCP servers, and settings."
 msgstr "Samostatný profil, který sdílí vaše skills, pluginy, MCP servery i nastavení."
+
+#. placeholder {0}: target.name
+msgid "A session starts in {0}"
+msgstr "V {0} se spouští relace"
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Klíč úkolů má 1 až 5 písmen nebo číslic a začíná písmenem."
@@ -9601,6 +9609,9 @@ msgstr "Hledání není pro tuto stránku k dispozici"
 msgid "Finder"
 msgstr "Finder"
 
+msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
+msgstr "Dokonči plán {title} ({key}): spusť nebo obnov relaci pro otevřené fáze, dostaň kontroly do zelena a slouč větev do dev."
+
 msgid "Finish review"
 msgstr "Dokončit revizi"
 
@@ -12378,6 +12389,9 @@ msgstr "Tooltip jen se zkratkou při dlouhém najetí; jeho styl čipu je nyní 
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Dlouho běžící příkazy, například vývojový server. Každý pracovní prostor při spuštění otevře výchozí terminál."
 
+msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
+msgstr "Podívej se na plán {title} ({key}). Na co čeká? Rozhýbej ho a Timovi řekni jen to, co musí udělat sám."
+
 #. placeholder {0}: row.name
 #. placeholder {1}: row.branch
 #. placeholder {2}: activity.needs
@@ -14169,6 +14183,9 @@ msgstr "Zatím žádné verze"
 
 msgid "No versions yet."
 msgstr "Zatím žádné verze."
+
+msgid "No voorman and no workspace for this plan"
+msgstr "Tento plán nemá voormana ani pracovní prostor"
 
 msgid "no word"
 msgstr "bez zprávy"
@@ -16212,6 +16229,9 @@ msgstr "Tarif"
 msgctxt "Name of an agent chat view in the app mockup"
 msgid "Plan"
 msgstr "Plán"
+
+msgid "Plan {title} ({key}) is done. Check that workspace {workspace} is in dev and clean, then clean it up with your usual five checks. If one fails, tell Tim why."
+msgstr "Plán {title} ({key}) je hotový. Ověř, že pracovní prostor {workspace} je v dev a čistý, a pak ho ukliď se svými obvyklými pěti kontrolami. Když jedna selže, řekni Timovi proč."
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "Plán a krok pocházejí ze stavového souboru, který agent vede, kontroly ze skriptů testovacího serveru a worktree z gitu."
@@ -22642,6 +22662,9 @@ msgstr "Od ticketu do produkce pod jeden den, medián"
 
 msgid "Tier"
 msgstr "Tarif"
+
+msgid "Tim marked plan {title} ({key}) as done. Set plan.md and every phase to completed, and close its task."
+msgstr "Tim označil plán {title} ({key}) jako hotový. Nastav plan.md a každou fázi na completed a uzavři jeho úkol."
 
 msgid "Time"
 msgstr "Čas"

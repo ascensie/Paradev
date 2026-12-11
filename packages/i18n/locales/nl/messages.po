@@ -558,6 +558,10 @@ msgstr "{0} wordt al gebruikt voor taken in deze organisatie."
 msgid "{0} is building self-improving software. It starts with giving engineers the best tools that adapt to their needs over time. We're 3 ex-YC CTOs building a tool that we love."
 msgstr "{0} bouwt zelfverbeterende software. Dat begint met engineers de beste tools geven, die met hun behoeften meegroeien. We zijn 3 ex-YC-CTO's die een tool bouwen waar we zelf dol op zijn."
 
+#. placeholder {0}: model.plan.title
+msgid "{0} is marked as done"
+msgstr "{0} staat op afgerond"
+
 #. placeholder {0}: params?.repoFullName
 msgid "{0} is not a repository the GitHub App is installed on"
 msgstr "{0} is geen repository waarop de GitHub App is geïnstalleerd"
@@ -2092,6 +2096,10 @@ msgstr "Een apart profiel dat per token wordt afgerekend. De sleutel blijft in d
 
 msgid "A separate profile that shares your skills, plugins, MCP servers, and settings."
 msgstr "Een apart profiel dat je skills, plugins, MCP-servers en instellingen deelt."
+
+#. placeholder {0}: target.name
+msgid "A session starts in {0}"
+msgstr "Er start een sessie in {0}"
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Een taaksleutel bestaat uit 1 tot 5 letters of cijfers en begint met een letter."
@@ -9601,6 +9609,9 @@ msgstr "Zoeken is niet beschikbaar voor deze pagina"
 msgid "Finder"
 msgstr "Finder"
 
+msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
+msgstr "Maak plan {title} ({key}) af: start of hervat een sessie voor de open fasen, maak de controles groen en merge de tak in dev."
+
 msgid "Finish review"
 msgstr "Review afronden"
 
@@ -12378,6 +12389,9 @@ msgstr "Tooltip met alleen de sneltoets bij lang hoveren; de chipstijl is nu de 
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Langlopende commando's, zoals een devserver. Elke werkruimte opent bij het starten de standaardterminal."
 
+msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
+msgstr "Kijk naar plan {title} ({key}). Waar wacht het op? Zet het in beweging, en zeg Tim alleen wat hij zelf moet doen."
+
 #. placeholder {0}: row.name
 #. placeholder {1}: row.branch
 #. placeholder {2}: activity.needs
@@ -14169,6 +14183,9 @@ msgstr "Nog geen versies"
 
 msgid "No versions yet."
 msgstr "Nog geen versies."
+
+msgid "No voorman and no workspace for this plan"
+msgstr "Geen voorman en geen werkruimte voor dit plan"
 
 msgid "no word"
 msgstr "geen bericht"
@@ -16212,6 +16229,9 @@ msgstr "Plan"
 msgctxt "Name of an agent chat view in the app mockup"
 msgid "Plan"
 msgstr "Plan"
+
+msgid "Plan {title} ({key}) is done. Check that workspace {workspace} is in dev and clean, then clean it up with your usual five checks. If one fails, tell Tim why."
+msgstr "Plan {title} ({key}) is af. Controleer dat werkruimte {workspace} in dev zit en schoon is, en ruim hem dan op met je gebruikelijke vijf controles. Faalt er één, zeg Tim dan waarom."
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "Plan en stap komen uit het statusbestand dat de agent bijhoudt, controles uit de scripts van de testserver, de werkmap uit git."
@@ -22642,6 +22662,9 @@ msgstr "Ticket tot productie onder één dag, mediaan"
 
 msgid "Tier"
 msgstr "Tier"
+
+msgid "Tim marked plan {title} ({key}) as done. Set plan.md and every phase to completed, and close its task."
+msgstr "Tim zette plan {title} ({key}) op afgerond. Zet plan.md en elke fase op completed, en sluit de taak."
 
 msgid "Time"
 msgstr "Tijd"

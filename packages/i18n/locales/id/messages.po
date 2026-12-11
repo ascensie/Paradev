@@ -558,6 +558,10 @@ msgstr "{0} sudah digunakan untuk tugas di organisasi ini."
 msgid "{0} is building self-improving software. It starts with giving engineers the best tools that adapt to their needs over time. We're 3 ex-YC CTOs building a tool that we love."
 msgstr "{0} sedang membangun perangkat lunak yang memperbaiki dirinya sendiri. Dimulai dengan memberi engineer alat terbaik yang menyesuaikan diri dengan kebutuhan mereka seiring waktu. Kami bertiga mantan CTO YC yang membangun alat yang kami cintai."
 
+#. placeholder {0}: model.plan.title
+msgid "{0} is marked as done"
+msgstr "{0} ditandai selesai"
+
 #. placeholder {0}: params?.repoFullName
 msgid "{0} is not a repository the GitHub App is installed on"
 msgstr "{0} bukan repositori tempat GitHub App terpasang"
@@ -2092,6 +2096,10 @@ msgstr "Profil terpisah yang ditagih per token. Kunci tetap berada di CLI {0}."
 
 msgid "A separate profile that shares your skills, plugins, MCP servers, and settings."
 msgstr "Profil terpisah yang berbagi skill, plugin, server MCP, dan pengaturan Anda."
+
+#. placeholder {0}: target.name
+msgid "A session starts in {0}"
+msgstr "Sesi dimulai di {0}"
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Kunci tugas terdiri dari 1 hingga 5 huruf atau angka dan diawali huruf."
@@ -9601,6 +9609,9 @@ msgstr "Pencarian tidak tersedia untuk halaman ini"
 msgid "Finder"
 msgstr "Finder"
 
+msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
+msgstr "Selesaikan rencana {title} ({key}): mulai atau lanjutkan sesi untuk fase yang terbuka, buat pemeriksaan hijau, dan gabungkan branch ke dev."
+
 msgid "Finish review"
 msgstr "Selesaikan review"
 
@@ -12378,6 +12389,9 @@ msgstr "Tooltip khusus pintasan saat hover lama; gaya chip-nya kini menjadi bawa
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Perintah yang berjalan lama, seperti dev server. Setiap workspace membuka terminal bawaan saat dimulai."
 
+msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
+msgstr "Lihat rencana {title} ({key}). Apa yang ditunggunya? Jalankan lagi, dan beri tahu Tim hanya apa yang harus ia lakukan sendiri."
+
 #. placeholder {0}: row.name
 #. placeholder {1}: row.branch
 #. placeholder {2}: activity.needs
@@ -14169,6 +14183,9 @@ msgstr "Belum ada versi"
 
 msgid "No versions yet."
 msgstr "Belum ada versi."
+
+msgid "No voorman and no workspace for this plan"
+msgstr "Tidak ada voorman dan workspace untuk rencana ini"
 
 msgid "no word"
 msgstr "tanpa kabar"
@@ -16212,6 +16229,9 @@ msgstr "Paket"
 msgctxt "Name of an agent chat view in the app mockup"
 msgid "Plan"
 msgstr "Rencana"
+
+msgid "Plan {title} ({key}) is done. Check that workspace {workspace} is in dev and clean, then clean it up with your usual five checks. If one fails, tell Tim why."
+msgstr "Rencana {title} ({key}) sudah selesai. Pastikan workspace {workspace} sudah ada di dev dan bersih, lalu bersihkan dengan lima pemeriksaan biasamu. Jika ada yang gagal, beri tahu Tim alasannya."
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "Rencana dan langkah berasal dari file status yang dipelihara agen, check dari skrip server uji, dan worktree dari git."
@@ -22642,6 +22662,9 @@ msgstr "Tiket ke produksi di bawah satu hari, median"
 
 msgid "Tier"
 msgstr "Tingkat"
+
+msgid "Tim marked plan {title} ({key}) as done. Set plan.md and every phase to completed, and close its task."
+msgstr "Tim menandai rencana {title} ({key}) sebagai selesai. Setel plan.md dan setiap fase ke completed, lalu tutup tugasnya."
 
 msgid "Time"
 msgstr "Waktu"

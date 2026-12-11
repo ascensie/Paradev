@@ -558,6 +558,10 @@ msgstr "{0} 已在此組織的任務中使用。"
 msgid "{0} is building self-improving software. It starts with giving engineers the best tools that adapt to their needs over time. We're 3 ex-YC CTOs building a tool that we love."
 msgstr "{0}正在構建能自我改進的軟體。第一步，是給工程師最好的工具，並讓它隨需求一起演進。我們是3位YC出身的前CTO，在做一個自己喜歡的工具。"
 
+#. placeholder {0}: model.plan.title
+msgid "{0} is marked as done"
+msgstr "已將 {0} 標記為完成"
+
 #. placeholder {0}: params?.repoFullName
 msgid "{0} is not a repository the GitHub App is installed on"
 msgstr "{0} 不是已安裝 GitHub App 的存放庫"
@@ -2092,6 +2096,10 @@ msgstr "按 token 計費的獨立配置檔案。金鑰保存在 {0} CLI 中。"
 
 msgid "A separate profile that shares your skills, plugins, MCP servers, and settings."
 msgstr "共享你的技能、外掛、MCP伺服器和設定的獨立配置檔案。"
+
+#. placeholder {0}: target.name
+msgid "A session starts in {0}"
+msgstr "正在 {0} 中啟動工作階段"
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "任務鍵為 1 到 5 個字母或數字，且以字母開頭。"
@@ -9601,6 +9609,9 @@ msgstr "此頁面無法使用查詢"
 msgid "Finder"
 msgstr "Finder"
 
+msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
+msgstr "完成計畫 {title}（{key}）：為未完成的階段啟動或恢復工作階段，讓檢查全部通過，並將分支合併到 dev。"
+
 msgid "Finish review"
 msgstr "完成審查"
 
@@ -12378,6 +12389,9 @@ msgstr "長時間懸停才出現、只顯示快速鍵的tooltip；它的chip樣�
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "長時間執行的命令，例如開發伺服器。每個工作區啟動時會開啟預設終端。"
 
+msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
+msgstr "查看計畫 {title}（{key}）。它在等什麼？讓它繼續推進，只告訴 Tim 他必須親自做的事。"
+
 #. placeholder {0}: row.name
 #. placeholder {1}: row.branch
 #. placeholder {2}: activity.needs
@@ -14169,6 +14183,9 @@ msgstr "還沒有版本"
 
 msgid "No versions yet."
 msgstr "還沒有任何版本。"
+
+msgid "No voorman and no workspace for this plan"
+msgstr "此計畫沒有 voorman，也沒有工作區"
 
 msgid "no word"
 msgstr "無消息"
@@ -16212,6 +16229,9 @@ msgstr "方案"
 msgctxt "Name of an agent chat view in the app mockup"
 msgid "Plan"
 msgstr "計畫"
+
+msgid "Plan {title} ({key}) is done. Check that workspace {workspace} is in dev and clean, then clean it up with your usual five checks. If one fails, tell Tim why."
+msgstr "計畫 {title}（{key}）已完成。請確認工作區 {workspace} 已在 dev 中且是乾淨的，然後用你慣用的五項檢查清理它。如有一項失敗，告訴 Tim 原因。"
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "計劃和步驟來自代理程式維護的狀態檔，檢查來自測試伺服器指令碼，worktree 來自 git。"
@@ -22642,6 +22662,9 @@ msgstr "從工單到上線中位不足一天"
 
 msgid "Tier"
 msgstr "等級"
+
+msgid "Tim marked plan {title} ({key}) as done. Set plan.md and every phase to completed, and close its task."
+msgstr "Tim 已將計畫 {title}（{key}）標記為完成。請把 plan.md 和每個階段設為 completed，並關閉對應的任務。"
 
 msgid "Time"
 msgstr "時間"

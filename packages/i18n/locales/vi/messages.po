@@ -558,6 +558,10 @@ msgstr "{0} đã được dùng cho nhiệm vụ trong tổ chức này."
 msgid "{0} is building self-improving software. It starts with giving engineers the best tools that adapt to their needs over time. We're 3 ex-YC CTOs building a tool that we love."
 msgstr "{0} đang xây dựng phần mềm tự cải thiện. Nó bắt đầu bằng việc trao cho kỹ sư những công cụ tốt nhất, biết thích nghi với nhu cầu của họ theo thời gian. Chúng tôi là 3 cựu CTO của YC đang xây một công cụ mà chính mình yêu thích."
 
+#. placeholder {0}: model.plan.title
+msgid "{0} is marked as done"
+msgstr "Đã đánh dấu {0} là hoàn tất"
+
 #. placeholder {0}: params?.repoFullName
 msgid "{0} is not a repository the GitHub App is installed on"
 msgstr "{0} không phải là kho lưu trữ đã cài đặt GitHub App"
@@ -2092,6 +2096,10 @@ msgstr "Một hồ sơ riêng tính phí theo token. Khóa nằm trong CLI {0}."
 
 msgid "A separate profile that shares your skills, plugins, MCP servers, and settings."
 msgstr "Một hồ sơ riêng dùng chung skill, plugin, server MCP và cài đặt của bạn."
+
+#. placeholder {0}: target.name
+msgid "A session starts in {0}"
+msgstr "Một phiên đang bắt đầu trong {0}"
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Khóa nhiệm vụ gồm 1 đến 5 chữ cái hoặc chữ số và bắt đầu bằng chữ cái."
@@ -9601,6 +9609,9 @@ msgstr "Không thể tìm kiếm trên trang này"
 msgid "Finder"
 msgstr "Finder"
 
+msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
+msgstr "Hoàn tất kế hoạch {title} ({key}): bắt đầu hoặc tiếp tục một phiên cho các giai đoạn còn mở, làm cho các kiểm tra xanh và gộp nhánh vào dev."
+
 msgid "Finish review"
 msgstr "Hoàn tất review"
 
@@ -12378,6 +12389,9 @@ msgstr "Tooltip chỉ hiện phím tắt khi di chuột lâu; kiểu chip của 
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Các lệnh chạy lâu dài, như dev server. Mỗi workspace mở terminal mặc định khi khởi động."
 
+msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
+msgstr "Xem kế hoạch {title} ({key}). Nó đang chờ gì? Làm cho nó chạy tiếp, và chỉ nói với Tim những gì anh ấy phải tự làm."
+
 #. placeholder {0}: row.name
 #. placeholder {1}: row.branch
 #. placeholder {2}: activity.needs
@@ -14169,6 +14183,9 @@ msgstr "Chưa có phiên bản nào"
 
 msgid "No versions yet."
 msgstr "Chưa có phiên bản nào."
+
+msgid "No voorman and no workspace for this plan"
+msgstr "Kế hoạch này không có voorman và không có không gian làm việc"
 
 msgid "no word"
 msgstr "không có tin"
@@ -16212,6 +16229,9 @@ msgstr "Gói"
 msgctxt "Name of an agent chat view in the app mockup"
 msgid "Plan"
 msgstr "Kế hoạch"
+
+msgid "Plan {title} ({key}) is done. Check that workspace {workspace} is in dev and clean, then clean it up with your usual five checks. If one fails, tell Tim why."
+msgstr "Kế hoạch {title} ({key}) đã xong. Kiểm tra rằng không gian làm việc {workspace} đã nằm trong dev và sạch, rồi dọn nó với năm bước kiểm tra quen thuộc của bạn. Nếu một bước thất bại, hãy nói với Tim lý do."
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "Kế hoạch và bước lấy từ tệp trạng thái mà agent duy trì, check từ các script của máy chủ thử nghiệm, worktree từ git."
@@ -22642,6 +22662,9 @@ msgstr "Từ ticket đến production dưới một ngày, tính trung vị"
 
 msgid "Tier"
 msgstr "Hạng"
+
+msgid "Tim marked plan {title} ({key}) as done. Set plan.md and every phase to completed, and close its task."
+msgstr "Tim đã đánh dấu kế hoạch {title} ({key}) là hoàn tất. Đặt plan.md và mọi giai đoạn thành completed, rồi đóng tác vụ của nó."
 
 msgid "Time"
 msgstr "Thời gian"

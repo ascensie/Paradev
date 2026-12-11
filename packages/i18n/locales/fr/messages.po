@@ -558,6 +558,10 @@ msgstr "{0} est déjà utilisé pour des tâches dans cette organisation."
 msgid "{0} is building self-improving software. It starts with giving engineers the best tools that adapt to their needs over time. We're 3 ex-YC CTOs building a tool that we love."
 msgstr "{0} construit du logiciel qui s'améliore tout seul. Cela commence par donner aux ingénieurs les meilleurs outils, des outils qui s'adaptent à leurs besoins avec le temps. Nous sommes 3 anciens CTO passés par YC, et nous construisons un outil que nous adorons."
 
+#. placeholder {0}: model.plan.title
+msgid "{0} is marked as done"
+msgstr "{0} est marqué comme terminé"
+
 #. placeholder {0}: params?.repoFullName
 msgid "{0} is not a repository the GitHub App is installed on"
 msgstr "{0} n’est pas un dépôt sur lequel la GitHub App est installée"
@@ -2092,6 +2096,10 @@ msgstr "Un profil distinct facturé au token. La clé reste dans la CLI {0}."
 
 msgid "A separate profile that shares your skills, plugins, MCP servers, and settings."
 msgstr "Un profil distinct qui partage vos skills, plugins, serveurs MCP et paramètres."
+
+#. placeholder {0}: target.name
+msgid "A session starts in {0}"
+msgstr "Une session démarre dans {0}"
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Une clé de tâche compte 1 à 5 lettres ou chiffres et commence par une lettre."
@@ -9601,6 +9609,9 @@ msgstr "La recherche n’est pas disponible pour cette page"
 msgid "Finder"
 msgstr "Finder"
 
+msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
+msgstr "Termine le plan {title} ({key}) : démarre ou reprends une session pour les phases ouvertes, mets les vérifications au vert et fusionne la branche dans dev."
+
 msgid "Finish review"
 msgstr "Terminer la revue"
 
@@ -12378,6 +12389,9 @@ msgstr "Infobulle de raccourci seul au survol prolongé ; son style de puce est 
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Commandes de longue durée, comme un serveur de dev. Chaque espace de travail ouvre le terminal par défaut au démarrage."
 
+msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
+msgstr "Regarde le plan {title} ({key}). Qu’attend-il ? Remets-le en route et ne dis à Tim que ce qu’il doit faire lui-même."
+
 #. placeholder {0}: row.name
 #. placeholder {1}: row.branch
 #. placeholder {2}: activity.needs
@@ -14169,6 +14183,9 @@ msgstr "Aucune version pour l'instant"
 
 msgid "No versions yet."
 msgstr "Aucune version pour l'instant."
+
+msgid "No voorman and no workspace for this plan"
+msgstr "Ni voorman ni espace de travail pour ce plan"
 
 msgid "no word"
 msgstr "sans nouvelles"
@@ -16212,6 +16229,9 @@ msgstr "Forfait"
 msgctxt "Name of an agent chat view in the app mockup"
 msgid "Plan"
 msgstr "Plan"
+
+msgid "Plan {title} ({key}) is done. Check that workspace {workspace} is in dev and clean, then clean it up with your usual five checks. If one fails, tell Tim why."
+msgstr "Le plan {title} ({key}) est terminé. Vérifie que l’espace de travail {workspace} est dans dev et propre, puis nettoie-le avec tes cinq vérifications habituelles. Si l’une échoue, dis à Tim pourquoi."
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "Le plan et l'étape viennent du fichier d'état que tient l'agent, les vérifications des scripts du serveur de test, le worktree de git."
@@ -22642,6 +22662,9 @@ msgstr "Du ticket à la production en moins d'un jour, en médiane"
 
 msgid "Tier"
 msgstr "Offre"
+
+msgid "Tim marked plan {title} ({key}) as done. Set plan.md and every phase to completed, and close its task."
+msgstr "Tim a marqué le plan {title} ({key}) comme terminé. Mets plan.md et chaque phase à completed, et clôture sa tâche."
 
 msgid "Time"
 msgstr "Date"
