@@ -198,7 +198,6 @@ msgstr "{0, plural, one {#件のログイン情報} other {#件のログイン�
 
 #. placeholder {0}: action.minutes
 #. placeholder {0}: step.action.minutes
-#. placeholder {0}: thing.minutes
 msgid "{0, plural, one {# minute} other {# minutes}}"
 msgstr "{0, plural, one {#分} other {#分}}"
 
@@ -391,10 +390,6 @@ msgstr "{0, plural, one {差分は省略されています — ホストには�
 #. placeholder {0}: failed.length
 msgid "{0, plural, one {Failed to close # port} other {Failed to close # ports}}"
 msgstr "{0, plural, one {#個のポートを閉じられませんでした} other {#個のポートを閉じられませんでした}}"
-
-#. placeholder {0}: projectSets.length
-msgid "{0, plural, one {from # session} other {from # sessions}}"
-msgstr "{0, plural, one {#件のセッションから} other {#件のセッションから}}"
 
 #. placeholder {0}: model.waitingPlanCount
 msgid "{0, plural, one {in # plan} other {in # plans}}"
@@ -1414,9 +1409,6 @@ msgstr "{noun, select, person {人を1人以上指定するか、{choice}を選�
 
 msgid "{noun, select, repository {Specify at least one repository.} channel {Specify at least one channel.} reaction {Specify at least one reaction.} dataSource {Specify at least one data source.} team {Specify at least one team.} project {Specify at least one project.} calendar {Specify at least one calendar.} other {Specify at least one entry.}}"
 msgstr "{noun, select, repository {リポジトリを1つ以上指定してください。} channel {チャンネルを1つ以上指定してください。} reaction {リアクションを1つ以上指定してください。} dataSource {データソースを1つ以上指定してください。} team {チームを1つ以上指定してください。} project {プロジェクトを1つ以上指定してください。} calendar {カレンダーを1つ以上指定してください。} other {項目を1つ以上指定してください。}}"
-
-msgid "{openCount, plural, one {# question for you} other {# questions for you}}"
-msgstr "{openCount, plural, one {あなたへの質問#件} other {あなたへの質問#件}}"
 
 msgid "{openCount} open"
 msgstr "{openCount}件通過"
@@ -2756,9 +2748,6 @@ msgstr "{0} 個すべての目標が {nextLabel} に向けて働いています�
 
 msgid "All {versionCount} versions and their content are removed. Anyone with the link loses access."
 msgstr "{versionCount}件すべてのバージョンとその内容が削除されます。リンクを知っている人もアクセスできなくなります。"
-
-msgid "All answered"
-msgstr "すべて回答済み"
 
 msgid "All assignees"
 msgstr "すべての担当者"
@@ -16922,9 +16911,6 @@ msgstr "質問 {0}: {1}、回答済み"
 
 msgid "Questions"
 msgstr "よくある質問"
-
-msgid "Questions for you"
-msgstr "あなたへの質問"
 
 msgid "Questions from {sessionName}"
 msgstr "{sessionName}からの質問"

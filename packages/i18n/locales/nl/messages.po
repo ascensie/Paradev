@@ -198,7 +198,6 @@ msgstr "{0, plural, one {# login} other {# logins}}"
 
 #. placeholder {0}: action.minutes
 #. placeholder {0}: step.action.minutes
-#. placeholder {0}: thing.minutes
 msgid "{0, plural, one {# minute} other {# minutes}}"
 msgstr "{0, plural, one {# minuut} other {# minuten}}"
 
@@ -391,10 +390,6 @@ msgstr "{0, plural, one {Diff afgekapt — # regel meer op de host} other {Diff 
 #. placeholder {0}: failed.length
 msgid "{0, plural, one {Failed to close # port} other {Failed to close # ports}}"
 msgstr "{0, plural, one {Sluiten van # poort mislukt} other {Sluiten van # poorten mislukt}}"
-
-#. placeholder {0}: projectSets.length
-msgid "{0, plural, one {from # session} other {from # sessions}}"
-msgstr "{0, plural, one {van # sessie} other {van # sessies}}"
 
 #. placeholder {0}: model.waitingPlanCount
 msgid "{0, plural, one {in # plan} other {in # plans}}"
@@ -1414,9 +1409,6 @@ msgstr "{noun, select, person {Geef minstens één persoon op, of kies {choice}.
 
 msgid "{noun, select, repository {Specify at least one repository.} channel {Specify at least one channel.} reaction {Specify at least one reaction.} dataSource {Specify at least one data source.} team {Specify at least one team.} project {Specify at least one project.} calendar {Specify at least one calendar.} other {Specify at least one entry.}}"
 msgstr "{noun, select, repository {Geef minstens één repository op.} channel {Geef minstens één kanaal op.} reaction {Geef minstens één reactie op.} dataSource {Geef minstens één gegevensbron op.} team {Geef minstens één team op.} project {Geef minstens één project op.} calendar {Geef minstens één agenda op.} other {Geef minstens één item op.}}"
-
-msgid "{openCount, plural, one {# question for you} other {# questions for you}}"
-msgstr "{openCount, plural, one {# vraag voor jou} other {# vragen voor jou}}"
 
 msgid "{openCount} open"
 msgstr "{openCount} open"
@@ -2756,9 +2748,6 @@ msgstr "Alle {0} doelen dragen hun deel bij voor {nextLabel}."
 
 msgid "All {versionCount} versions and their content are removed. Anyone with the link loses access."
 msgstr "Alle {versionCount} versies en hun inhoud worden verwijderd. Iedereen met de link verliest toegang."
-
-msgid "All answered"
-msgstr "Alles beantwoord"
 
 msgid "All assignees"
 msgstr "Alle personen"
@@ -16922,9 +16911,6 @@ msgstr "Vraag {0}: {1}, beantwoord"
 
 msgid "Questions"
 msgstr "Vragen"
-
-msgid "Questions for you"
-msgstr "Vragen voor jou"
 
 msgid "Questions from {sessionName}"
 msgstr "Vragen van {sessionName}"

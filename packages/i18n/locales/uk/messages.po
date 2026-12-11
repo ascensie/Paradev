@@ -192,7 +192,6 @@ msgstr "{0, plural, one {# логін} few {# логіни} many {# логіні
 
 #. placeholder {0}: action.minutes
 #. placeholder {0}: step.action.minutes
-#. placeholder {0}: thing.minutes
 msgid "{0, plural, one {# minute} other {# minutes}}"
 msgstr "{0, plural, one {# хвилина} few {# хвилини} many {# хвилин} other {# хвилини}}"
 
@@ -385,10 +384,6 @@ msgstr "{0, plural, one {Diff обрізано — ще # рядок на хос
 #. placeholder {0}: failed.length
 msgid "{0, plural, one {Failed to close # port} other {Failed to close # ports}}"
 msgstr "{0, plural, one {Не вдалося закрити # порт} few {Не вдалося закрити # порти} many {Не вдалося закрити # портів} other {Не вдалося закрити # порту}}"
-
-#. placeholder {0}: projectSets.length
-msgid "{0, plural, one {from # session} other {from # sessions}}"
-msgstr "{0, plural, one {з # сеансу} few {з # сеансів} many {з # сеансів} other {з # сеансу}}"
 
 #. placeholder {0}: model.waitingPlanCount
 msgid "{0, plural, one {in # plan} other {in # plans}}"
@@ -1408,9 +1403,6 @@ msgstr "{noun, select, person {Укажіть принаймні одну люд
 
 msgid "{noun, select, repository {Specify at least one repository.} channel {Specify at least one channel.} reaction {Specify at least one reaction.} dataSource {Specify at least one data source.} team {Specify at least one team.} project {Specify at least one project.} calendar {Specify at least one calendar.} other {Specify at least one entry.}}"
 msgstr "{noun, select, repository {Укажіть принаймні один репозиторій.} channel {Укажіть принаймні один канал.} reaction {Укажіть принаймні одну реакцію.} dataSource {Укажіть принаймні одне джерело даних.} team {Укажіть принаймні одну команду.} project {Укажіть принаймні один проєкт.} calendar {Укажіть принаймні один календар.} other {Укажіть принаймні одне значення.}}"
-
-msgid "{openCount, plural, one {# question for you} other {# questions for you}}"
-msgstr "{openCount, plural, one {# запитання для вас} few {# запитання для вас} many {# запитань для вас} other {# запитання для вас}}"
 
 msgid "{openCount} open"
 msgstr "Відкрито: {openCount}"
@@ -2750,9 +2742,6 @@ msgstr "Усі цілі ({0}) виконуються для {nextLabel}."
 
 msgid "All {versionCount} versions and their content are removed. Anyone with the link loses access."
 msgstr "Усі версії ({versionCount}) і їхній вміст буде видалено. Усі, хто має посилання, втратять доступ."
-
-msgid "All answered"
-msgstr "Усе відповіли"
 
 msgid "All assignees"
 msgstr "Усі виконавці"
@@ -16916,9 +16905,6 @@ msgstr "Запитання {0}: {1}, відповідь дано"
 
 msgid "Questions"
 msgstr "Запитання"
-
-msgid "Questions for you"
-msgstr "Запитання для вас"
 
 msgid "Questions from {sessionName}"
 msgstr "Запитання від {sessionName}"

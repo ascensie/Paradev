@@ -198,7 +198,6 @@ msgstr "{0, plural, one {# đăng nhập} other {# đăng nhập}}"
 
 #. placeholder {0}: action.minutes
 #. placeholder {0}: step.action.minutes
-#. placeholder {0}: thing.minutes
 msgid "{0, plural, one {# minute} other {# minutes}}"
 msgstr "{0, plural, one {# phút} other {# phút}}"
 
@@ -391,10 +390,6 @@ msgstr "{0, plural, one {Diff bị cắt bớt — còn # dòng trên host} othe
 #. placeholder {0}: failed.length
 msgid "{0, plural, one {Failed to close # port} other {Failed to close # ports}}"
 msgstr "{0, plural, one {Không thể đóng # cổng} other {Không thể đóng # cổng}}"
-
-#. placeholder {0}: projectSets.length
-msgid "{0, plural, one {from # session} other {from # sessions}}"
-msgstr "{0, plural, one {từ # phiên} other {từ # phiên}}"
 
 #. placeholder {0}: model.waitingPlanCount
 msgid "{0, plural, one {in # plan} other {in # plans}}"
@@ -1414,9 +1409,6 @@ msgstr "{noun, select, person {Hãy chỉ định ít nhất một người, ho�
 
 msgid "{noun, select, repository {Specify at least one repository.} channel {Specify at least one channel.} reaction {Specify at least one reaction.} dataSource {Specify at least one data source.} team {Specify at least one team.} project {Specify at least one project.} calendar {Specify at least one calendar.} other {Specify at least one entry.}}"
 msgstr "{noun, select, repository {Hãy chỉ định ít nhất một repo.} channel {Hãy chỉ định ít nhất một kênh.} reaction {Hãy chỉ định ít nhất một reaction.} dataSource {Hãy chỉ định ít nhất một nguồn dữ liệu.} team {Hãy chỉ định ít nhất một nhóm.} project {Hãy chỉ định ít nhất một dự án.} calendar {Hãy chỉ định ít nhất một lịch.} other {Hãy chỉ định ít nhất một mục.}}"
-
-msgid "{openCount, plural, one {# question for you} other {# questions for you}}"
-msgstr "{openCount, plural, one {# câu hỏi cho bạn} other {# câu hỏi cho bạn}}"
 
 msgid "{openCount} open"
 msgstr "{openCount} còn mở"
@@ -2756,9 +2748,6 @@ msgstr "Cả {0} mục tiêu đều đang góp sức cho {nextLabel}."
 
 msgid "All {versionCount} versions and their content are removed. Anyone with the link loses access."
 msgstr "Toàn bộ {versionCount} phiên bản và nội dung của chúng sẽ bị gỡ. Bất kỳ ai có liên kết đều mất quyền truy cập."
-
-msgid "All answered"
-msgstr "Đã trả lời hết"
 
 msgid "All assignees"
 msgstr "Tất cả người phụ trách"
@@ -16922,9 +16911,6 @@ msgstr "Câu hỏi {0}: {1}, đã trả lời"
 
 msgid "Questions"
 msgstr "Câu hỏi"
-
-msgid "Questions for you"
-msgstr "Câu hỏi cho bạn"
 
 msgid "Questions from {sessionName}"
 msgstr "Câu hỏi từ {sessionName}"

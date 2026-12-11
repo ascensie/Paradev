@@ -198,7 +198,6 @@ msgstr "{0, plural, one {# логин} few {# логина} many {# логино
 
 #. placeholder {0}: action.minutes
 #. placeholder {0}: step.action.minutes
-#. placeholder {0}: thing.minutes
 msgid "{0, plural, one {# minute} other {# minutes}}"
 msgstr "{0, plural, one {# минута} few {# минуты} many {# минут} other {# минуты}}"
 
@@ -391,10 +390,6 @@ msgstr "{0, plural, one {Diff обрезан — ещё # строка на хо
 #. placeholder {0}: failed.length
 msgid "{0, plural, one {Failed to close # port} other {Failed to close # ports}}"
 msgstr "{0, plural, one {Не удалось закрыть # порт} few {Не удалось закрыть # порта} many {Не удалось закрыть # портов} other {Не удалось закрыть # порта}}"
-
-#. placeholder {0}: projectSets.length
-msgid "{0, plural, one {from # session} other {from # sessions}}"
-msgstr "{0, plural, one {из # сессии} few {из # сессий} many {из # сессий} other {из # сессии}}"
 
 #. placeholder {0}: model.waitingPlanCount
 msgid "{0, plural, one {in # plan} other {in # plans}}"
@@ -1414,9 +1409,6 @@ msgstr "{noun, select, person {Укажите хотя бы одного чел�
 
 msgid "{noun, select, repository {Specify at least one repository.} channel {Specify at least one channel.} reaction {Specify at least one reaction.} dataSource {Specify at least one data source.} team {Specify at least one team.} project {Specify at least one project.} calendar {Specify at least one calendar.} other {Specify at least one entry.}}"
 msgstr "{noun, select, repository {Укажите хотя бы один репозиторий.} channel {Укажите хотя бы один канал.} reaction {Укажите хотя бы одну реакцию.} dataSource {Укажите хотя бы один источник данных.} team {Укажите хотя бы одну команду.} project {Укажите хотя бы один проект.} calendar {Укажите хотя бы один календарь.} other {Укажите хотя бы одно значение.}}"
-
-msgid "{openCount, plural, one {# question for you} other {# questions for you}}"
-msgstr "{openCount, plural, one {# вопрос для вас} few {# вопроса для вас} many {# вопросов для вас} other {# вопроса для вас}}"
 
 msgid "{openCount} open"
 msgstr "{openCount} открыто"
@@ -2756,9 +2748,6 @@ msgstr "Все цели ({0}) работают на {nextLabel}."
 
 msgid "All {versionCount} versions and their content are removed. Anyone with the link loses access."
 msgstr "Все {versionCount} версий и их содержимое будут удалены. Все, у кого есть ссылка, потеряют доступ."
-
-msgid "All answered"
-msgstr "Всё отвечено"
 
 msgid "All assignees"
 msgstr "Все исполнители"
@@ -16922,9 +16911,6 @@ msgstr "Вопрос {0}: {1}, отвечен"
 
 msgid "Questions"
 msgstr "Вопросы"
-
-msgid "Questions for you"
-msgstr "Вопросы для вас"
 
 msgid "Questions from {sessionName}"
 msgstr "Вопросы от {sessionName}"

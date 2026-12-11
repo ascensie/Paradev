@@ -198,7 +198,6 @@ msgstr "{0, plural, one {#项登录信息} other {#项登录信息}}"
 
 #. placeholder {0}: action.minutes
 #. placeholder {0}: step.action.minutes
-#. placeholder {0}: thing.minutes
 msgid "{0, plural, one {# minute} other {# minutes}}"
 msgstr "{0, plural, one {#分钟} other {#分钟}}"
 
@@ -391,10 +390,6 @@ msgstr "{0, plural, one {差异已截断 — 主机上还有#行} other {差异�
 #. placeholder {0}: failed.length
 msgid "{0, plural, one {Failed to close # port} other {Failed to close # ports}}"
 msgstr "{0, plural, one {关闭#个端口失败} other {关闭#个端口失败}}"
-
-#. placeholder {0}: projectSets.length
-msgid "{0, plural, one {from # session} other {from # sessions}}"
-msgstr "{0, plural, one {来自 # 个会话} other {来自 # 个会话}}"
 
 #. placeholder {0}: model.waitingPlanCount
 msgid "{0, plural, one {in # plan} other {in # plans}}"
@@ -1414,9 +1409,6 @@ msgstr "{noun, select, person {请至少指定一个人员，或选择{choice}�
 
 msgid "{noun, select, repository {Specify at least one repository.} channel {Specify at least one channel.} reaction {Specify at least one reaction.} dataSource {Specify at least one data source.} team {Specify at least one team.} project {Specify at least one project.} calendar {Specify at least one calendar.} other {Specify at least one entry.}}"
 msgstr "{noun, select, repository {请至少指定一个仓库。} channel {请至少指定一个频道。} reaction {请至少指定一个回应。} dataSource {请至少指定一个数据源。} team {请至少指定一个团队。} project {请至少指定一个项目。} calendar {请至少指定一个日历。} other {请至少指定一个条目。}}"
-
-msgid "{openCount, plural, one {# question for you} other {# questions for you}}"
-msgstr "{openCount, plural, one {给你的 # 个问题} other {给你的 # 个问题}}"
 
 msgid "{openCount} open"
 msgstr "{openCount}项已开启"
@@ -2756,9 +2748,6 @@ msgstr "全部 {0} 项目标都在为 {nextLabel} 出力。"
 
 msgid "All {versionCount} versions and their content are removed. Anyone with the link loses access."
 msgstr "全部{versionCount}个版本及其内容都会被移除。持有链接的人将失去访问权限。"
-
-msgid "All answered"
-msgstr "已全部回答"
 
 msgid "All assignees"
 msgstr "全部负责人"
@@ -16922,9 +16911,6 @@ msgstr "问题 {0}：{1}，已回答"
 
 msgid "Questions"
 msgstr "常见问题"
-
-msgid "Questions for you"
-msgstr "给你的问题"
 
 msgid "Questions from {sessionName}"
 msgstr "来自 {sessionName} 的问题"

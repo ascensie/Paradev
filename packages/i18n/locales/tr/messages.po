@@ -198,7 +198,6 @@ msgstr "{0, plural, one {# oturum bilgisi} other {# oturum bilgisi}}"
 
 #. placeholder {0}: action.minutes
 #. placeholder {0}: step.action.minutes
-#. placeholder {0}: thing.minutes
 msgid "{0, plural, one {# minute} other {# minutes}}"
 msgstr "{0, plural, one {# dakika} other {# dakika}}"
 
@@ -391,10 +390,6 @@ msgstr "{0, plural, one {Fark kısaltıldı — host'ta # satır daha var} other
 #. placeholder {0}: failed.length
 msgid "{0, plural, one {Failed to close # port} other {Failed to close # ports}}"
 msgstr "{0, plural, one {# port kapatılamadı} other {# port kapatılamadı}}"
-
-#. placeholder {0}: projectSets.length
-msgid "{0, plural, one {from # session} other {from # sessions}}"
-msgstr "{0, plural, one {# oturumdan} other {# oturumdan}}"
 
 #. placeholder {0}: model.waitingPlanCount
 msgid "{0, plural, one {in # plan} other {in # plans}}"
@@ -1414,9 +1409,6 @@ msgstr "{noun, select, person {En az bir kişi belirtin veya {choice} seçeneği
 
 msgid "{noun, select, repository {Specify at least one repository.} channel {Specify at least one channel.} reaction {Specify at least one reaction.} dataSource {Specify at least one data source.} team {Specify at least one team.} project {Specify at least one project.} calendar {Specify at least one calendar.} other {Specify at least one entry.}}"
 msgstr "{noun, select, repository {En az bir depo belirtin.} channel {En az bir kanal belirtin.} reaction {En az bir tepki belirtin.} dataSource {En az bir veri kaynağı belirtin.} team {En az bir takım belirtin.} project {En az bir proje belirtin.} calendar {En az bir takvim belirtin.} other {En az bir öğe belirtin.}}"
-
-msgid "{openCount, plural, one {# question for you} other {# questions for you}}"
-msgstr "{openCount, plural, one {size # soru} other {size # soru}}"
 
 msgid "{openCount} open"
 msgstr "{openCount} açık"
@@ -2756,9 +2748,6 @@ msgstr "{0} hedefin tamamı {nextLabel} için üzerine düşeni yapıyor."
 
 msgid "All {versionCount} versions and their content are removed. Anyone with the link loses access."
 msgstr "{versionCount} sürümün tamamı ve içerikleri kaldırılır. Bağlantıya sahip herkes erişimini kaybeder."
-
-msgid "All answered"
-msgstr "Hepsi yanıtlandı"
 
 msgid "All assignees"
 msgstr "Tüm atananlar"
@@ -16922,9 +16911,6 @@ msgstr "Soru {0}: {1}, yanıtlandı"
 
 msgid "Questions"
 msgstr "Sorular"
-
-msgid "Questions for you"
-msgstr "Size sorular"
 
 msgid "Questions from {sessionName}"
 msgstr "{sessionName} oturumundan sorular"

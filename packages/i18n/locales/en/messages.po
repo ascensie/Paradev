@@ -198,7 +198,6 @@ msgstr "{0, plural, one {# login} other {# logins}}"
 
 #. placeholder {0}: action.minutes
 #. placeholder {0}: step.action.minutes
-#. placeholder {0}: thing.minutes
 msgid "{0, plural, one {# minute} other {# minutes}}"
 msgstr "{0, plural, one {# minute} other {# minutes}}"
 
@@ -391,10 +390,6 @@ msgstr "{0, plural, one {Diff truncated — # more line on the host} other {Diff
 #. placeholder {0}: failed.length
 msgid "{0, plural, one {Failed to close # port} other {Failed to close # ports}}"
 msgstr "{0, plural, one {Failed to close # port} other {Failed to close # ports}}"
-
-#. placeholder {0}: projectSets.length
-msgid "{0, plural, one {from # session} other {from # sessions}}"
-msgstr "{0, plural, one {from # session} other {from # sessions}}"
 
 #. placeholder {0}: model.waitingPlanCount
 msgid "{0, plural, one {in # plan} other {in # plans}}"
@@ -1414,9 +1409,6 @@ msgstr "{noun, select, person {Specify at least one person, or choose {choice}.}
 
 msgid "{noun, select, repository {Specify at least one repository.} channel {Specify at least one channel.} reaction {Specify at least one reaction.} dataSource {Specify at least one data source.} team {Specify at least one team.} project {Specify at least one project.} calendar {Specify at least one calendar.} other {Specify at least one entry.}}"
 msgstr "{noun, select, repository {Specify at least one repository.} channel {Specify at least one channel.} reaction {Specify at least one reaction.} dataSource {Specify at least one data source.} team {Specify at least one team.} project {Specify at least one project.} calendar {Specify at least one calendar.} other {Specify at least one entry.}}"
-
-msgid "{openCount, plural, one {# question for you} other {# questions for you}}"
-msgstr "{openCount, plural, one {# question for you} other {# questions for you}}"
 
 msgid "{openCount} open"
 msgstr "{openCount} open"
@@ -2756,9 +2748,6 @@ msgstr "All {0} objectives are carrying their weight for {nextLabel}."
 
 msgid "All {versionCount} versions and their content are removed. Anyone with the link loses access."
 msgstr "All {versionCount} versions and their content are removed. Anyone with the link loses access."
-
-msgid "All answered"
-msgstr "All answered"
 
 msgid "All assignees"
 msgstr "All assignees"
@@ -16922,9 +16911,6 @@ msgstr "Question {0}: {1}, answered"
 
 msgid "Questions"
 msgstr "Questions"
-
-msgid "Questions for you"
-msgstr "Questions for you"
 
 msgid "Questions from {sessionName}"
 msgstr "Questions from {sessionName}"

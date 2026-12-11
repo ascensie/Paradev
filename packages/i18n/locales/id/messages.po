@@ -198,7 +198,6 @@ msgstr "{0, plural, one {# login} other {# login}}"
 
 #. placeholder {0}: action.minutes
 #. placeholder {0}: step.action.minutes
-#. placeholder {0}: thing.minutes
 msgid "{0, plural, one {# minute} other {# minutes}}"
 msgstr "{0, plural, one {# menit} other {# menit}}"
 
@@ -391,10 +390,6 @@ msgstr "{0, plural, one {Diff dipotong — # baris lagi ada di host} other {Diff
 #. placeholder {0}: failed.length
 msgid "{0, plural, one {Failed to close # port} other {Failed to close # ports}}"
 msgstr "{0, plural, one {Gagal menutup # port} other {Gagal menutup # port}}"
-
-#. placeholder {0}: projectSets.length
-msgid "{0, plural, one {from # session} other {from # sessions}}"
-msgstr "{0, plural, one {dari # sesi} other {dari # sesi}}"
 
 #. placeholder {0}: model.waitingPlanCount
 msgid "{0, plural, one {in # plan} other {in # plans}}"
@@ -1414,9 +1409,6 @@ msgstr "{noun, select, person {Tentukan minimal satu orang, atau pilih {choice}.
 
 msgid "{noun, select, repository {Specify at least one repository.} channel {Specify at least one channel.} reaction {Specify at least one reaction.} dataSource {Specify at least one data source.} team {Specify at least one team.} project {Specify at least one project.} calendar {Specify at least one calendar.} other {Specify at least one entry.}}"
 msgstr "{noun, select, repository {Tentukan minimal satu repositori.} channel {Tentukan minimal satu kanal.} reaction {Tentukan minimal satu reaksi.} dataSource {Tentukan minimal satu sumber data.} team {Tentukan minimal satu tim.} project {Tentukan minimal satu proyek.} calendar {Tentukan minimal satu kalender.} other {Tentukan minimal satu entri.}}"
-
-msgid "{openCount, plural, one {# question for you} other {# questions for you}}"
-msgstr "{openCount, plural, one {# pertanyaan untuk Anda} other {# pertanyaan untuk Anda}}"
 
 msgid "{openCount} open"
 msgstr "{openCount} terbuka"
@@ -2756,9 +2748,6 @@ msgstr "Semua {0} sasaran menopang untuk {nextLabel}."
 
 msgid "All {versionCount} versions and their content are removed. Anyone with the link loses access."
 msgstr "Semua {versionCount} versi beserta isinya dihapus. Siapa pun yang punya tautannya kehilangan akses."
-
-msgid "All answered"
-msgstr "Semua dijawab"
 
 msgid "All assignees"
 msgstr "Semua penerima tugas"
@@ -16922,9 +16911,6 @@ msgstr "Pertanyaan {0}: {1}, sudah dijawab"
 
 msgid "Questions"
 msgstr "Pertanyaan"
-
-msgid "Questions for you"
-msgstr "Pertanyaan untuk Anda"
 
 msgid "Questions from {sessionName}"
 msgstr "Pertanyaan dari {sessionName}"

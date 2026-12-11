@@ -198,7 +198,6 @@ msgstr "{0, plural, one {로그인 #개} other {로그인 #개}}"
 
 #. placeholder {0}: action.minutes
 #. placeholder {0}: step.action.minutes
-#. placeholder {0}: thing.minutes
 msgid "{0, plural, one {# minute} other {# minutes}}"
 msgstr "{0, plural, one {#분} other {#분}}"
 
@@ -391,10 +390,6 @@ msgstr "{0, plural, one {차이가 잘렸습니다 — 호스트에 #줄 더 있
 #. placeholder {0}: failed.length
 msgid "{0, plural, one {Failed to close # port} other {Failed to close # ports}}"
 msgstr "{0, plural, one {포트 #개를 닫지 못했습니다} other {포트 #개를 닫지 못했습니다}}"
-
-#. placeholder {0}: projectSets.length
-msgid "{0, plural, one {from # session} other {from # sessions}}"
-msgstr "{0, plural, one {세션 #개에서} other {세션 #개에서}}"
 
 #. placeholder {0}: model.waitingPlanCount
 msgid "{0, plural, one {in # plan} other {in # plans}}"
@@ -1414,9 +1409,6 @@ msgstr "{noun, select, person {사람을 한 명 이상 지정하거나 {choice}
 
 msgid "{noun, select, repository {Specify at least one repository.} channel {Specify at least one channel.} reaction {Specify at least one reaction.} dataSource {Specify at least one data source.} team {Specify at least one team.} project {Specify at least one project.} calendar {Specify at least one calendar.} other {Specify at least one entry.}}"
 msgstr "{noun, select, repository {리포지토리를 하나 이상 지정하세요.} channel {채널을 하나 이상 지정하세요.} reaction {리액션을 하나 이상 지정하세요.} dataSource {데이터 소스를 하나 이상 지정하세요.} team {팀을 하나 이상 지정하세요.} project {프로젝트를 하나 이상 지정하세요.} calendar {캘린더를 하나 이상 지정하세요.} other {항목을 하나 이상 지정하세요.}}"
-
-msgid "{openCount, plural, one {# question for you} other {# questions for you}}"
-msgstr "{openCount, plural, one {나에게 온 질문 #개} other {나에게 온 질문 #개}}"
 
 msgid "{openCount} open"
 msgstr "{openCount}개 열림"
@@ -2756,9 +2748,6 @@ msgstr "{0}개 목표 모두가 {nextLabel}을(를) 향해 제 몫을 하고 있
 
 msgid "All {versionCount} versions and their content are removed. Anyone with the link loses access."
 msgstr "버전 {versionCount}개와 그 내용이 모두 삭제됩니다. 링크가 있는 사람도 접근할 수 없게 됩니다."
-
-msgid "All answered"
-msgstr "모두 답변함"
 
 msgid "All assignees"
 msgstr "모든 담당자"
@@ -16922,9 +16911,6 @@ msgstr "질문 {0}: {1}, 답변함"
 
 msgid "Questions"
 msgstr "자주 묻는 질문"
-
-msgid "Questions for you"
-msgstr "나에게 온 질문"
 
 msgid "Questions from {sessionName}"
 msgstr "{sessionName}의 질문"

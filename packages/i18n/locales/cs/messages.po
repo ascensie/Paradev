@@ -198,7 +198,6 @@ msgstr "{0, plural, one {# přihlášení} few {# přihlášení} many {# přihl
 
 #. placeholder {0}: action.minutes
 #. placeholder {0}: step.action.minutes
-#. placeholder {0}: thing.minutes
 msgid "{0, plural, one {# minute} other {# minutes}}"
 msgstr "{0, plural, one {# minuta} few {# minuty} many {# minuty} other {# minut}}"
 
@@ -391,10 +390,6 @@ msgstr "{0, plural, one {Rozdíl zkrácen — na hostu je ještě # řádek} few
 #. placeholder {0}: failed.length
 msgid "{0, plural, one {Failed to close # port} other {Failed to close # ports}}"
 msgstr "{0, plural, one {Nepodařilo se zavřít # port} few {Nepodařilo se zavřít # porty} many {Nepodařilo se zavřít # portu} other {Nepodařilo se zavřít # portů}}"
-
-#. placeholder {0}: projectSets.length
-msgid "{0, plural, one {from # session} other {from # sessions}}"
-msgstr "{0, plural, one {z # relace} few {z # relací} many {z # relace} other {z # relací}}"
 
 #. placeholder {0}: model.waitingPlanCount
 msgid "{0, plural, one {in # plan} other {in # plans}}"
@@ -1414,9 +1409,6 @@ msgstr "{noun, select, person {Zadejte alespoň jednu osobu, nebo zvolte {choice
 
 msgid "{noun, select, repository {Specify at least one repository.} channel {Specify at least one channel.} reaction {Specify at least one reaction.} dataSource {Specify at least one data source.} team {Specify at least one team.} project {Specify at least one project.} calendar {Specify at least one calendar.} other {Specify at least one entry.}}"
 msgstr "{noun, select, repository {Zadejte alespoň jeden repozitář.} channel {Zadejte alespoň jeden kanál.} reaction {Zadejte alespoň jednu reakci.} dataSource {Zadejte alespoň jeden zdroj dat.} team {Zadejte alespoň jeden tým.} project {Zadejte alespoň jeden projekt.} calendar {Zadejte alespoň jeden kalendář.} other {Zadejte alespoň jednu položku.}}"
-
-msgid "{openCount, plural, one {# question for you} other {# questions for you}}"
-msgstr "{openCount, plural, one {# otázka pro vás} few {# otázky pro vás} many {# otázky pro vás} other {# otázek pro vás}}"
 
 msgid "{openCount} open"
 msgstr "{openCount} otevřených"
@@ -2756,9 +2748,6 @@ msgstr "Všechny cíle ({0}) táhnou na {nextLabel}."
 
 msgid "All {versionCount} versions and their content are removed. Anyone with the link loses access."
 msgstr "Odstraní se všechny verze ({versionCount}) i jejich obsah. Kdokoli s odkazem ztratí přístup."
-
-msgid "All answered"
-msgstr "Vše zodpovězeno"
 
 msgid "All assignees"
 msgstr "Všichni řešitelé"
@@ -16922,9 +16911,6 @@ msgstr "Otázka {0}: {1}, zodpovězeno"
 
 msgid "Questions"
 msgstr "Otázky"
-
-msgid "Questions for you"
-msgstr "Otázky pro vás"
 
 msgid "Questions from {sessionName}"
 msgstr "Otázky od {sessionName}"
