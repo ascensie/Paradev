@@ -554,6 +554,10 @@ msgid "{0} is building self-improving software. It starts with giving engineers 
 msgstr "{0} buduje samodoskonalące się oprogramowanie. Zaczyna się od dania inżynierom najlepszych narzędzi, które z czasem dopasowują się do ich potrzeb. Jesteśmy trójką byłych CTO z YC budującą narzędzie, które sami kochamy."
 
 #. placeholder {0}: model.plan.title
+msgid "{0} is in the voorman's queue"
+msgstr "{0} jest w kolejce voormana"
+
+#. placeholder {0}: model.plan.title
 msgid "{0} is marked as done"
 msgstr "{0} oznaczono jako ukończone"
 
@@ -1360,6 +1364,12 @@ msgstr "{name} zaliczone"
 msgid "{name} plugin"
 msgstr "Wtyczka {name}"
 
+msgid "{name} started phase {n}"
+msgstr "{name} zaczął fazę {n}"
+
+msgid "{name} started phase {n} · {phaseName}"
+msgstr "{name} zaczął fazę {n} · {phaseName}"
+
 msgid "{name} started working"
 msgstr "{name} zaczął pracę"
 
@@ -1953,6 +1963,9 @@ msgstr "Czatu nie można przełączyć na innego dostawcę w trakcie rozmowy. Ro
 msgid "A chat interface for Claude Code, Codex, OpenCode, and Pi. Picks up your Claude Code sessions."
 msgstr "Interfejs czatu dla Claude Code, Codex, OpenCode i Pi. Przejmuje Twoje sesje Claude Code."
 
+msgid "A check of this plan runs, or waits in the queue of the check server."
+msgstr "Kontrola tego planu trwa albo czeka w kolejce serwera kontroli."
+
 msgid "A check that says running has not reported for hours. The run is probably over, but nobody wrote the result. Ask the session to fetch the result."
 msgstr "Kontrola oznaczona jako trwająca nie odezwała się od godzin. Przebieg pewnie się skończył, ale nikt nie zapisał wyniku. Poproś sesję o pobranie wyniku."
 
@@ -2013,6 +2026,9 @@ msgstr "Większość zmian produkcyjnych scala się bez czytania diffa przez cz�
 
 msgid "A manifest and a few skill files. Paradev puts it where every agent looks."
 msgstr "Manifest i kilka plików umiejętności. Paradev umieszcza wtyczkę tam, gdzie szuka każdy agent."
+
+msgid "A message to the voorman about this plan…"
+msgstr "Wiadomość do voormana o tym planie…"
 
 msgid "A new version of Paradev is out. Reload to continue."
 msgstr "Dostępna jest nowa wersja Paradev. Odśwież, aby kontynuować."
@@ -2078,9 +2094,15 @@ msgstr "Osobny profil rozliczany za tokeny. Klucz pozostaje w CLI {0}."
 msgid "A separate profile that shares your skills, plugins, MCP servers, and settings."
 msgstr "Osobny profil dzielący Twoje umiejętności, wtyczki, serwery MCP i ustawienia."
 
-#. placeholder {0}: target.name
+msgid "A session asks you something, or an action of this plan waits on you."
+msgstr "Sesja o coś Cię pyta albo akcja tego planu czeka na Ciebie."
+
+#. placeholder {0}: route.name
 msgid "A session starts in {0}"
 msgstr "W {0} startuje sesja"
+
+msgid "A session works on this plan, or the plan or its sessions had word in the last two days."
+msgstr "Sesja pracuje nad tym planem albo plan lub jego sesje odezwały się w ciągu ostatnich dwóch dni."
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Klucz zadań ma od 1 do 5 liter lub cyfr i zaczyna się od litery."
@@ -3973,6 +3995,12 @@ msgstr "Gałąź"
 msgid "Branch \"{0}\" is not on this device or on {1}. Only pushed commits can be restored."
 msgstr "Gałęzi „{0}” nie ma na tym urządzeniu ani na {1}. Można przywrócić tylko wypchnięte commity."
 
+msgid "Branch {name} is in dev, not in main yet."
+msgstr "Gałąź {name} jest w dev, jeszcze nie w main."
+
+msgid "Branch {name} is in main."
+msgstr "Gałąź {name} jest w main."
+
 msgid "Branch behavior for new workspaces on this device. Projects can override the prefix individually."
 msgstr "Zachowanie gałęzi dla nowych obszarów roboczych na tym urządzeniu. Projekty mogą nadpisać prefiks osobno."
 
@@ -4194,6 +4222,9 @@ msgstr "autor: {author} · zgłoszone przez {submittedBy} · dodano {addedOn}"
 
 msgid "By authorizing, you allow this application to access your data according to its terms of service and privacy policy."
 msgstr "Autoryzując, zezwalasz tej aplikacji na dostęp do Twoich danych zgodnie z jej warunkami korzystania i polityką prywatności."
+
+msgid "By branch"
+msgstr "Według gałęzi"
 
 msgid "By clicking continue, you agree to our <0>Terms of Service</0> and <1>Privacy Policy</1>."
 msgstr "Klikając „kontynuuj”, akceptujesz <0>Warunki korzystania z usługi</0> i <1>Politykę prywatności</1>."
@@ -4603,6 +4634,12 @@ msgstr "Czaty i zadania potrzebują {agents}. Możesz go zainstalować później
 
 msgid "Check"
 msgstr "Kontrola"
+
+msgid "Check {checkName} failed in {name}"
+msgstr "Kontrola {checkName} nie przeszła w {name}"
+
+msgid "Check {checkName} passed in {name}"
+msgstr "Kontrola {checkName} przeszła w {name}"
 
 msgid "Check again"
 msgstr "Sprawdź ponownie"
@@ -5402,18 +5439,11 @@ msgstr "Polecenia"
 msgid "Commands for {0}"
 msgstr "Polecenia dla {0}"
 
-msgid "Commands go to the voorman."
-msgstr "Polecenia trafiają do voormana."
-
 msgid "Commands only"
 msgstr "Tylko polecenia"
 
 msgid "Commands run for workspace setup, teardown, and the Run button."
 msgstr "Polecenia uruchamiane przy konfiguracji i sprzątaniu obszaru roboczego oraz przyciskiem Uruchom."
-
-#. placeholder {0}: target.name
-msgid "Commands start a session in {0}."
-msgstr "Polecenia uruchamiają sesję w {0}."
 
 msgid "Comment"
 msgstr "Skomentuj"
@@ -5889,6 +5919,10 @@ msgstr "Okno kontekstu: wykorzystano {percent}"
 msgid "Continue"
 msgstr "Kontynuuj"
 
+msgctxt "a stalled plan"
+msgid "Continue"
+msgstr "Kontynuuj"
+
 msgctxt "automation session mode"
 msgid "Continue"
 msgstr "Kontynuuj"
@@ -5898,6 +5932,12 @@ msgstr "Kontynuuj w przeglądarce"
 
 msgid "Continue in your browser"
 msgstr "Kontynuuj w przeglądarce"
+
+msgid "Continue plan {title} ({key}) from phase {n}: {phaseTitle}. Follow the rules of the repo; questions go to the voorman."
+msgstr "Kontynuuj plan {title} ({key}) od fazy {n}: {phaseTitle}. Trzymaj się zasad repozytorium; pytania idą do voormana."
+
+msgid "Continue plan {title} ({key}). Follow the rules of the repo; questions go to the voorman."
+msgstr "Kontynuuj plan {title} ({key}). Trzymaj się zasad repozytorium; pytania idą do voormana."
 
 msgid "Continue this chat on another login"
 msgstr "Kontynuuj ten czat na innym koncie"
@@ -5927,6 +5967,9 @@ msgstr "Kontynuuj z GitHub"
 
 msgid "Continue with Google"
 msgstr "Kontynuuj z Google"
+
+msgid "Continue with phase {n}"
+msgstr "Kontynuuj fazę {n}"
 
 msgid "Continuing"
 msgstr "Kontynuuje"
@@ -7812,6 +7855,10 @@ msgstr "Szczegóły lub @, aby wskazać issue albo pull request"
 msgid "Detect your physical location"
 msgstr "Wykrywać Twoją fizyczną lokalizację"
 
+msgctxt "where the work of a plan is"
+msgid "dev"
+msgstr "dev"
+
 msgid "Dev"
 msgstr "Dev"
 
@@ -8149,6 +8196,12 @@ msgstr "Gotowe (isShimmering=false)"
 
 msgid "Done, not cleaned up"
 msgstr "Gotowe, nieposprzątane"
+
+msgid "Done: plan.md says completed, done or cancelled, every phase is done, or you marked it. A workspace of the plan is still there."
+msgstr "Gotowe: plan.md mówi completed, done lub cancelled, każda faza jest ukończona albo go oznaczyłeś. Obszar roboczy planu jeszcze istnieje."
+
+msgid "Done: plan.md says completed, done or cancelled, every phase is done, or you marked it. No workspace is left."
+msgstr "Gotowe: plan.md mówi completed, done lub cancelled, każda faza jest ukończona albo go oznaczyłeś. Nie został żaden obszar roboczy."
 
 msgid "Download"
 msgstr "Pobierz"
@@ -9609,14 +9662,11 @@ msgstr "Wyszukiwanie nie jest dostępne dla tej strony"
 msgid "Finder"
 msgstr "Finder"
 
-msgid "Finish and put on dev"
-msgstr "Dokończ i wrzuć na dev"
-
-msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
-msgstr "Dokończ plan {title} ({key}): uruchom lub wznów sesję dla otwartych faz, doprowadź kontrole do zielonego i scal gałąź z dev."
-
 msgid "Finish review"
 msgstr "Zakończ przegląd"
+
+msgid "Finish the wrap-up"
+msgstr "Dokończ zamknięcie"
 
 msgid "Finished"
 msgstr "Zakończono"
@@ -9970,6 +10020,9 @@ msgstr "Na podstawie migawek worktree przed tą turą i po niej. W tym samym cza
 msgid "From snapshots of the worktree before and after this turn. Another chat worked here at the same time, so this list has only the files this chat edited with its file tools. Other changes are listed apart."
 msgstr "Na podstawie migawek worktree przed tą turą i po niej. W tym samym czasie pracował tu inny czat, więc ta lista zawiera tylko pliki, które ten czat edytował swoimi narzędziami do plików. Pozostałe zmiany są wymienione osobno."
 
+msgid "From Tim, about plan {title} ({key}): {words}"
+msgstr "Od Tima, w sprawie planu {title} ({key}): {words}"
+
 msgid "Front matter hidden. Switch to Markdown to edit it"
 msgstr "Front matter ukryty. Przełącz na Markdown, aby go edytować"
 
@@ -10277,6 +10330,13 @@ msgstr "Przejdź do ustawień integracji ze Slackiem"
 
 msgid "Go to workspace"
 msgstr "Przejdź do obszaru roboczego"
+
+#. placeholder {0}: route.name
+msgid "Goes to the session in {0}."
+msgstr "Trafia do sesji w {0}."
+
+msgid "Goes to the voorman."
+msgstr "Trafia do voormana."
 
 msgid "Google did not grant lasting access. Remove Paradev from your Google account's third-party access and try again."
 msgstr "Google nie przyznało trwałego dostępu. Usuń Paradev z dostępu aplikacji zewnętrznych w koncie Google i spróbuj ponownie."
@@ -10983,6 +11043,10 @@ msgstr "W aplikacji Paradev otwórz <0>Ustawienia → Wygląd → Motyw</0>."
 msgid "in the queue"
 msgstr "w kolejce"
 
+msgctxt "plan status"
+msgid "In the queue"
+msgstr "W kolejce"
+
 msgid "in this period"
 msgstr "w tym okresie"
 
@@ -11560,6 +11624,9 @@ msgstr "Przejdź do wiadomości użytkownika {position}"
 msgid "Just ask"
 msgstr "Po prostu zapytaj"
 
+msgid "Just happened"
+msgstr "Przed chwilą"
+
 msgid "Just me"
 msgstr "Tylko ja"
 
@@ -11700,6 +11767,10 @@ msgstr "Ostatnia aktywność agenta {0}"
 
 msgid "Last agent message"
 msgstr "Ostatnia wiadomość agenta"
+
+#. placeholder {0}: formatElapsed(live.lastChangeAt, now)
+msgid "Last change {0} ago"
+msgstr "Ostatnia zmiana {0} temu"
 
 msgid "Last day of each month"
 msgstr "Ostatni dzień każdego miesiąca"
@@ -12183,6 +12254,10 @@ msgstr "Wyświetlanie listy obszarów roboczych"
 msgid "live"
 msgstr "na żywo"
 
+msgctxt "updates as they happen"
+msgid "live"
+msgstr "na żywo"
+
 msgid "Live"
 msgstr "Na żywo"
 
@@ -12461,6 +12536,10 @@ msgstr "macOS, Windows, Linux"
 msgid "Magenta"
 msgstr "Magenta"
 
+msgctxt "where the work of a plan is"
+msgid "main"
+msgstr "main"
+
 msgid "Main"
 msgstr "Główny"
 
@@ -12490,6 +12569,13 @@ msgstr "zrób z tego główną akcję na stronie"
 
 msgid "Makes the Run button launch this terminal script for matching projects."
 msgstr "Sprawia, że przycisk Uruchom startuje ten skrypt terminala w pasujących projektach."
+
+#. placeholder {0}: route.name
+msgid "Makes workspace {0} and starts a session there."
+msgstr "Tworzy obszar roboczy {0} i uruchamia w nim sesję."
+
+msgid "Making workspace {name}…"
+msgstr "Tworzenie obszaru roboczego {name}…"
 
 msgid "Malware or phishing"
 msgstr "Złośliwe oprogramowanie lub phishing"
@@ -12806,6 +12892,9 @@ msgstr "Wiadomość do {title}"
 
 msgid "Message {title}, or @{groupDevName} to ask its Dev"
 msgstr "Wiadomość do {title} lub @{groupDevName}, aby zapytać jej Dev"
+
+msgid "Message about this plan"
+msgstr "Wiadomość o tym planie"
 
 msgid "Message details"
 msgstr "Szczegóły wiadomości"
@@ -13949,6 +14038,9 @@ msgstr "Nie znaleziono osób."
 msgid "No person recorded"
 msgstr "Nie zapisano osoby"
 
+msgid "No phase of this plan has started yet."
+msgstr "Żadna faza tego planu jeszcze się nie zaczęła."
+
 msgid "No plan reported"
 msgstr "Brak zgłoszonego planu"
 
@@ -14193,14 +14285,17 @@ msgstr "Brak wersji"
 msgid "No versions yet."
 msgstr "Brak wersji."
 
-msgid "No voorman and no workspace for this plan"
-msgstr "Brak voormana i przestrzeni roboczej dla tego planu"
-
 msgid "no word"
 msgstr "brak wieści"
 
 msgid "no word for {elapsed}"
 msgstr "brak wieści od {elapsed}"
+
+msgid "No word for {elapsed} and no workspace"
+msgstr "Brak wieści od {elapsed} i brak obszaru roboczego"
+
+msgid "No word for {elapsed}; the workspace has no session"
+msgstr "Brak wieści od {elapsed}; obszar roboczy nie ma sesji"
 
 msgid "No workspace of this project is open to run it in."
 msgstr "Żaden obszar roboczy tego projektu nie jest otwarty, aby to uruchomić."
@@ -14574,6 +14669,10 @@ msgstr "OK"
 
 msgid "On"
 msgstr "Wł."
+
+msgctxt "where the work of a plan is"
+msgid "On"
+msgstr "Na"
 
 msgid "on {offScopeHostName}, won't run here"
 msgstr "na {offScopeHostName}, nie uruchomi się tutaj"
@@ -15579,6 +15678,10 @@ msgstr "Nadpisz plik"
 msgid "Own answer"
 msgstr "Własna odpowiedź"
 
+msgctxt "where the work of a plan is"
+msgid "own branch"
+msgstr "własna gałąź"
+
 #. placeholder {0}: ownerName ?? t({ message: "a teammate", })
 msgid "Owned by {0}. Only they can edit this automation."
 msgstr "Właściciel: {0}. Tylko ta osoba może edytować tę automatyzację."
@@ -16255,11 +16358,17 @@ msgstr "Plan"
 msgid "Plan {title} ({key}) is done. Check that workspace {workspace} is in dev and clean, then clean it up with your usual five checks. If one fails, tell Tim why."
 msgstr "Plan {title} ({key}) jest gotowy. Sprawdź, czy przestrzeń robocza {workspace} jest w dev i czysta, a potem ją uprzątnij swoimi zwykłymi pięcioma kontrolami. Jeśli któraś zawiedzie, powiedz Timowi dlaczego."
 
+msgid "Plan {title}: phase {n} done"
+msgstr "Plan {title}: faza {n} ukończona"
+
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "Plan i krok pochodzą z pliku statusu prowadzonego przez agenta, kontrole ze skryptów serwera testowego, a worktree z gita."
 
 msgid "Plan done"
 msgstr "Plan zakończony"
+
+msgid "Plan it with the voorman"
+msgstr "Zaplanuj z voormanem"
 
 msgid "Plan restored"
 msgstr "Plan przywrócony"
@@ -16916,8 +17025,17 @@ msgstr "Wypchnięty"
 msgid "Pushing..."
 msgstr "Wykonywanie push…"
 
+msgid "Put plan {title} ({key}) in the queue and start it as soon as there is room."
+msgstr "Wstaw plan {title} ({key}) do kolejki i uruchom go, gdy tylko będzie miejsce."
+
 msgid "Put recurring work on a schedule or an event. Agents run on their own and land in a workspace for you to review."
 msgstr "Ustaw powtarzalną pracę według harmonogramu lub po wystąpieniu zdarzenia. Agenci działają sami, a wynik ląduje w obszarze roboczym do Twojego przeglądu."
+
+msgid "Put the phases that do not wait on the check to work in parallel now"
+msgstr "Puść teraz równolegle do pracy fazy, które nie czekają na kontrolę"
+
+msgid "Puts it in the voorman's queue; he takes it on his next round."
+msgstr "Wstawia go do kolejki voormana; weźmie go w następnej rundzie."
 
 msgid "px"
 msgstr "px"
@@ -16941,6 +17059,9 @@ msgstr "Pytanie {0}: {1}"
 #. placeholder {1}: item.header
 msgid "Question {0}: {1}, answered"
 msgstr "Pytanie {0}: {1}, odpowiedziane"
+
+msgid "Question from {name}"
+msgstr "Pytanie od {name}"
 
 msgid "Questions"
 msgstr "Pytania"
@@ -20585,6 +20706,10 @@ msgstr "Dodaj plik do indeksu"
 msgid "Staged"
 msgstr "Zaindeksowane"
 
+msgctxt "plan status"
+msgid "Stalled"
+msgstr "Stoi"
+
 msgid "Standard action strip for pane headers"
 msgstr "Standardowy pasek akcji dla nagłówków paneli"
 
@@ -20692,6 +20817,9 @@ msgstr "Zacznij od szablonu"
 msgid "Start new session"
 msgstr "Uruchom nową sesję"
 
+msgid "Start now"
+msgstr "Uruchom teraz"
+
 msgid "Start one with +."
 msgstr "Uruchom ją przyciskiem +."
 
@@ -20787,6 +20915,14 @@ msgstr "start {date}"
 
 msgid "Starts a fresh session in this workspace"
 msgstr "Startuje świeżą sesję w tym obszarze roboczym"
+
+#. placeholder {0}: route.name
+msgid "Starts a session in {0} that cleans up."
+msgstr "Uruchamia w {0} sesję, która posprząta."
+
+#. placeholder {0}: route.name
+msgid "Starts a session in {0}."
+msgstr "Uruchamia sesję w {0}."
 
 msgid "Starts at {label} when it next wakes"
 msgstr "Uruchomi się jako {label} przy następnym wybudzeniu"
@@ -21285,6 +21421,9 @@ msgstr "Przejmij kontrolę"
 
 msgid "Take me home"
 msgstr "Zabierz mnie na stronę główną"
+
+msgid "Take out of the queue"
+msgstr "Usuń z kolejki"
 
 msgid "Take screenshot"
 msgstr "Zrób zrzut ekranu"
@@ -21971,6 +22110,9 @@ msgstr "Usługa hosta Paradev zatrzymała się nieoczekiwanie ({cause}) i nie ud
 msgid "serverError.plugins.pluginSourcePathOutside"
 msgstr "Ścieżka musi pozostać wewnątrz repozytorium"
 
+msgid "The plan's workspace is in dev, not in main yet."
+msgstr "Obszar roboczy planu jest w dev, jeszcze nie w main."
+
 msgid "The plugin change did not finish in {seconds} seconds."
 msgstr "Zmiana wtyczki nie zakończyła się w ciągu {seconds} sekund."
 
@@ -22030,6 +22172,9 @@ msgstr "Samojezdna fabryka oprogramowania"
 msgid "The server could not be found"
 msgstr "Nie znaleziono serwera"
 
+msgid "The session is quiet for {elapsed}"
+msgstr "Sesja milczy od {elapsed}"
+
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "Sesja, która zapytała, już nie działa. Voorman to przejmuje."
 
@@ -22088,6 +22233,9 @@ msgstr "Użytkownik chce, aby podpowiedź pokazywała tylko skrót.\n"
 
 msgid "The voorman is starting"
 msgstr "Voorman się uruchamia"
+
+msgid "The work is on branch {name} and not in dev yet."
+msgstr "Praca jest na gałęzi {name} i jeszcze nie w dev."
 
 msgid "The workspace could not be created."
 msgstr "Nie udało się utworzyć obszaru roboczego."
@@ -23079,6 +23227,9 @@ msgctxt "compare page type"
 msgid "Tutorial"
 msgstr "Poradnik"
 
+msgid "Two days without word from a session or the plan files, and nobody works on it."
+msgstr "Dwa dni bez wieści od sesji ani z plików planu i nikt nad nim nie pracuje."
+
 msgid "Two Hands"
 msgstr "Dwie ręce"
 
@@ -23236,6 +23387,10 @@ msgstr "Unikalne"
 
 msgid "unknown"
 msgstr "nieznana"
+
+msgctxt "where the work of a plan is"
+msgid "unknown"
+msgstr "nieznane"
 
 msgid "Unknown"
 msgstr "Nieznana"
@@ -23515,6 +23670,9 @@ msgstr "Zaktualizowano obszar roboczy"
 
 msgid "Updates"
 msgstr "Aktualizacje"
+
+msgid "Updates as soon as a session writes"
+msgstr "Odświeża się, gdy tylko sesja coś zapisze"
 
 msgctxt "Paradev tool"
 msgid "Updating automation"
@@ -24223,6 +24381,9 @@ msgstr "Co stanie się z moimi danymi w Conductor Cloud?"
 msgid "What has to become true"
 msgstr "Co musi się wydarzyć"
 
+msgid "What holds this plan back?"
+msgstr "Co wstrzymuje ten plan?"
+
 msgid "What if my Mac is offline when a trigger fires?"
 msgstr "Co jeśli mój Mac jest offline, gdy zadziała wyzwalacz?"
 
@@ -24501,6 +24662,10 @@ msgstr "obszar roboczy"
 
 msgid "Workspace"
 msgstr "Obszar roboczy"
+
+#. placeholder {0}: model.plan.title
+msgid "Workspace {name} is ready; a session works on {0}"
+msgstr "Obszar roboczy {name} jest gotowy; sesja pracuje nad {0}"
 
 msgid "Workspace accent-color picker"
 msgstr "Wybór koloru akcentu obszaru roboczego"
@@ -24860,6 +25025,9 @@ msgstr "Aby łączyć konta, musisz należeć do organizacji."
 
 msgid "You need to be part of an organization to use integrations."
 msgstr "Aby korzystać z integracji, trzeba należeć do organizacji."
+
+msgid "You put it in the voorman's queue. He starts it when there is room."
+msgstr "Wstawiłeś go do kolejki voormana. Uruchomi go, gdy będzie miejsce."
 
 msgid "You should be a member of at least one team"
 msgstr "Musisz być członkiem co najmniej jednego zespołu"

@@ -554,6 +554,10 @@ msgid "{0} is building self-improving software. It starts with giving engineers 
 msgstr "{0}, kendini geliştiren yazılım üretiyor. Bu, mühendislere zamanla ihtiyaçlarına uyum sağlayan en iyi araçları vermekle başlıyor. Sevdiğimiz bir araç geliştiren 3 eski YC CTO'suyuz."
 
 #. placeholder {0}: model.plan.title
+msgid "{0} is in the voorman's queue"
+msgstr "{0}, voorman'ın kuyruğunda"
+
+#. placeholder {0}: model.plan.title
 msgid "{0} is marked as done"
 msgstr "{0} tamamlandı olarak işaretlendi"
 
@@ -1360,6 +1364,12 @@ msgstr "{name} geçti"
 msgid "{name} plugin"
 msgstr "{name} eklentisi"
 
+msgid "{name} started phase {n}"
+msgstr "{name}, {n}. aşamaya başladı"
+
+msgid "{name} started phase {n} · {phaseName}"
+msgstr "{name}, {n}. aşamaya başladı · {phaseName}"
+
 msgid "{name} started working"
 msgstr "{name} çalışmaya başladı"
 
@@ -1953,6 +1963,9 @@ msgstr "Bir sohbet konuşmanın ortasında başka bir sağlayıcıya geçemez. Y
 msgid "A chat interface for Claude Code, Codex, OpenCode, and Pi. Picks up your Claude Code sessions."
 msgstr "Claude Code, Codex, OpenCode ve Pi için bir sohbet arayüzü. Claude Code oturumlarınızı devralır."
 
+msgid "A check of this plan runs, or waits in the queue of the check server."
+msgstr "Bu planın bir kontrolü çalışıyor ya da kontrol sunucusunun kuyruğunda bekliyor."
+
 msgid "A check that says running has not reported for hours. The run is probably over, but nobody wrote the result. Ask the session to fetch the result."
 msgstr "Çalışıyor görünen bir denetim saatlerdir rapor vermedi. Çalışma büyük olasılıkla bitti ama sonucu kimse yazmadı. Oturumdan sonucu almasını isteyin."
 
@@ -2013,6 +2026,9 @@ msgstr "Üretim değişikliklerinin çoğu, hiçbir insan farkı okumadan birle�
 
 msgid "A manifest and a few skill files. Paradev puts it where every agent looks."
 msgstr "Bir manifest ve birkaç beceri dosyası. Paradev onu her ajanın baktığı yere koyar."
+
+msgid "A message to the voorman about this plan…"
+msgstr "Bu plan hakkında voorman'a bir mesaj…"
 
 msgid "A new version of Paradev is out. Reload to continue."
 msgstr "Paradev'in yeni bir sürümü çıktı. Devam etmek için yeniden yükleyin."
@@ -2078,9 +2094,15 @@ msgstr "Token başına faturalandırılan ayrı bir profil. Anahtar {0} CLI içi
 msgid "A separate profile that shares your skills, plugins, MCP servers, and settings."
 msgstr "Becerilerinizi, eklentilerinizi, MCP sunucularınızı ve ayarlarınızı paylaşan ayrı bir profil."
 
-#. placeholder {0}: target.name
+msgid "A session asks you something, or an action of this plan waits on you."
+msgstr "Bir oturum size bir şey soruyor ya da bu planın bir eylemi sizi bekliyor."
+
+#. placeholder {0}: route.name
 msgid "A session starts in {0}"
 msgstr "{0} içinde bir oturum başlıyor"
+
+msgid "A session works on this plan, or the plan or its sessions had word in the last two days."
+msgstr "Bu plan üzerinde bir oturum çalışıyor ya da plan veya oturumları son iki günde ses verdi."
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Görev anahtarı 1 ila 5 harf veya rakamdan oluşur ve bir harfle başlar."
@@ -3973,6 +3995,12 @@ msgstr "Dal"
 msgid "Branch \"{0}\" is not on this device or on {1}. Only pushed commits can be restored."
 msgstr "\"{0}\" dalı bu cihazda da {1} üzerinde de yok. Yalnızca gönderilmiş commit'ler geri yüklenebilir."
 
+msgid "Branch {name} is in dev, not in main yet."
+msgstr "{name} dalı dev'de, henüz main'de değil."
+
+msgid "Branch {name} is in main."
+msgstr "{name} dalı main'de."
+
 msgid "Branch behavior for new workspaces on this device. Projects can override the prefix individually."
 msgstr "Bu cihazdaki yeni çalışma alanları için dal davranışı. Projeler ön eki tek tek geçersiz kılabilir."
 
@@ -4194,6 +4222,9 @@ msgstr "{author} tarafından · {submittedBy} gönderdi · {addedOn} eklendi"
 
 msgid "By authorizing, you allow this application to access your data according to its terms of service and privacy policy."
 msgstr "Yetkilendirerek, bu uygulamanın hizmet şartlarına ve gizlilik politikasına uygun olarak verilerinize erişmesine izin vermiş olursunuz."
+
+msgid "By branch"
+msgstr "Dala göre"
 
 msgid "By clicking continue, you agree to our <0>Terms of Service</0> and <1>Privacy Policy</1>."
 msgstr "Devam'a tıklayarak <0>Hizmet Şartları</0> ve <1>Gizlilik Politikası</1> belgelerimizi kabul edersiniz."
@@ -4603,6 +4634,12 @@ msgstr "Sohbetler ve görevler {agents} gerektirir. Bunu daha sonra Ayarlar → 
 
 msgid "Check"
 msgstr "Kontrol"
+
+msgid "Check {checkName} failed in {name}"
+msgstr "{checkName} kontrolü {name} içinde başarısız"
+
+msgid "Check {checkName} passed in {name}"
+msgstr "{checkName} kontrolü {name} içinde geçti"
 
 msgid "Check again"
 msgstr "Yeniden denetle"
@@ -5402,18 +5439,11 @@ msgstr "Komutlar"
 msgid "Commands for {0}"
 msgstr "{0} için komutlar"
 
-msgid "Commands go to the voorman."
-msgstr "Komutlar voorman'a gider."
-
 msgid "Commands only"
 msgstr "Yalnızca komutlar"
 
 msgid "Commands run for workspace setup, teardown, and the Run button."
 msgstr "Çalışma alanı kurulumu, kapatması ve Çalıştır düğmesi için çalıştırılan komutlar."
-
-#. placeholder {0}: target.name
-msgid "Commands start a session in {0}."
-msgstr "Komutlar {0} içinde bir oturum başlatır."
 
 msgid "Comment"
 msgstr "Yorum yap"
@@ -5889,6 +5919,10 @@ msgstr "Bağlam penceresi: {percent} kullanıldı"
 msgid "Continue"
 msgstr "Devam et"
 
+msgctxt "a stalled plan"
+msgid "Continue"
+msgstr "Devam et"
+
 msgctxt "automation session mode"
 msgid "Continue"
 msgstr "Devam et"
@@ -5898,6 +5932,12 @@ msgstr "Tarayıcıda devam et"
 
 msgid "Continue in your browser"
 msgstr "Tarayıcınızda devam edin"
+
+msgid "Continue plan {title} ({key}) from phase {n}: {phaseTitle}. Follow the rules of the repo; questions go to the voorman."
+msgstr "{title} ({key}) planına {n}. aşamadan devam et: {phaseTitle}. Deponun kurallarına uy; sorular voorman'a gider."
+
+msgid "Continue plan {title} ({key}). Follow the rules of the repo; questions go to the voorman."
+msgstr "{title} ({key}) planına devam et. Deponun kurallarına uy; sorular voorman'a gider."
 
 msgid "Continue this chat on another login"
 msgstr "Bu sohbete başka bir hesapla devam et"
@@ -5927,6 +5967,9 @@ msgstr "GitHub ile devam et"
 
 msgid "Continue with Google"
 msgstr "Google ile devam et"
+
+msgid "Continue with phase {n}"
+msgstr "{n}. aşamayla devam et"
 
 msgid "Continuing"
 msgstr "Devam ediyor"
@@ -7812,6 +7855,10 @@ msgstr "Ayrıntılar veya bir issue ya da pull request için @"
 msgid "Detect your physical location"
 msgstr "Fiziksel konumunuzu algılama"
 
+msgctxt "where the work of a plan is"
+msgid "dev"
+msgstr "dev"
+
 msgid "Dev"
 msgstr "Geliştirme"
 
@@ -8149,6 +8196,12 @@ msgstr "Bitti (isShimmering=false)"
 
 msgid "Done, not cleaned up"
 msgstr "Bitti, temizlenmedi"
+
+msgid "Done: plan.md says completed, done or cancelled, every phase is done, or you marked it. A workspace of the plan is still there."
+msgstr "Tamamlandı: plan.md completed, done veya cancelled diyor, her aşama bitti ya da siz işaretlediniz. Planın bir çalışma alanı hâlâ duruyor."
+
+msgid "Done: plan.md says completed, done or cancelled, every phase is done, or you marked it. No workspace is left."
+msgstr "Tamamlandı: plan.md completed, done veya cancelled diyor, her aşama bitti ya da siz işaretlediniz. Hiç çalışma alanı kalmadı."
 
 msgid "Download"
 msgstr "İndir"
@@ -9609,14 +9662,11 @@ msgstr "Bu sayfada arama kullanılamıyor"
 msgid "Finder"
 msgstr "Finder"
 
-msgid "Finish and put on dev"
-msgstr "Bitir ve dev'e al"
-
-msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
-msgstr "{title} ({key}) planını bitir: açık aşamalar için bir oturum başlat veya sürdür, kontrolleri yeşile getir ve dalı dev'e birleştir."
-
 msgid "Finish review"
 msgstr "İncelemeyi bitir"
+
+msgid "Finish the wrap-up"
+msgstr "Kapanışı bitir"
 
 msgid "Finished"
 msgstr "Tamamlandı"
@@ -9970,6 +10020,9 @@ msgstr "Bu turdan önceki ve sonraki worktree anlık görüntülerinden alındı
 msgid "From snapshots of the worktree before and after this turn. Another chat worked here at the same time, so this list has only the files this chat edited with its file tools. Other changes are listed apart."
 msgstr "Bu turdan önceki ve sonraki worktree anlık görüntülerinden alındı. Aynı anda burada başka bir sohbet çalıştı, bu yüzden bu liste yalnızca bu sohbetin dosya araçlarıyla düzenlediği dosyaları içerir. Diğer değişiklikler ayrı listelenir."
 
+msgid "From Tim, about plan {title} ({key}): {words}"
+msgstr "Tim'den, {title} ({key}) planı hakkında: {words}"
+
 msgid "Front matter hidden. Switch to Markdown to edit it"
 msgstr "Front matter gizli. Düzenlemek için Markdown'a geçin"
 
@@ -10277,6 +10330,13 @@ msgstr "Slack entegrasyon ayarlarına git"
 
 msgid "Go to workspace"
 msgstr "Çalışma alanına git"
+
+#. placeholder {0}: route.name
+msgid "Goes to the session in {0}."
+msgstr "{0} içindeki oturuma gider."
+
+msgid "Goes to the voorman."
+msgstr "Voorman'a gider."
 
 msgid "Google did not grant lasting access. Remove Paradev from your Google account's third-party access and try again."
 msgstr "Google kalıcı erişim vermedi. Paradev'i Google hesabınızın üçüncü taraf erişiminden kaldırıp yeniden deneyin."
@@ -10983,6 +11043,10 @@ msgstr "Paradev masaüstü uygulamasında <0>Ayarlar → Görünüm → Tema</0>
 msgid "in the queue"
 msgstr "sırada"
 
+msgctxt "plan status"
+msgid "In the queue"
+msgstr "Kuyrukta"
+
 msgid "in this period"
 msgstr "bu dönemde"
 
@@ -11560,6 +11624,9 @@ msgstr "{position} numaralı kullanıcı mesajına git"
 msgid "Just ask"
 msgstr "Sadece sorun"
 
+msgid "Just happened"
+msgstr "Az önce oldu"
+
 msgid "Just me"
 msgstr "Yalnızca ben"
 
@@ -11700,6 +11767,10 @@ msgstr "Son ajan etkinliği {0}"
 
 msgid "Last agent message"
 msgstr "Son ajan mesajı"
+
+#. placeholder {0}: formatElapsed(live.lastChangeAt, now)
+msgid "Last change {0} ago"
+msgstr "Son değişiklik {0} önce"
 
 msgid "Last day of each month"
 msgstr "Her ayın son günü"
@@ -12183,6 +12254,10 @@ msgstr "Çalışma alanları listeleniyor"
 msgid "live"
 msgstr "canlı"
 
+msgctxt "updates as they happen"
+msgid "live"
+msgstr "canlı"
+
 msgid "Live"
 msgstr "Canlı"
 
@@ -12461,6 +12536,10 @@ msgstr "macOS, Windows, Linux"
 msgid "Magenta"
 msgstr "Macenta"
 
+msgctxt "where the work of a plan is"
+msgid "main"
+msgstr "main"
+
 msgid "Main"
 msgstr "Ana"
 
@@ -12490,6 +12569,13 @@ msgstr "bunu sayfadaki ana eylem yap"
 
 msgid "Makes the Run button launch this terminal script for matching projects."
 msgstr "Çalıştır düğmesinin, eşleşen projelerde bu terminal betiğini başlatmasını sağlar."
+
+#. placeholder {0}: route.name
+msgid "Makes workspace {0} and starts a session there."
+msgstr "{0} çalışma alanını oluşturur ve orada bir oturum başlatır."
+
+msgid "Making workspace {name}…"
+msgstr "{name} çalışma alanı oluşturuluyor…"
 
 msgid "Malware or phishing"
 msgstr "Kötü amaçlı yazılım veya kimlik avı"
@@ -12806,6 +12892,9 @@ msgstr "{title} için mesaj"
 
 msgid "Message {title}, or @{groupDevName} to ask its Dev"
 msgstr "{title} için mesaj veya Dev'ine sormak için @{groupDevName}"
+
+msgid "Message about this plan"
+msgstr "Bu plan hakkında mesaj"
 
 msgid "Message details"
 msgstr "Mesaj ayrıntıları"
@@ -13949,6 +14038,9 @@ msgstr "Kişi bulunamadı."
 msgid "No person recorded"
 msgstr "Kayıtlı kişi yok"
 
+msgid "No phase of this plan has started yet."
+msgstr "Bu planın henüz hiçbir aşaması başlamadı."
+
 msgid "No plan reported"
 msgstr "Bildirilen plan yok"
 
@@ -14193,14 +14285,17 @@ msgstr "Henüz sürüm yok"
 msgid "No versions yet."
 msgstr "Henüz sürüm yok."
 
-msgid "No voorman and no workspace for this plan"
-msgstr "Bu plan için voorman da çalışma alanı da yok"
-
 msgid "no word"
 msgstr "haber yok"
 
 msgid "no word for {elapsed}"
 msgstr "{elapsed} süredir haber yok"
+
+msgid "No word for {elapsed} and no workspace"
+msgstr "{elapsed} boyunca ses yok ve çalışma alanı yok"
+
+msgid "No word for {elapsed}; the workspace has no session"
+msgstr "{elapsed} boyunca ses yok; çalışma alanında oturum yok"
 
 msgid "No workspace of this project is open to run it in."
 msgstr "Bu projenin çalışır durumda bir çalışma alanı yok, bu yüzden çalıştırılamıyor."
@@ -14574,6 +14669,10 @@ msgstr "Tamam"
 
 msgid "On"
 msgstr "Açık"
+
+msgctxt "where the work of a plan is"
+msgid "On"
+msgstr "Nerede"
 
 msgid "on {offScopeHostName}, won't run here"
 msgstr "{offScopeHostName} üzerinde, burada çalışmaz"
@@ -15579,6 +15678,10 @@ msgstr "Dosyanın üzerine yaz"
 msgid "Own answer"
 msgstr "Kendi yanıtınız"
 
+msgctxt "where the work of a plan is"
+msgid "own branch"
+msgstr "kendi dalı"
+
 #. placeholder {0}: ownerName ?? t({ message: "a teammate", })
 msgid "Owned by {0}. Only they can edit this automation."
 msgstr "Sahibi: {0}. Bu otomasyonu yalnızca o düzenleyebilir."
@@ -16255,11 +16358,17 @@ msgstr "Plan"
 msgid "Plan {title} ({key}) is done. Check that workspace {workspace} is in dev and clean, then clean it up with your usual five checks. If one fails, tell Tim why."
 msgstr "{title} ({key}) planı bitti. {workspace} çalışma alanının dev'de ve temiz olduğunu kontrol et, sonra her zamanki beş kontrolünle temizle. Biri başarısız olursa Tim'e nedenini söyle."
 
+msgid "Plan {title}: phase {n} done"
+msgstr "{title} planı: {n}. aşama tamamlandı"
+
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "Plan ve adım ajanın tuttuğu durum dosyasından, kontroller test sunucusu betiklerinden, worktree ise git'ten gelir."
 
 msgid "Plan done"
 msgstr "Plan tamamlandı"
+
+msgid "Plan it with the voorman"
+msgstr "Voorman ile planla"
 
 msgid "Plan restored"
 msgstr "Plan geri yüklendi"
@@ -16916,8 +17025,17 @@ msgstr "Push edildi"
 msgid "Pushing..."
 msgstr "Push ediliyor…"
 
+msgid "Put plan {title} ({key}) in the queue and start it as soon as there is room."
+msgstr "{title} ({key}) planını kuyruğa koy ve yer açılır açılmaz başlat."
+
 msgid "Put recurring work on a schedule or an event. Agents run on their own and land in a workspace for you to review."
 msgstr "Tekrarlayan işleri bir zamanlamaya veya olaya bağlayın. Ajanlar kendi başına çalışır ve sonuç, incelemeniz için bir çalışma alanına düşer."
+
+msgid "Put the phases that do not wait on the check to work in parallel now"
+msgstr "Kontrolü beklemeyen aşamaları şimdi paralel olarak çalıştır"
+
+msgid "Puts it in the voorman's queue; he takes it on his next round."
+msgstr "Voorman'ın kuyruğuna koyar; bir sonraki turunda ele alır."
 
 msgid "px"
 msgstr "px"
@@ -16941,6 +17059,9 @@ msgstr "Soru {0}: {1}"
 #. placeholder {1}: item.header
 msgid "Question {0}: {1}, answered"
 msgstr "Soru {0}: {1}, yanıtlandı"
+
+msgid "Question from {name}"
+msgstr "{name} oturumundan soru"
 
 msgid "Questions"
 msgstr "Sorular"
@@ -20585,6 +20706,10 @@ msgstr "Dosyayı hazırla"
 msgid "Staged"
 msgstr "Hazırlanmış"
 
+msgctxt "plan status"
+msgid "Stalled"
+msgstr "Durdu"
+
 msgid "Standard action strip for pane headers"
 msgstr "Bölme başlıkları için standart eylem şeridi"
 
@@ -20692,6 +20817,9 @@ msgstr "Şablondan başla"
 msgid "Start new session"
 msgstr "Yeni oturum başlat"
 
+msgid "Start now"
+msgstr "Şimdi başlat"
+
 msgid "Start one with +."
 msgstr "+ ile bir tane başlatın."
 
@@ -20787,6 +20915,14 @@ msgstr "{date} tarihinde başlıyor"
 
 msgid "Starts a fresh session in this workspace"
 msgstr "Bu çalışma alanında yeni bir oturum başlatır"
+
+#. placeholder {0}: route.name
+msgid "Starts a session in {0} that cleans up."
+msgstr "{0} içinde temizlik yapan bir oturum başlatır."
+
+#. placeholder {0}: route.name
+msgid "Starts a session in {0}."
+msgstr "{0} içinde bir oturum başlatır."
 
 msgid "Starts at {label} when it next wakes"
 msgstr "Bir sonraki uyanışında {label} boyutunda başlayacak"
@@ -21285,6 +21421,9 @@ msgstr "Kontrolü al"
 
 msgid "Take me home"
 msgstr "Beni ana sayfaya götür"
+
+msgid "Take out of the queue"
+msgstr "Kuyruktan çıkar"
 
 msgid "Take screenshot"
 msgstr "Ekran görüntüsü al"
@@ -21971,6 +22110,9 @@ msgstr "Paradev host hizmeti beklenmedik şekilde durdu ({cause}) ve otomatik ol
 msgid "serverError.plugins.pluginSourcePathOutside"
 msgstr "Yol deponun içinde kalmalı"
 
+msgid "The plan's workspace is in dev, not in main yet."
+msgstr "Planın çalışma alanı dev'de, henüz main'de değil."
+
 msgid "The plugin change did not finish in {seconds} seconds."
 msgstr "Eklenti değişikliği {seconds} saniye içinde tamamlanmadı."
 
@@ -22030,6 +22172,9 @@ msgstr "Kendi kendini süren yazılım fabrikası"
 msgid "The server could not be found"
 msgstr "Sunucu bulunamadı"
 
+msgid "The session is quiet for {elapsed}"
+msgstr "Oturum {elapsed} süredir sessiz"
+
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "Soran oturum artık çalışmıyor. Voorman devralır."
 
@@ -22088,6 +22233,9 @@ msgstr "Kullanıcı ipucunun yalnızca kısayolu göstermesini istiyor.\n"
 
 msgid "The voorman is starting"
 msgstr "Voorman başlatılıyor"
+
+msgid "The work is on branch {name} and not in dev yet."
+msgstr "Çalışma {name} dalında ve henüz dev'de değil."
 
 msgid "The workspace could not be created."
 msgstr "Çalışma alanı oluşturulamadı."
@@ -23079,6 +23227,9 @@ msgctxt "compare page type"
 msgid "Tutorial"
 msgstr "Eğitim"
 
+msgid "Two days without word from a session or the plan files, and nobody works on it."
+msgstr "İki gündür bir oturumdan ya da plan dosyalarından ses yok ve kimse üzerinde çalışmıyor."
+
 msgid "Two Hands"
 msgstr "İki el"
 
@@ -23234,6 +23385,10 @@ msgstr "Kaldırma başarısız"
 msgid "Unique"
 msgstr "Benzersiz"
 
+msgid "unknown"
+msgstr "bilinmiyor"
+
+msgctxt "where the work of a plan is"
 msgid "unknown"
 msgstr "bilinmiyor"
 
@@ -23515,6 +23670,9 @@ msgstr "Çalışma alanı güncellendi"
 
 msgid "Updates"
 msgstr "Güncellemeler"
+
+msgid "Updates as soon as a session writes"
+msgstr "Bir oturum yazar yazmaz güncellenir"
 
 msgctxt "Paradev tool"
 msgid "Updating automation"
@@ -24223,6 +24381,9 @@ msgstr "Conductor Cloud verilerime ne olacak?"
 msgid "What has to become true"
 msgstr "Neyin gerçekleşmesi gerekiyor"
 
+msgid "What holds this plan back?"
+msgstr "Bu planı ne durduruyor?"
+
 msgid "What if my Mac is offline when a trigger fires?"
 msgstr "Bir tetikleyici çalıştığında Mac'im çevrimdışıysa ne olur?"
 
@@ -24501,6 +24662,10 @@ msgstr "çalışma alanı"
 
 msgid "Workspace"
 msgstr "Çalışma alanı"
+
+#. placeholder {0}: model.plan.title
+msgid "Workspace {name} is ready; a session works on {0}"
+msgstr "{name} çalışma alanı hazır; bir oturum {0} üzerinde çalışıyor"
 
 msgid "Workspace accent-color picker"
 msgstr "Çalışma alanı vurgu rengi seçici"
@@ -24860,6 +25025,9 @@ msgstr "Hesap bağlamak için bir organizasyona üye olmanız gerekir."
 
 msgid "You need to be part of an organization to use integrations."
 msgstr "Entegrasyonları kullanmak için bir kuruluşun parçası olmanız gerekir."
+
+msgid "You put it in the voorman's queue. He starts it when there is room."
+msgstr "Voorman'ın kuyruğuna koydunuz. Yer açılınca başlatır."
 
 msgid "You should be a member of at least one team"
 msgstr "En az bir takımın üyesi olmalısınız"

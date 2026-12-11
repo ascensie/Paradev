@@ -554,6 +554,10 @@ msgid "{0} is building self-improving software. It starts with giving engineers 
 msgstr "{0} sedang membangun perangkat lunak yang memperbaiki dirinya sendiri. Dimulai dengan memberi engineer alat terbaik yang menyesuaikan diri dengan kebutuhan mereka seiring waktu. Kami bertiga mantan CTO YC yang membangun alat yang kami cintai."
 
 #. placeholder {0}: model.plan.title
+msgid "{0} is in the voorman's queue"
+msgstr "{0} ada di antrean voorman"
+
+#. placeholder {0}: model.plan.title
 msgid "{0} is marked as done"
 msgstr "{0} ditandai selesai"
 
@@ -1360,6 +1364,12 @@ msgstr "{name} lulus"
 msgid "{name} plugin"
 msgstr "Plugin {name}"
 
+msgid "{name} started phase {n}"
+msgstr "{name} memulai fase {n}"
+
+msgid "{name} started phase {n} · {phaseName}"
+msgstr "{name} memulai fase {n} · {phaseName}"
+
 msgid "{name} started working"
 msgstr "{name} mulai bekerja"
 
@@ -1953,6 +1963,9 @@ msgstr "Chat tidak bisa beralih ke penyedia lain di tengah jalan. Mulai chat {la
 msgid "A chat interface for Claude Code, Codex, OpenCode, and Pi. Picks up your Claude Code sessions."
 msgstr "Antarmuka chat untuk Claude Code, Codex, OpenCode, dan Pi. Melanjutkan sesi Claude Code Anda."
 
+msgid "A check of this plan runs, or waits in the queue of the check server."
+msgstr "Check untuk rencana ini sedang berjalan, atau menunggu di antrean server check."
+
 msgid "A check that says running has not reported for hours. The run is probably over, but nobody wrote the result. Ask the session to fetch the result."
 msgstr "Pemeriksaan yang tercatat berjalan sudah berjam-jam tidak melapor. Kemungkinan sudah selesai, tetapi hasilnya tidak dicatat. Minta sesi untuk mengambil hasilnya."
 
@@ -2013,6 +2026,9 @@ msgstr "Mayoritas perubahan produksi di-merge tanpa ada manusia yang membaca dif
 
 msgid "A manifest and a few skill files. Paradev puts it where every agent looks."
 msgstr "Sebuah manifest dan beberapa file skill. Paradev menaruhnya di tempat setiap agen mencarinya."
+
+msgid "A message to the voorman about this plan…"
+msgstr "Pesan untuk voorman tentang rencana ini…"
 
 msgid "A new version of Paradev is out. Reload to continue."
 msgstr "Versi baru Paradev sudah tersedia. Muat ulang untuk melanjutkan."
@@ -2078,9 +2094,15 @@ msgstr "Profil terpisah yang ditagih per token. Kunci tetap berada di CLI {0}."
 msgid "A separate profile that shares your skills, plugins, MCP servers, and settings."
 msgstr "Profil terpisah yang berbagi skill, plugin, server MCP, dan pengaturan Anda."
 
-#. placeholder {0}: target.name
+msgid "A session asks you something, or an action of this plan waits on you."
+msgstr "Sebuah sesi menanyakan sesuatu kepada Anda, atau sebuah tindakan dari rencana ini menunggu Anda."
+
+#. placeholder {0}: route.name
 msgid "A session starts in {0}"
 msgstr "Sesi dimulai di {0}"
+
+msgid "A session works on this plan, or the plan or its sessions had word in the last two days."
+msgstr "Sebuah sesi mengerjakan rencana ini, atau rencana atau sesinya memberi kabar dalam dua hari terakhir."
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Kunci tugas terdiri dari 1 hingga 5 huruf atau angka dan diawali huruf."
@@ -3973,6 +3995,12 @@ msgstr "Branch"
 msgid "Branch \"{0}\" is not on this device or on {1}. Only pushed commits can be restored."
 msgstr "Branch \"{0}\" tidak ada di perangkat ini maupun di {1}. Hanya commit yang sudah di-push yang bisa dipulihkan."
 
+msgid "Branch {name} is in dev, not in main yet."
+msgstr "Branch {name} ada di dev, belum di main."
+
+msgid "Branch {name} is in main."
+msgstr "Branch {name} ada di main."
+
 msgid "Branch behavior for new workspaces on this device. Projects can override the prefix individually."
 msgstr "Perilaku branch untuk workspace baru di perangkat ini. Tiap proyek bisa menimpa prefix-nya sendiri."
 
@@ -4194,6 +4222,9 @@ msgstr "oleh {author} · dikirim oleh {submittedBy} · ditambahkan {addedOn}"
 
 msgid "By authorizing, you allow this application to access your data according to its terms of service and privacy policy."
 msgstr "Dengan memberi otorisasi, Anda mengizinkan aplikasi ini mengakses data Anda sesuai ketentuan layanan dan kebijakan privasinya."
+
+msgid "By branch"
+msgstr "Per branch"
 
 msgid "By clicking continue, you agree to our <0>Terms of Service</0> and <1>Privacy Policy</1>."
 msgstr "Dengan mengklik lanjutkan, Anda menyetujui <0>Ketentuan Layanan</0> dan <1>Kebijakan Privasi</1> kami."
@@ -4603,6 +4634,12 @@ msgstr "Chat dan tugas membutuhkan {agents}. Anda bisa memasangnya nanti di Peng
 
 msgid "Check"
 msgstr "Pemeriksaan"
+
+msgid "Check {checkName} failed in {name}"
+msgstr "Check {checkName} gagal di {name}"
+
+msgid "Check {checkName} passed in {name}"
+msgstr "Check {checkName} lolos di {name}"
 
 msgid "Check again"
 msgstr "Periksa lagi"
@@ -5402,18 +5439,11 @@ msgstr "Perintah"
 msgid "Commands for {0}"
 msgstr "Perintah untuk {0}"
 
-msgid "Commands go to the voorman."
-msgstr "Perintah dikirim ke voorman."
-
 msgid "Commands only"
 msgstr "Hanya perintah"
 
 msgid "Commands run for workspace setup, teardown, and the Run button."
 msgstr "Perintah yang dijalankan untuk setup workspace, teardown, dan tombol Run."
-
-#. placeholder {0}: target.name
-msgid "Commands start a session in {0}."
-msgstr "Perintah memulai sesi di {0}."
 
 msgid "Comment"
 msgstr "Komentar"
@@ -5889,6 +5919,10 @@ msgstr "Jendela konteks: {percent} terpakai"
 msgid "Continue"
 msgstr "Lanjutkan"
 
+msgctxt "a stalled plan"
+msgid "Continue"
+msgstr "Lanjutkan"
+
 msgctxt "automation session mode"
 msgid "Continue"
 msgstr "Lanjutkan"
@@ -5898,6 +5932,12 @@ msgstr "Lanjutkan di browser"
 
 msgid "Continue in your browser"
 msgstr "Lanjutkan di browser Anda"
+
+msgid "Continue plan {title} ({key}) from phase {n}: {phaseTitle}. Follow the rules of the repo; questions go to the voorman."
+msgstr "Lanjutkan rencana {title} ({key}) dari fase {n}: {phaseTitle}. Ikuti aturan repo; pertanyaan ke voorman."
+
+msgid "Continue plan {title} ({key}). Follow the rules of the repo; questions go to the voorman."
+msgstr "Lanjutkan rencana {title} ({key}). Ikuti aturan repo; pertanyaan ke voorman."
 
 msgid "Continue this chat on another login"
 msgstr "Lanjutkan chat ini dengan login lain"
@@ -5927,6 +5967,9 @@ msgstr "Lanjutkan dengan GitHub"
 
 msgid "Continue with Google"
 msgstr "Lanjutkan dengan Google"
+
+msgid "Continue with phase {n}"
+msgstr "Lanjutkan dengan fase {n}"
 
 msgid "Continuing"
 msgstr "Berlanjut"
@@ -7812,6 +7855,10 @@ msgstr "Detail, atau @ untuk issue atau pull request"
 msgid "Detect your physical location"
 msgstr "Mendeteksi lokasi fisik Anda"
 
+msgctxt "where the work of a plan is"
+msgid "dev"
+msgstr "dev"
+
 msgid "Dev"
 msgstr "Dev"
 
@@ -8149,6 +8196,12 @@ msgstr "Selesai (isShimmering=false)"
 
 msgid "Done, not cleaned up"
 msgstr "Selesai, belum dibersihkan"
+
+msgid "Done: plan.md says completed, done or cancelled, every phase is done, or you marked it. A workspace of the plan is still there."
+msgstr "Selesai: plan.md menyebut completed, done, atau cancelled, setiap fase selesai, atau Anda menandainya. Masih ada workspace dari rencana ini."
+
+msgid "Done: plan.md says completed, done or cancelled, every phase is done, or you marked it. No workspace is left."
+msgstr "Selesai: plan.md menyebut completed, done, atau cancelled, setiap fase selesai, atau Anda menandainya. Tidak ada workspace yang tersisa."
 
 msgid "Download"
 msgstr "Unduh"
@@ -9609,14 +9662,11 @@ msgstr "Pencarian tidak tersedia untuk halaman ini"
 msgid "Finder"
 msgstr "Finder"
 
-msgid "Finish and put on dev"
-msgstr "Selesaikan dan masukkan ke dev"
-
-msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
-msgstr "Selesaikan rencana {title} ({key}): mulai atau lanjutkan sesi untuk fase yang terbuka, buat pemeriksaan hijau, dan gabungkan branch ke dev."
-
 msgid "Finish review"
 msgstr "Selesaikan review"
+
+msgid "Finish the wrap-up"
+msgstr "Selesaikan penutupan"
 
 msgid "Finished"
 msgstr "Selesai"
@@ -9970,6 +10020,9 @@ msgstr "Dari snapshot worktree sebelum dan sesudah giliran ini. Chat lain bekerj
 msgid "From snapshots of the worktree before and after this turn. Another chat worked here at the same time, so this list has only the files this chat edited with its file tools. Other changes are listed apart."
 msgstr "Dari snapshot worktree sebelum dan sesudah giliran ini. Chat lain bekerja di sini pada saat yang sama, jadi daftar ini hanya berisi file yang diedit chat ini dengan alat filenya. Perubahan lain dicantumkan terpisah."
 
+msgid "From Tim, about plan {title} ({key}): {words}"
+msgstr "Dari Tim, tentang rencana {title} ({key}): {words}"
+
 msgid "Front matter hidden. Switch to Markdown to edit it"
 msgstr "Front matter disembunyikan. Beralih ke Markdown untuk mengeditnya"
 
@@ -10277,6 +10330,13 @@ msgstr "Ke pengaturan integrasi Slack"
 
 msgid "Go to workspace"
 msgstr "Ke workspace"
+
+#. placeholder {0}: route.name
+msgid "Goes to the session in {0}."
+msgstr "Dikirim ke sesi di {0}."
+
+msgid "Goes to the voorman."
+msgstr "Dikirim ke voorman."
 
 msgid "Google did not grant lasting access. Remove Paradev from your Google account's third-party access and try again."
 msgstr "Google tidak memberikan akses jangka panjang. Hapus Paradev dari akses pihak ketiga di akun Google Anda lalu coba lagi."
@@ -10983,6 +11043,10 @@ msgstr "Di aplikasi desktop Paradev, buka <0>Pengaturan → Tampilan → Tema</0
 msgid "in the queue"
 msgstr "dalam antrean"
 
+msgctxt "plan status"
+msgid "In the queue"
+msgstr "Dalam antrean"
+
 msgid "in this period"
 msgstr "pada periode ini"
 
@@ -11560,6 +11624,9 @@ msgstr "Lompat ke pesan pengguna {position}"
 msgid "Just ask"
 msgstr "Tinggal minta"
 
+msgid "Just happened"
+msgstr "Baru saja terjadi"
+
 msgid "Just me"
 msgstr "Saya saja"
 
@@ -11700,6 +11767,10 @@ msgstr "Aktivitas agen terakhir {0}"
 
 msgid "Last agent message"
 msgstr "Pesan agen terakhir"
+
+#. placeholder {0}: formatElapsed(live.lastChangeAt, now)
+msgid "Last change {0} ago"
+msgstr "Perubahan terakhir {0} lalu"
 
 msgid "Last day of each month"
 msgstr "Hari terakhir tiap bulan"
@@ -12183,6 +12254,10 @@ msgstr "Sedang memuat daftar workspace"
 msgid "live"
 msgstr "live"
 
+msgctxt "updates as they happen"
+msgid "live"
+msgstr "langsung"
+
 msgid "Live"
 msgstr "Live"
 
@@ -12461,6 +12536,10 @@ msgstr "macOS, Windows, Linux"
 msgid "Magenta"
 msgstr "Magenta"
 
+msgctxt "where the work of a plan is"
+msgid "main"
+msgstr "main"
+
 msgid "Main"
 msgstr "Main"
 
@@ -12490,6 +12569,13 @@ msgstr "jadikan ini aksi utama di halaman"
 
 msgid "Makes the Run button launch this terminal script for matching projects."
 msgstr "Membuat tombol Run menjalankan skrip terminal ini untuk proyek yang cocok."
+
+#. placeholder {0}: route.name
+msgid "Makes workspace {0} and starts a session there."
+msgstr "Membuat workspace {0} dan memulai sesi di sana."
+
+msgid "Making workspace {name}…"
+msgstr "Membuat workspace {name}…"
 
 msgid "Malware or phishing"
 msgstr "Malware atau phishing"
@@ -12806,6 +12892,9 @@ msgstr "Pesan untuk {title}"
 
 msgid "Message {title}, or @{groupDevName} to ask its Dev"
 msgstr "Pesan untuk {title}, atau @{groupDevName} untuk bertanya ke Dev-nya"
+
+msgid "Message about this plan"
+msgstr "Pesan tentang rencana ini"
 
 msgid "Message details"
 msgstr "Detail pesan"
@@ -13949,6 +14038,9 @@ msgstr "Tidak ada orang ditemukan."
 msgid "No person recorded"
 msgstr "Tidak ada orang yang tercatat"
 
+msgid "No phase of this plan has started yet."
+msgstr "Belum ada fase dari rencana ini yang dimulai."
+
 msgid "No plan reported"
 msgstr "Belum ada rencana yang dilaporkan"
 
@@ -14193,14 +14285,17 @@ msgstr "Belum ada versi"
 msgid "No versions yet."
 msgstr "Belum ada versi."
 
-msgid "No voorman and no workspace for this plan"
-msgstr "Tidak ada voorman dan workspace untuk rencana ini"
-
 msgid "no word"
 msgstr "tanpa kabar"
 
 msgid "no word for {elapsed}"
 msgstr "tanpa kabar selama {elapsed}"
+
+msgid "No word for {elapsed} and no workspace"
+msgstr "Tidak ada kabar selama {elapsed} dan tidak ada workspace"
+
+msgid "No word for {elapsed}; the workspace has no session"
+msgstr "Tidak ada kabar selama {elapsed}; workspace tidak punya sesi"
 
 msgid "No workspace of this project is open to run it in."
 msgstr "Tidak ada workspace proyek ini yang terbuka untuk menjalankannya."
@@ -14574,6 +14669,10 @@ msgstr "OK"
 
 msgid "On"
 msgstr "Nyala"
+
+msgctxt "where the work of a plan is"
+msgid "On"
+msgstr "Di"
 
 msgid "on {offScopeHostName}, won't run here"
 msgstr "di {offScopeHostName}, tidak akan berjalan di sini"
@@ -15579,6 +15678,10 @@ msgstr "Timpa file"
 msgid "Own answer"
 msgstr "Jawaban sendiri"
 
+msgctxt "where the work of a plan is"
+msgid "own branch"
+msgstr "branch sendiri"
+
 #. placeholder {0}: ownerName ?? t({ message: "a teammate", })
 msgid "Owned by {0}. Only they can edit this automation."
 msgstr "Dimiliki oleh {0}. Hanya dia yang bisa mengedit otomatisasi ini."
@@ -16255,11 +16358,17 @@ msgstr "Rencana"
 msgid "Plan {title} ({key}) is done. Check that workspace {workspace} is in dev and clean, then clean it up with your usual five checks. If one fails, tell Tim why."
 msgstr "Rencana {title} ({key}) sudah selesai. Pastikan workspace {workspace} sudah ada di dev dan bersih, lalu bersihkan dengan lima pemeriksaan biasamu. Jika ada yang gagal, beri tahu Tim alasannya."
 
+msgid "Plan {title}: phase {n} done"
+msgstr "Rencana {title}: fase {n} selesai"
+
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "Rencana dan langkah berasal dari file status yang dipelihara agen, check dari skrip server uji, dan worktree dari git."
 
 msgid "Plan done"
 msgstr "Rencana selesai"
+
+msgid "Plan it with the voorman"
+msgstr "Jadwalkan dengan voorman"
 
 msgid "Plan restored"
 msgstr "Paket dipulihkan"
@@ -16916,8 +17025,17 @@ msgstr "Di-push"
 msgid "Pushing..."
 msgstr "Melakukan push…"
 
+msgid "Put plan {title} ({key}) in the queue and start it as soon as there is room."
+msgstr "Masukkan rencana {title} ({key}) ke antrean dan mulai begitu ada tempat."
+
 msgid "Put recurring work on a schedule or an event. Agents run on their own and land in a workspace for you to review."
 msgstr "Jadwalkan pekerjaan berulang berdasarkan waktu atau picu lewat event. Agen berjalan sendiri dan hasilnya mendarat di sebuah workspace untuk Anda tinjau."
+
+msgid "Put the phases that do not wait on the check to work in parallel now"
+msgstr "Jalankan sekarang secara paralel fase-fase yang tidak menunggu check"
+
+msgid "Puts it in the voorman's queue; he takes it on his next round."
+msgstr "Memasukkannya ke antrean voorman; dia mengambilnya di putaran berikutnya."
 
 msgid "px"
 msgstr "px"
@@ -16941,6 +17059,9 @@ msgstr "Pertanyaan {0}: {1}"
 #. placeholder {1}: item.header
 msgid "Question {0}: {1}, answered"
 msgstr "Pertanyaan {0}: {1}, sudah dijawab"
+
+msgid "Question from {name}"
+msgstr "Pertanyaan dari {name}"
 
 msgid "Questions"
 msgstr "Pertanyaan"
@@ -20585,6 +20706,10 @@ msgstr "Stage file"
 msgid "Staged"
 msgstr "Sudah di-stage"
 
+msgctxt "plan status"
+msgid "Stalled"
+msgstr "Terhenti"
+
 msgid "Standard action strip for pane headers"
 msgstr "Strip aksi standar untuk header panel"
 
@@ -20692,6 +20817,9 @@ msgstr "Mulai dari templat"
 msgid "Start new session"
 msgstr "Mulai sesi baru"
 
+msgid "Start now"
+msgstr "Mulai sekarang"
+
 msgid "Start one with +."
 msgstr "Mulai satu dengan +."
 
@@ -20787,6 +20915,14 @@ msgstr "mulai {date}"
 
 msgid "Starts a fresh session in this workspace"
 msgstr "Memulai sesi baru di workspace ini"
+
+#. placeholder {0}: route.name
+msgid "Starts a session in {0} that cleans up."
+msgstr "Memulai sesi di {0} yang merapikan."
+
+#. placeholder {0}: route.name
+msgid "Starts a session in {0}."
+msgstr "Memulai sesi di {0}."
 
 msgid "Starts at {label} when it next wakes"
 msgstr "Akan dimulai sebagai {label} saat aktif kembali"
@@ -21285,6 +21421,9 @@ msgstr "Ambil kendali"
 
 msgid "Take me home"
 msgstr "Bawa saya ke beranda"
+
+msgid "Take out of the queue"
+msgstr "Keluarkan dari antrean"
 
 msgid "Take screenshot"
 msgstr "Ambil tangkapan layar"
@@ -21971,6 +22110,9 @@ msgstr "Layanan host Paradev berhenti tak terduga ({cause}) dan tidak bisa dimul
 msgid "serverError.plugins.pluginSourcePathOutside"
 msgstr "Path harus tetap di dalam repositori"
 
+msgid "The plan's workspace is in dev, not in main yet."
+msgstr "Workspace rencana ini ada di dev, belum di main."
+
 msgid "The plugin change did not finish in {seconds} seconds."
 msgstr "Perubahan plugin tidak selesai dalam {seconds} detik."
 
@@ -22030,6 +22172,9 @@ msgstr "Pabrik perangkat lunak yang menyetir sendiri"
 msgid "The server could not be found"
 msgstr "Servernya tidak ditemukan"
 
+msgid "The session is quiet for {elapsed}"
+msgstr "Sesi diam selama {elapsed}"
+
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "Sesi yang bertanya sudah tidak berjalan lagi. Voorman yang melanjutkan."
 
@@ -22088,6 +22233,9 @@ msgstr "Pengguna ingin tooltip hanya menampilkan pintasan.\n"
 
 msgid "The voorman is starting"
 msgstr "Voorman sedang dimulai"
+
+msgid "The work is on branch {name} and not in dev yet."
+msgstr "Pekerjaan ada di branch {name} dan belum di dev."
 
 msgid "The workspace could not be created."
 msgstr "Workspace tidak dapat dibuat."
@@ -23079,6 +23227,9 @@ msgctxt "compare page type"
 msgid "Tutorial"
 msgstr "Tutorial"
 
+msgid "Two days without word from a session or the plan files, and nobody works on it."
+msgstr "Dua hari tanpa kabar dari sesi atau file rencana, dan tidak ada yang mengerjakannya."
+
 msgid "Two Hands"
 msgstr "Dua tangan"
 
@@ -23234,6 +23385,10 @@ msgstr "Pencopotan gagal"
 msgid "Unique"
 msgstr "Unik"
 
+msgid "unknown"
+msgstr "tidak diketahui"
+
+msgctxt "where the work of a plan is"
 msgid "unknown"
 msgstr "tidak diketahui"
 
@@ -23515,6 +23670,9 @@ msgstr "Workspace diperbarui"
 
 msgid "Updates"
 msgstr "Pembaruan"
+
+msgid "Updates as soon as a session writes"
+msgstr "Diperbarui begitu sebuah sesi menulis"
 
 msgctxt "Paradev tool"
 msgid "Updating automation"
@@ -24223,6 +24381,9 @@ msgstr "Apa yang terjadi pada data Conductor Cloud saya?"
 msgid "What has to become true"
 msgstr "Apa yang harus terjadi"
 
+msgid "What holds this plan back?"
+msgstr "Apa yang menahan rencana ini?"
+
 msgid "What if my Mac is offline when a trigger fires?"
 msgstr "Bagaimana jika Mac saya offline saat pemicu aktif?"
 
@@ -24501,6 +24662,10 @@ msgstr "workspace"
 
 msgid "Workspace"
 msgstr "Workspace"
+
+#. placeholder {0}: model.plan.title
+msgid "Workspace {name} is ready; a session works on {0}"
+msgstr "Workspace {name} siap; sebuah sesi mengerjakan {0}"
 
 msgid "Workspace accent-color picker"
 msgstr "Pemilih warna aksen workspace"
@@ -24860,6 +25025,9 @@ msgstr "Anda harus menjadi bagian dari organisasi untuk menghubungkan akun."
 
 msgid "You need to be part of an organization to use integrations."
 msgstr "Anda harus menjadi bagian dari sebuah organisasi untuk memakai integrasi."
+
+msgid "You put it in the voorman's queue. He starts it when there is room."
+msgstr "Anda memasukkannya ke antrean voorman. Dia memulainya saat ada tempat."
 
 msgid "You should be a member of at least one team"
 msgstr "Anda harus menjadi anggota setidaknya satu tim"
