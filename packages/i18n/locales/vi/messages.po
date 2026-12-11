@@ -148,6 +148,10 @@ msgstr "{0, plural, one {# bình luận} other {# bình luận}}"
 msgid "{0, plural, one {# Commit} other {# Commits}}"
 msgstr "{0, plural, one {# commit} other {# commit}}"
 
+#. placeholder {0}: model.closedActions.length
+msgid "{0, plural, one {# done} other {# done}}"
+msgstr "{0, plural, one {# đã xong} other {# đã xong}}"
+
 #. placeholder {0}: summary.updated
 msgid "{0, plural, one {# existing theme updated} other {# existing themes updated}}"
 msgstr "{0, plural, one {Đã cập nhật # theme có sẵn} other {Đã cập nhật # theme có sẵn}}"
@@ -192,9 +196,19 @@ msgstr "{0, plural, other {# nhãn}}"
 msgid "{0, plural, one {# login} other {# logins}}"
 msgstr "{0, plural, one {# đăng nhập} other {# đăng nhập}}"
 
+#. placeholder {0}: action.minutes
+#. placeholder {0}: step.action.minutes
+#. placeholder {0}: thing.minutes
+msgid "{0, plural, one {# minute} other {# minutes}}"
+msgstr "{0, plural, one {# phút} other {# phút}}"
+
 #. placeholder {0}: counts.input
 msgid "{0, plural, one {# needs input} other {# need input}}"
 msgstr "{0, plural, one {# cần nhập thêm} other {# cần nhập thêm}}"
+
+#. placeholder {0}: model.quickCount
+msgid "{0, plural, one {# of them takes ten minutes or less.} other {# of them take ten minutes or less.}}"
+msgstr "{0, plural, one {# trong số đó mất mười phút hoặc ít hơn.} other {# trong số đó mất mười phút hoặc ít hơn.}}"
 
 #. placeholder {0}: summary.passed
 msgid "{0, plural, one {# passed} other {# passed}}"
@@ -209,6 +223,10 @@ msgstr "{0, plural, one {# đang chờ} other {# đang chờ}}"
 #. placeholder {0}: grantee.memberCount
 msgid "{0, plural, one {# person} other {# people}}"
 msgstr "{0, plural, other {# người}}"
+
+#. placeholder {0}: donePhases.length
+msgid "{0, plural, one {# phase done} other {# phases done}}"
+msgstr "{0, plural, one {# giai đoạn đã xong} other {# giai đoạn đã xong}}"
 
 #. placeholder {0}: selectedProjects.length
 msgid "{0, plural, one {# project selected.} other {# projects selected.}}"
@@ -286,6 +304,14 @@ msgstr "{0, plural, one {# tác vụ} other {# tác vụ}}"
 #. placeholder {0}: person.runningTerminalCount
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, other {# terminal đang chạy}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing for you} other {# things for you}}"
+msgstr "{0, plural, one {# việc cho bạn} other {# việc cho bạn}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing waits on you} other {# things wait on you}}"
+msgstr "{0, plural, one {# việc đang chờ bạn} other {# việc đang chờ bạn}}"
 
 #. placeholder {0}: row.worktree.uncommitted
 msgid "{0, plural, one {# uncommitted file} other {# uncommitted files}}"
@@ -369,6 +395,10 @@ msgstr "{0, plural, one {Không thể đóng # cổng} other {Không thể đón
 #. placeholder {0}: projectSets.length
 msgid "{0, plural, one {from # session} other {from # sessions}}"
 msgstr "{0, plural, one {từ # phiên} other {từ # phiên}}"
+
+#. placeholder {0}: model.waitingPlanCount
+msgid "{0, plural, one {in # plan} other {in # plans}}"
+msgstr "{0, plural, one {trong # kế hoạch} other {trong # kế hoạch}}"
 
 #. placeholder {0}: pendingGroupDelete?.ids.length ?? 0
 msgid "{0, plural, one {Its # automation moves to No group. The automation itself is kept.} other {Its # automations move to No group. The automations themselves are kept.}}"
@@ -670,6 +700,10 @@ msgstr "{0} thắng sau {1} lượt"
 msgid "{0} wins on damage after {1} turns"
 msgstr "{0} thắng nhờ sát thương sau {1} lượt"
 
+#. placeholder {0}: step.phase.sessionName
+msgid "{0} works on it"
+msgstr "{0} đang làm việc này"
+
 #. placeholder {0}: check.name
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
@@ -866,6 +900,9 @@ msgstr "{archivableCount, plural, one {Lưu trữ # workspace đám mây} other 
 
 msgid "{behindCount, plural, one {Behind main by # commit, needs rebase} other {Behind main by # commits, needs rebase}}"
 msgstr "{behindCount, plural, one {Chậm hơn main # commit, cần rebase} other {Chậm hơn main # commit, cần rebase}}"
+
+msgid "{blocks, plural, one {holds back # phase} other {holds back # phases}}"
+msgstr "{blocks, plural, one {chặn # giai đoạn} other {chặn # giai đoạn}}"
 
 msgid "{branchPosition} of {totalBranches}"
 msgstr "{branchPosition} trong {totalBranches}"
@@ -1095,6 +1132,9 @@ msgstr "{devName} bắt đầu vào lúc đó"
 
 msgid "{distance} ago"
 msgstr "{distance} trước"
+
+msgid "{done} of {total} phases done"
+msgstr "{done}/{total} giai đoạn đã xong"
 
 msgid "{duration, plural, one {Thought for # second} other {Thought for # seconds}}"
 msgstr "{duration, plural, one {Đã suy nghĩ # giây} other {Đã suy nghĩ # giây}}"
@@ -1572,8 +1612,8 @@ msgstr "{toolName} bị gián đoạn"
 msgid "{tools} aren't set up yet. You can set them up later in Settings."
 msgstr "{tools} chưa được thiết lập. Bạn có thể thiết lập sau trong Cài đặt."
 
-msgid "{total, plural, one {# question for you} other {# questions for you}}"
-msgstr "{total, plural, one {# câu hỏi cho bạn} other {# câu hỏi cho bạn}}"
+msgid "{total, plural, one {# thing for you} other {# things for you}}"
+msgstr "{total, plural, one {# việc cho bạn} other {# việc cho bạn}}"
 
 msgid "{total, plural, one {The check passed} other {All # checks passed}}"
 msgstr "{total, plural, one {Cả # check đều đạt} other {Cả # check đều đạt}}"
@@ -2019,6 +2059,9 @@ msgstr "Một prompt, vài trigger và một workspace cho mỗi lượt chạy"
 msgid "A pull request always gets its own worktree"
 msgstr "Pull request luôn có worktree riêng"
 
+msgid "a question from the session"
+msgstr "một câu hỏi từ phiên"
+
 msgid "A quote can be up to {limit} characters"
 msgstr "Trích dẫn có thể dài tối đa {limit} ký tự"
 
@@ -2146,6 +2189,9 @@ msgstr "Thành tích"
 
 msgid "Acme Inc."
 msgstr "Acme Inc."
+
+msgid "Action"
+msgstr "Hành động"
 
 msgid "Actions"
 msgstr "Hành động"
@@ -2510,6 +2556,9 @@ msgstr "Sau"
 
 msgid "After delay (3s)"
 msgstr "Sau khoảng trễ (3 giây)"
+
+msgid "after the wait above"
+msgstr "sau thời gian chờ ở trên"
 
 msgid "Against base"
 msgstr "So với nhánh gốc"
@@ -3362,6 +3411,18 @@ msgstr "Artifact"
 msgid "As last reported. The host must be online to update."
 msgstr "Theo báo cáo gần nhất. Máy chủ phải trực tuyến để cập nhật."
 
+#. placeholder {0}: asOf.ref
+msgid "as on {0}"
+msgstr "tính đến {0}"
+
+#. placeholder {0}: asOf.ref
+#. placeholder {1}: formatClockTime(asOf.fetchedAt)
+msgid "as on {0} at {1}"
+msgstr "tính đến {0} lúc {1}"
+
+msgid "as soon as you are done"
+msgstr "ngay khi bạn xong"
+
 msgid "ascending"
 msgstr "tăng dần"
 
@@ -3797,6 +3858,10 @@ msgstr "Dựa trên {0} token trong 30 ngày qua, tính cả {1}."
 
 msgid "Before"
 msgstr "Trước"
+
+#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
+msgid "before {0}"
+msgstr "trước {0}"
 
 msgid "Behind base"
 msgstr "Đi sau base"
@@ -4239,6 +4304,9 @@ msgstr "Có thể merge mà không xung đột"
 
 msgid "Can my team share workspaces?"
 msgstr "Nhóm của tôi có thể dùng chung workspace không?"
+
+msgid "Can only be done after the release"
+msgstr "Chỉ có thể thực hiện sau khi phát hành"
 
 msgid "Can the headline say what happens after sign-up?"
 msgstr "Tiêu đề có thể cho biết điều gì xảy ra sau khi đăng ký không?"
@@ -9548,6 +9616,9 @@ msgstr "Đang hoàn tất việc chuyển…"
 msgid "First page"
 msgstr "Trang đầu"
 
+msgid "First this"
+msgstr "Làm cái này trước"
+
 msgid "First time? Turn on device code sign-in in <0>ChatGPT settings</0>."
 msgstr "Lần đầu? Bật đăng nhập bằng mã thiết bị trong <0>cài đặt ChatGPT</0>."
 
@@ -11652,6 +11723,9 @@ msgstr "Cuối 2026"
 
 msgid "Latency"
 msgstr "Độ trễ"
+
+msgid "Later"
+msgstr "Sau"
 
 msgid "Later messages are removed."
 msgstr "Các tin nhắn sau sẽ bị xóa."
@@ -13792,6 +13866,9 @@ msgstr "Không có ai trong {organizationName} khớp. Nhập đầy đủ email
 msgid "No open issues."
 msgstr "Không có issue nào đang mở."
 
+msgid "No open plans found in plans/ of this project."
+msgstr "Không tìm thấy kế hoạch đang mở nào trong plans/ của dự án này."
+
 msgid "No open pull requests."
 msgstr "Không có pull request nào đang mở."
 
@@ -14277,6 +14354,9 @@ msgstr "Chưa đăng nhập · cần cho kho mã riêng tư và pull request"
 msgid "not sorted"
 msgstr "chưa sắp xếp"
 
+msgid "not started"
+msgstr "chưa bắt đầu"
+
 msgid "Not synced yet"
 msgstr "Chưa đồng bộ"
 
@@ -14295,6 +14375,9 @@ msgstr "Ghi chú"
 
 msgid "Nothing finished yet."
 msgstr "Chưa có gì hoàn thành."
+
+msgid "Nothing for you"
+msgstr "Không có gì cho bạn"
 
 msgid "Nothing here yet."
 msgstr "Chưa có gì ở đây."
@@ -14328,6 +14411,9 @@ msgstr "Không có việc gì cần làm. Thêm nhiệm vụ từ menu dấu c�
 
 msgid "Nothing to open yet. Send a message first."
 msgstr "Chưa có gì để mở. Hãy gửi tin nhắn trước."
+
+msgid "Nothing waits on you in this plan."
+msgstr "Không có gì đang chờ bạn trong kế hoạch này."
 
 msgid "Nothing waits on you."
 msgstr "Không có gì đang chờ bạn."
@@ -15949,6 +16035,13 @@ msgstr "Xe nâng bóng ma"
 msgid "Phase"
 msgstr "Giai đoạn"
 
+#. placeholder {0}: phase.n
+#. placeholder {0}: step.phase.n
+#. placeholder {1}: phase.title
+#. placeholder {1}: step.phase.title
+msgid "Phase {0} · {1}"
+msgstr "Giai đoạn {0} · {1}"
+
 #. placeholder {0}: phase.current
 #. placeholder {1}: phase.total
 msgid "phase {0}/{1}"
@@ -16092,6 +16185,9 @@ msgstr "Kế hoạch"
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "Kế hoạch và bước lấy từ tệp trạng thái mà agent duy trì, check từ các script của máy chủ thử nghiệm, worktree từ git."
+
+msgid "Plan done"
+msgstr "Kế hoạch đã xong"
 
 msgid "Plan restored"
 msgstr "Đã khôi phục gói"
@@ -16779,9 +16875,6 @@ msgstr "Câu hỏi"
 
 msgid "Questions for you"
 msgstr "Câu hỏi cho bạn"
-
-msgid "Questions for you: {total}"
-msgstr "Câu hỏi cho bạn: {total}"
 
 msgid "Questions from {sessionName}"
 msgstr "Câu hỏi từ {sessionName}"
@@ -21625,6 +21718,9 @@ msgstr "Host đã trực tuyến. Hãy chọn nó khi tạo workspace."
 msgid "The host reported a failed update."
 msgstr "Máy chủ báo cáo cập nhật thất bại."
 
+msgid "The host service did not give the plans. Actions and questions still show."
+msgstr "Dịch vụ host không cung cấp các kế hoạch. Hành động và câu hỏi vẫn hiển thị."
+
 msgid "The host service does not answer"
 msgstr "Dịch vụ máy chủ không phản hồi"
 
@@ -21711,6 +21807,9 @@ msgstr "Tên này hiển thị trên thanh bên."
 
 msgid "The network connection changed"
 msgstr "Kết nối mạng đã thay đổi"
+
+msgid "The next release"
+msgstr "Bản phát hành tiếp theo"
 
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Workspace mã nguồn mở cho Claude Code, Codex và mọi agent. Trên máy của bạn hoặc trên đám mây."
@@ -21944,6 +22043,9 @@ msgstr "Các cổng này vẫn đang được dùng"
 
 msgid "They run on the subscriptions and keys you already have."
 msgstr "Chúng chạy bằng gói đăng ký và khóa bạn đã có."
+
+msgid "Things for you: {total}"
+msgstr "Cho bạn: {total}"
 
 msgid "Thinking"
 msgstr "Suy luận"
@@ -22262,6 +22364,9 @@ msgstr "Thao tác này xóa vĩnh viễn môi trường đã lưu đối với m
 
 msgid "This plan allows up to {limit} members and your organization has {members}. Remove members or choose Team."
 msgstr "Gói này cho phép tối đa {limit} thành viên và tổ chức của bạn có {members} thành viên. Xóa bớt thành viên hoặc chọn Team."
+
+msgid "This plan has no phase files."
+msgstr "Kế hoạch này không có tệp giai đoạn."
 
 msgid "This port is still in use"
 msgstr "Cổng này vẫn đang được dùng"
@@ -23800,6 +23905,11 @@ msgstr "đang chờ bạn"
 msgid "Waiting on you"
 msgstr "Đang chờ bạn"
 
+#. placeholder {0}: action.waitsFor
+#. placeholder {0}: step.label
+msgid "Waits for: {0}"
+msgstr "Đang chờ: {0}"
+
 msgid "Waking up workspace"
 msgstr "Đang đánh thức workspace"
 
@@ -24044,6 +24154,9 @@ msgstr "Trang nên hiển thị gì?"
 msgid "What should we build next?"
 msgstr "Chúng ta xây dựng gì tiếp theo?"
 
+msgid "What still has to happen"
+msgstr "Những gì vẫn còn phải xảy ra"
+
 msgid "What teams automate"
 msgstr "Các nhóm tự động hóa những gì"
 
@@ -24067,6 +24180,9 @@ msgstr "Những gì chúng tôi đã ra mắt"
 
 msgid "What would you like to know?"
 msgstr "Bạn muốn biết điều gì?"
+
+msgid "What you do"
+msgstr "Những gì bạn làm"
 
 msgid "What you get"
 msgstr "Bạn nhận được gì"

@@ -148,6 +148,10 @@ msgstr "{0, plural, one {#条评论} other {#条评论}}"
 msgid "{0, plural, one {# Commit} other {# Commits}}"
 msgstr "{0, plural, one {#个提交} other {#个提交}}"
 
+#. placeholder {0}: model.closedActions.length
+msgid "{0, plural, one {# done} other {# done}}"
+msgstr "{0, plural, one {已完成 #} other {已完成 #}}"
+
 #. placeholder {0}: summary.updated
 msgid "{0, plural, one {# existing theme updated} other {# existing themes updated}}"
 msgstr "{0, plural, one {已更新#个现有主题} other {已更新#个现有主题}}"
@@ -192,9 +196,19 @@ msgstr "{0, plural, other {# 个标签}}"
 msgid "{0, plural, one {# login} other {# logins}}"
 msgstr "{0, plural, one {#项登录信息} other {#项登录信息}}"
 
+#. placeholder {0}: action.minutes
+#. placeholder {0}: step.action.minutes
+#. placeholder {0}: thing.minutes
+msgid "{0, plural, one {# minute} other {# minutes}}"
+msgstr "{0, plural, one {#分钟} other {#分钟}}"
+
 #. placeholder {0}: counts.input
 msgid "{0, plural, one {# needs input} other {# need input}}"
 msgstr "{0, plural, one {#个需要输入} other {#个需要输入}}"
+
+#. placeholder {0}: model.quickCount
+msgid "{0, plural, one {# of them takes ten minutes or less.} other {# of them take ten minutes or less.}}"
+msgstr "{0, plural, one {其中 # 项用时不超过十分钟。} other {其中 # 项用时不超过十分钟。}}"
 
 #. placeholder {0}: summary.passed
 msgid "{0, plural, one {# passed} other {# passed}}"
@@ -209,6 +223,10 @@ msgstr "{0, plural, one {#项待处理} other {#项待处理}}"
 #. placeholder {0}: grantee.memberCount
 msgid "{0, plural, one {# person} other {# people}}"
 msgstr "{0, plural, other {# 人}}"
+
+#. placeholder {0}: donePhases.length
+msgid "{0, plural, one {# phase done} other {# phases done}}"
+msgstr "{0, plural, one {#个阶段已完成} other {#个阶段已完成}}"
 
 #. placeholder {0}: selectedProjects.length
 msgid "{0, plural, one {# project selected.} other {# projects selected.}}"
@@ -286,6 +304,14 @@ msgstr "{0, plural, one {#个任务} other {#个任务}}"
 #. placeholder {0}: person.runningTerminalCount
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, other {# 个终端正在运行}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing for you} other {# things for you}}"
+msgstr "{0, plural, one {#项适用于你} other {#项适用于你}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing waits on you} other {# things wait on you}}"
+msgstr "{0, plural, one {#项正在等你} other {#项正在等你}}"
 
 #. placeholder {0}: row.worktree.uncommitted
 msgid "{0, plural, one {# uncommitted file} other {# uncommitted files}}"
@@ -369,6 +395,10 @@ msgstr "{0, plural, one {关闭#个端口失败} other {关闭#个端口失败}}
 #. placeholder {0}: projectSets.length
 msgid "{0, plural, one {from # session} other {from # sessions}}"
 msgstr "{0, plural, one {来自 # 个会话} other {来自 # 个会话}}"
+
+#. placeholder {0}: model.waitingPlanCount
+msgid "{0, plural, one {in # plan} other {in # plans}}"
+msgstr "{0, plural, one {在#个计划中} other {在#个计划中}}"
 
 #. placeholder {0}: pendingGroupDelete?.ids.length ?? 0
 msgid "{0, plural, one {Its # automation moves to No group. The automation itself is kept.} other {Its # automations move to No group. The automations themselves are kept.}}"
@@ -670,6 +700,10 @@ msgstr "{0} 在第 {1} 回合获胜"
 msgid "{0} wins on damage after {1} turns"
 msgstr "{1} 回合结束，{0} 以伤害判定获胜"
 
+#. placeholder {0}: step.phase.sessionName
+msgid "{0} works on it"
+msgstr "{0} 正在处理"
+
 #. placeholder {0}: check.name
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
@@ -866,6 +900,9 @@ msgstr "{archivableCount, plural, one {归档#个云工作区} other {归档#个
 
 msgid "{behindCount, plural, one {Behind main by # commit, needs rebase} other {Behind main by # commits, needs rebase}}"
 msgstr "{behindCount, plural, one {落后main #个提交，需要变基} other {落后main #个提交，需要变基}}"
+
+msgid "{blocks, plural, one {holds back # phase} other {holds back # phases}}"
+msgstr "{blocks, plural, one {阻塞#个阶段} other {阻塞#个阶段}}"
 
 msgid "{branchPosition} of {totalBranches}"
 msgstr "{branchPosition}/{totalBranches}"
@@ -1095,6 +1132,9 @@ msgstr "{devName} 在那时开始"
 
 msgid "{distance} ago"
 msgstr "{distance}前"
+
+msgid "{done} of {total} phases done"
+msgstr "已完成 {done}/{total} 个阶段"
 
 msgid "{duration, plural, one {Thought for # second} other {Thought for # seconds}}"
 msgstr "{duration, plural, one {思考了#秒} other {思考了#秒}}"
@@ -1572,8 +1612,8 @@ msgstr "{toolName}已中断"
 msgid "{tools} aren't set up yet. You can set them up later in Settings."
 msgstr "{tools} 尚未设置。你可以稍后在设置中设置。"
 
-msgid "{total, plural, one {# question for you} other {# questions for you}}"
-msgstr "{total, plural, one {给你的 # 个问题} other {给你的 # 个问题}}"
+msgid "{total, plural, one {# thing for you} other {# things for you}}"
+msgstr "{total, plural, one {#项适用于你} other {#项适用于你}}"
 
 msgid "{total, plural, one {The check passed} other {All # checks passed}}"
 msgstr "{total, plural, one {#项检查全部通过} other {#项检查全部通过}}"
@@ -2019,6 +2059,9 @@ msgstr "一个提示词、几个触发器，每次运行一个工作区"
 msgid "A pull request always gets its own worktree"
 msgstr "拉取请求总是使用自己的 worktree"
 
+msgid "a question from the session"
+msgstr "来自会话的问题"
+
 msgid "A quote can be up to {limit} characters"
 msgstr "引用最多 {limit} 个字符"
 
@@ -2146,6 +2189,9 @@ msgstr "成就"
 
 msgid "Acme Inc."
 msgstr "Acme Inc."
+
+msgid "Action"
+msgstr "操作"
 
 msgid "Actions"
 msgstr "操作"
@@ -2510,6 +2556,9 @@ msgstr "变更后"
 
 msgid "After delay (3s)"
 msgstr "延迟后（3 秒）"
+
+msgid "after the wait above"
+msgstr "在上面的等待之后"
 
 msgid "Against base"
 msgstr "对比基准分支"
@@ -3362,6 +3411,18 @@ msgstr "Artifact"
 msgid "As last reported. The host must be online to update."
 msgstr "上次报告的版本。主机必须在线才能更新。"
 
+#. placeholder {0}: asOf.ref
+msgid "as on {0}"
+msgstr "截至 {0}"
+
+#. placeholder {0}: asOf.ref
+#. placeholder {1}: formatClockTime(asOf.fetchedAt)
+msgid "as on {0} at {1}"
+msgstr "截至 {0}，{1}"
+
+msgid "as soon as you are done"
+msgstr "你完成后立即"
+
 msgid "ascending"
 msgstr "升序"
 
@@ -3797,6 +3858,10 @@ msgstr "基于最近30天的{0}个token，统计{1}。"
 
 msgid "Before"
 msgstr "变更前"
+
+#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
+msgid "before {0}"
+msgstr "{0}之前"
 
 msgid "Behind base"
 msgstr "落后于基础分支"
@@ -4239,6 +4304,9 @@ msgstr "可以无冲突合并"
 
 msgid "Can my team share workspaces?"
 msgstr "我的团队可以共享工作区吗？"
+
+msgid "Can only be done after the release"
+msgstr "只能在发布后完成"
 
 msgid "Can the headline say what happens after sign-up?"
 msgstr "标题能说明注册之后会发生什么吗？"
@@ -9548,6 +9616,9 @@ msgstr "正在完成移动…"
 msgid "First page"
 msgstr "第一页"
 
+msgid "First this"
+msgstr "先做这些"
+
 msgid "First time? Turn on device code sign-in in <0>ChatGPT settings</0>."
 msgstr "首次使用？请在 <0>ChatGPT 设置</0>中开启设备代码登录。"
 
@@ -11652,6 +11723,9 @@ msgstr "2026年末"
 
 msgid "Latency"
 msgstr "延迟"
+
+msgid "Later"
+msgstr "稍后"
 
 msgid "Later messages are removed."
 msgstr "之后的消息将被移除。"
@@ -13792,6 +13866,9 @@ msgstr "{organizationName} 中没有匹配的人。输入完整邮箱地址即�
 msgid "No open issues."
 msgstr "没有开启的议题。"
 
+msgid "No open plans found in plans/ of this project."
+msgstr "在此项目的 plans/ 中未找到未完成的计划。"
+
 msgid "No open pull requests."
 msgstr "没有打开的拉取请求。"
 
@@ -14277,6 +14354,9 @@ msgstr "未登录 · 私有仓库和拉取请求需要它"
 msgid "not sorted"
 msgstr "未排序"
 
+msgid "not started"
+msgstr "未开始"
+
 msgid "Not synced yet"
 msgstr "尚未同步"
 
@@ -14295,6 +14375,9 @@ msgstr "笔记"
 
 msgid "Nothing finished yet."
 msgstr "暂无已完成的任务。"
+
+msgid "Nothing for you"
+msgstr "没有适用于你的事项"
 
 msgid "Nothing here yet."
 msgstr "这里还没有内容。"
@@ -14328,6 +14411,9 @@ msgstr "没有待办事项。可从任意聊天的加号菜单添加任务。"
 
 msgid "Nothing to open yet. Send a message first."
 msgstr "暂无可打开的内容。请先发送一条消息。"
+
+msgid "Nothing waits on you in this plan."
+msgstr "这个计划中没有在等你的事项。"
 
 msgid "Nothing waits on you."
 msgstr "没有在等你的事项。"
@@ -15949,6 +16035,13 @@ msgstr "幽灵叉车"
 msgid "Phase"
 msgstr "阶段"
 
+#. placeholder {0}: phase.n
+#. placeholder {0}: step.phase.n
+#. placeholder {1}: phase.title
+#. placeholder {1}: step.phase.title
+msgid "Phase {0} · {1}"
+msgstr "阶段 {0} · {1}"
+
 #. placeholder {0}: phase.current
 #. placeholder {1}: phase.total
 msgid "phase {0}/{1}"
@@ -16092,6 +16185,9 @@ msgstr "计划"
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "计划和步骤来自智能体维护的状态文件，检查来自测试服务器脚本，worktree 来自 git。"
+
+msgid "Plan done"
+msgstr "计划已完成"
 
 msgid "Plan restored"
 msgstr "方案已恢复"
@@ -16779,9 +16875,6 @@ msgstr "常见问题"
 
 msgid "Questions for you"
 msgstr "给你的问题"
-
-msgid "Questions for you: {total}"
-msgstr "给你的问题：{total}"
 
 msgid "Questions from {sessionName}"
 msgstr "来自 {sessionName} 的问题"
@@ -21625,6 +21718,9 @@ msgstr "主机已在线。创建工作区时选择它。"
 msgid "The host reported a failed update."
 msgstr "主机报告更新失败。"
 
+msgid "The host service did not give the plans. Actions and questions still show."
+msgstr "主机服务未返回计划。操作和问题仍会显示。"
+
 msgid "The host service does not answer"
 msgstr "主机服务没有响应"
 
@@ -21711,6 +21807,9 @@ msgstr "此名称显示在侧边栏中。"
 
 msgid "The network connection changed"
 msgstr "网络连接已变更"
+
+msgid "The next release"
+msgstr "下一个发布版本"
 
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "开源工作区，容纳Claude Code、Codex和任何智能体。本地或云端皆可运行。"
@@ -21944,6 +22043,9 @@ msgstr "这些端口仍在使用中"
 
 msgid "They run on the subscriptions and keys you already have."
 msgstr "它们使用你已有的订阅和密钥运行。"
+
+msgid "Things for you: {total}"
+msgstr "适用于你的事项：{total}"
 
 msgid "Thinking"
 msgstr "思考"
@@ -22262,6 +22364,9 @@ msgstr "这会为所有有权访问的人永久移除已保存的环境。已从
 
 msgid "This plan allows up to {limit} members and your organization has {members}. Remove members or choose Team."
 msgstr "此套餐最多允许 {limit} 名成员，而你的组织有 {members} 名成员。请移除成员或选择 Team。"
+
+msgid "This plan has no phase files."
+msgstr "这个计划没有阶段文件。"
 
 msgid "This port is still in use"
 msgstr "此端口仍在使用中"
@@ -23800,6 +23905,11 @@ msgstr "正在等你"
 msgid "Waiting on you"
 msgstr "正在等你"
 
+#. placeholder {0}: action.waitsFor
+#. placeholder {0}: step.label
+msgid "Waits for: {0}"
+msgstr "等待：{0}"
+
 msgid "Waking up workspace"
 msgstr "正在唤醒工作区"
 
@@ -24044,6 +24154,9 @@ msgstr "页面应展示什么?"
 msgid "What should we build next?"
 msgstr "接下来做点什么？"
 
+msgid "What still has to happen"
+msgstr "还需要发生的事"
+
 msgid "What teams automate"
 msgstr "团队都在自动化什么"
 
@@ -24067,6 +24180,9 @@ msgstr "我们发布了什么"
 
 msgid "What would you like to know?"
 msgstr "你想了解什么？"
+
+msgid "What you do"
+msgstr "你要做的事"
 
 msgid "What you get"
 msgstr "你将获得"

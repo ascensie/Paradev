@@ -148,6 +148,10 @@ msgstr "{0, plural, one {# comentário} other {# comentários}}"
 msgid "{0, plural, one {# Commit} other {# Commits}}"
 msgstr "{0, plural, one {# commit} other {# commits}}"
 
+#. placeholder {0}: model.closedActions.length
+msgid "{0, plural, one {# done} other {# done}}"
+msgstr "{0, plural, one {# concluída} other {# concluídas}}"
+
 #. placeholder {0}: summary.updated
 msgid "{0, plural, one {# existing theme updated} other {# existing themes updated}}"
 msgstr "{0, plural, one {# tema existente atualizado} other {# temas existentes atualizados}}"
@@ -192,9 +196,19 @@ msgstr "{0, plural, one {# rótulo} other {# rótulos}}"
 msgid "{0, plural, one {# login} other {# logins}}"
 msgstr "{0, plural, one {# login} other {# logins}}"
 
+#. placeholder {0}: action.minutes
+#. placeholder {0}: step.action.minutes
+#. placeholder {0}: thing.minutes
+msgid "{0, plural, one {# minute} other {# minutes}}"
+msgstr "{0, plural, one {# minuto} other {# minutos}}"
+
 #. placeholder {0}: counts.input
 msgid "{0, plural, one {# needs input} other {# need input}}"
 msgstr "{0, plural, one {# precisa de resposta} other {# precisam de resposta}}"
+
+#. placeholder {0}: model.quickCount
+msgid "{0, plural, one {# of them takes ten minutes or less.} other {# of them take ten minutes or less.}}"
+msgstr "{0, plural, one {# delas leva dez minutos ou menos.} other {# delas levam dez minutos ou menos.}}"
 
 #. placeholder {0}: summary.passed
 msgid "{0, plural, one {# passed} other {# passed}}"
@@ -209,6 +223,10 @@ msgstr "{0, plural, one {# pendente} other {# pendentes}}"
 #. placeholder {0}: grantee.memberCount
 msgid "{0, plural, one {# person} other {# people}}"
 msgstr "{0, plural, one {# pessoa} other {# pessoas}}"
+
+#. placeholder {0}: donePhases.length
+msgid "{0, plural, one {# phase done} other {# phases done}}"
+msgstr "{0, plural, one {# fase concluída} other {# fases concluídas}}"
 
 #. placeholder {0}: selectedProjects.length
 msgid "{0, plural, one {# project selected.} other {# projects selected.}}"
@@ -286,6 +304,14 @@ msgstr "{0, plural, one {# tarefa} other {# tarefas}}"
 #. placeholder {0}: person.runningTerminalCount
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, one {# terminal em execução} other {# terminais em execução}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing for you} other {# things for you}}"
+msgstr "{0, plural, one {# coisa para você} other {# coisas para você}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing waits on you} other {# things wait on you}}"
+msgstr "{0, plural, one {# coisa aguarda você} other {# coisas aguardam você}}"
 
 #. placeholder {0}: row.worktree.uncommitted
 msgid "{0, plural, one {# uncommitted file} other {# uncommitted files}}"
@@ -369,6 +395,10 @@ msgstr "{0, plural, one {Falha ao fechar # porta} other {Falha ao fechar # porta
 #. placeholder {0}: projectSets.length
 msgid "{0, plural, one {from # session} other {from # sessions}}"
 msgstr "{0, plural, one {de # sessão} other {de # sessões}}"
+
+#. placeholder {0}: model.waitingPlanCount
+msgid "{0, plural, one {in # plan} other {in # plans}}"
+msgstr "{0, plural, one {em # plano} other {em # planos}}"
 
 #. placeholder {0}: pendingGroupDelete?.ids.length ?? 0
 msgid "{0, plural, one {Its # automation moves to No group. The automation itself is kept.} other {Its # automations move to No group. The automations themselves are kept.}}"
@@ -670,6 +700,10 @@ msgstr "{0} vence em {1} turnos"
 msgid "{0} wins on damage after {1} turns"
 msgstr "{0} vence por dano após {1} turnos"
 
+#. placeholder {0}: step.phase.sessionName
+msgid "{0} works on it"
+msgstr "{0} está trabalhando nisso"
+
 #. placeholder {0}: check.name
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
@@ -866,6 +900,9 @@ msgstr "{archivableCount, plural, one {Arquivar # workspace na nuvem} other {Arq
 
 msgid "{behindCount, plural, one {Behind main by # commit, needs rebase} other {Behind main by # commits, needs rebase}}"
 msgstr "{behindCount, plural, one {# commit atrás da main, precisa de rebase} other {# commits atrás da main, precisa de rebase}}"
+
+msgid "{blocks, plural, one {holds back # phase} other {holds back # phases}}"
+msgstr "{blocks, plural, one {bloqueia # fase} other {bloqueia # fases}}"
 
 msgid "{branchPosition} of {totalBranches}"
 msgstr "{branchPosition} de {totalBranches}"
@@ -1095,6 +1132,9 @@ msgstr "{devName} começa nesse horário"
 
 msgid "{distance} ago"
 msgstr "há {distance}"
+
+msgid "{done} of {total} phases done"
+msgstr "{done} de {total} fases concluídas"
 
 msgid "{duration, plural, one {Thought for # second} other {Thought for # seconds}}"
 msgstr "{duration, plural, one {Pensou por # segundo} other {Pensou por # segundos}}"
@@ -1572,8 +1612,8 @@ msgstr "{toolName} interrompida"
 msgid "{tools} aren't set up yet. You can set them up later in Settings."
 msgstr "{tools} ainda não estão configurados. Você pode configurá-los depois em Configurações."
 
-msgid "{total, plural, one {# question for you} other {# questions for you}}"
-msgstr "{total, plural, one {# pergunta para você} other {# perguntas para você}}"
+msgid "{total, plural, one {# thing for you} other {# things for you}}"
+msgstr "{total, plural, one {# coisa para você} other {# coisas para você}}"
 
 msgid "{total, plural, one {The check passed} other {All # checks passed}}"
 msgstr "{total, plural, one {A verificação passou} other {Todas as # verificações passaram}}"
@@ -2019,6 +2059,9 @@ msgstr "Um prompt, alguns gatilhos e uma área de trabalho para cada execução"
 msgid "A pull request always gets its own worktree"
 msgstr "Um pull request sempre tem seu próprio worktree"
 
+msgid "a question from the session"
+msgstr "uma pergunta da sessão"
+
 msgid "A quote can be up to {limit} characters"
 msgstr "Uma citação pode ter até {limit} caracteres"
 
@@ -2146,6 +2189,9 @@ msgstr "Conquistas"
 
 msgid "Acme Inc."
 msgstr "Acme Inc."
+
+msgid "Action"
+msgstr "Ação"
 
 msgid "Actions"
 msgstr "Ações"
@@ -2510,6 +2556,9 @@ msgstr "Depois"
 
 msgid "After delay (3s)"
 msgstr "Após um atraso (3s)"
+
+msgid "after the wait above"
+msgstr "depois da espera acima"
 
 msgid "Against base"
 msgstr "Em relação à base"
@@ -3362,6 +3411,18 @@ msgstr "Artifact"
 msgid "As last reported. The host must be online to update."
 msgstr "Conforme o último relato. O host precisa estar online para atualizar."
 
+#. placeholder {0}: asOf.ref
+msgid "as on {0}"
+msgstr "conforme {0}"
+
+#. placeholder {0}: asOf.ref
+#. placeholder {1}: formatClockTime(asOf.fetchedAt)
+msgid "as on {0} at {1}"
+msgstr "conforme {0}, às {1}"
+
+msgid "as soon as you are done"
+msgstr "assim que você terminar"
+
 msgid "ascending"
 msgstr "crescente"
 
@@ -3797,6 +3858,10 @@ msgstr "Com base em {0} tokens nos últimos 30 dias, contando {1}."
 
 msgid "Before"
 msgstr "Antes"
+
+#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
+msgid "before {0}"
+msgstr "antes de {0}"
 
 msgid "Behind base"
 msgstr "Atrás da base"
@@ -4239,6 +4304,9 @@ msgstr "Pode fazer merge sem conflitos"
 
 msgid "Can my team share workspaces?"
 msgstr "Minha equipe pode compartilhar áreas de trabalho?"
+
+msgid "Can only be done after the release"
+msgstr "Só pode ser feito depois do lançamento"
 
 msgid "Can the headline say what happens after sign-up?"
 msgstr "O título pode dizer o que acontece depois do cadastro?"
@@ -9548,6 +9616,9 @@ msgstr "Concluindo a movimentação…"
 msgid "First page"
 msgstr "Primeira página"
 
+msgid "First this"
+msgstr "Primeiro isto"
+
 msgid "First time? Turn on device code sign-in in <0>ChatGPT settings</0>."
 msgstr "Primeira vez? Ative o login por código de dispositivo nas <0>configurações do ChatGPT</0>."
 
@@ -11652,6 +11723,9 @@ msgstr "Fim de 2026"
 
 msgid "Latency"
 msgstr "Latência"
+
+msgid "Later"
+msgstr "Depois"
 
 msgid "Later messages are removed."
 msgstr "As mensagens posteriores serão removidas."
@@ -13792,6 +13866,9 @@ msgstr "Ninguém em {organizationName} corresponde. Digite um e-mail completo pa
 msgid "No open issues."
 msgstr "Nenhuma issue aberta."
 
+msgid "No open plans found in plans/ of this project."
+msgstr "Nenhum plano aberto encontrado em plans/ deste projeto."
+
 msgid "No open pull requests."
 msgstr "Nenhum pull request aberto."
 
@@ -14277,6 +14354,9 @@ msgstr "Sem login · necessário para repositórios privados e pull requests"
 msgid "not sorted"
 msgstr "sem ordenação"
 
+msgid "not started"
+msgstr "não iniciada"
+
 msgid "Not synced yet"
 msgstr "Ainda não sincronizado"
 
@@ -14295,6 +14375,9 @@ msgstr "Notas"
 
 msgid "Nothing finished yet."
 msgstr "Nada concluído ainda."
+
+msgid "Nothing for you"
+msgstr "Nada para você"
 
 msgid "Nothing here yet."
 msgstr "Nada aqui ainda."
@@ -14328,6 +14411,9 @@ msgstr "Nada a fazer. Adicione uma tarefa pelo menu de mais de qualquer chat."
 
 msgid "Nothing to open yet. Send a message first."
 msgstr "Ainda não há nada para abrir. Envie uma mensagem primeiro."
+
+msgid "Nothing waits on you in this plan."
+msgstr "Nada aguarda você neste plano."
 
 msgid "Nothing waits on you."
 msgstr "Nada aguarda você."
@@ -15949,6 +16035,13 @@ msgstr "Empilhadeira Fantasma"
 msgid "Phase"
 msgstr "Fase"
 
+#. placeholder {0}: phase.n
+#. placeholder {0}: step.phase.n
+#. placeholder {1}: phase.title
+#. placeholder {1}: step.phase.title
+msgid "Phase {0} · {1}"
+msgstr "Fase {0} · {1}"
+
 #. placeholder {0}: phase.current
 #. placeholder {1}: phase.total
 msgid "phase {0}/{1}"
@@ -16092,6 +16185,9 @@ msgstr "Plano"
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "O plano e a etapa vêm do arquivo de status mantido pelo agente, as verificações dos scripts do servidor de testes e o worktree do git."
+
+msgid "Plan done"
+msgstr "Plano concluído"
 
 msgid "Plan restored"
 msgstr "Plano restaurado"
@@ -16779,9 +16875,6 @@ msgstr "Perguntas"
 
 msgid "Questions for you"
 msgstr "Perguntas para você"
-
-msgid "Questions for you: {total}"
-msgstr "Perguntas para você: {total}"
 
 msgid "Questions from {sessionName}"
 msgstr "Perguntas de {sessionName}"
@@ -21625,6 +21718,9 @@ msgstr "O host está online. Escolha-o ao criar uma área de trabalho."
 msgid "The host reported a failed update."
 msgstr "O host relatou uma falha na atualização."
 
+msgid "The host service did not give the plans. Actions and questions still show."
+msgstr "O serviço de host não forneceu os planos. Ações e perguntas continuam aparecendo."
+
 msgid "The host service does not answer"
 msgstr "O serviço do host não responde"
 
@@ -21711,6 +21807,9 @@ msgstr "O nome aparece na barra lateral."
 
 msgid "The network connection changed"
 msgstr "A conexão de rede mudou"
+
+msgid "The next release"
+msgstr "O próximo lançamento"
 
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "A área de trabalho de código aberto para Claude Code, Codex e qualquer agente. Localmente ou na nuvem."
@@ -21944,6 +22043,9 @@ msgstr "Estas portas ainda estão em uso"
 
 msgid "They run on the subscriptions and keys you already have."
 msgstr "Eles rodam com as assinaturas e chaves que você já tem."
+
+msgid "Things for you: {total}"
+msgstr "Para você: {total}"
 
 msgid "Thinking"
 msgstr "Raciocínio"
@@ -22262,6 +22364,9 @@ msgstr "Isso remove permanentemente o ambiente salvo para todos com acesso a ele
 
 msgid "This plan allows up to {limit} members and your organization has {members}. Remove members or choose Team."
 msgstr "Este plano permite até {limit} membros e sua organização tem {members}. Remova membros ou escolha Team."
+
+msgid "This plan has no phase files."
+msgstr "Este plano não tem arquivos de fase."
 
 msgid "This port is still in use"
 msgstr "Esta porta ainda está em uso"
@@ -23800,6 +23905,11 @@ msgstr "aguarda você"
 msgid "Waiting on you"
 msgstr "Aguarda você"
 
+#. placeholder {0}: action.waitsFor
+#. placeholder {0}: step.label
+msgid "Waits for: {0}"
+msgstr "Espera por: {0}"
+
 msgid "Waking up workspace"
 msgstr "Ativando a área de trabalho"
 
@@ -24044,6 +24154,9 @@ msgstr "O que a página deve mostrar?"
 msgid "What should we build next?"
 msgstr "O que vamos construir agora?"
 
+msgid "What still has to happen"
+msgstr "O que ainda precisa acontecer"
+
 msgid "What teams automate"
 msgstr "O que as equipes automatizam"
 
@@ -24067,6 +24180,9 @@ msgstr "O que já lançamos"
 
 msgid "What would you like to know?"
 msgstr "O que você quer saber?"
+
+msgid "What you do"
+msgstr "O que você faz"
 
 msgid "What you get"
 msgstr "O que você ganha"

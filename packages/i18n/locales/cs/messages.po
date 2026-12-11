@@ -148,6 +148,10 @@ msgstr "{0, plural, one {# komentář} few {# komentáře} many {# komentáře} 
 msgid "{0, plural, one {# Commit} other {# Commits}}"
 msgstr "{0, plural, one {# commit} few {# commity} many {# commitu} other {# commitů}}"
 
+#. placeholder {0}: model.closedActions.length
+msgid "{0, plural, one {# done} other {# done}}"
+msgstr "{0, plural, one {Dokončeno #} few {Dokončeno #} many {Dokončeno #} other {Dokončeno #}}"
+
 #. placeholder {0}: summary.updated
 msgid "{0, plural, one {# existing theme updated} other {# existing themes updated}}"
 msgstr "{0, plural, one {# existující motiv aktualizován} few {# existující motivy aktualizovány} many {# existujícího motivu aktualizováno} other {# existujících motivů aktualizováno}}"
@@ -192,9 +196,19 @@ msgstr "{0, plural, one {# štítek} few {# štítky} many {# štítku} other {#
 msgid "{0, plural, one {# login} other {# logins}}"
 msgstr "{0, plural, one {# přihlášení} few {# přihlášení} many {# přihlášení} other {# přihlášení}}"
 
+#. placeholder {0}: action.minutes
+#. placeholder {0}: step.action.minutes
+#. placeholder {0}: thing.minutes
+msgid "{0, plural, one {# minute} other {# minutes}}"
+msgstr "{0, plural, one {# minuta} few {# minuty} many {# minuty} other {# minut}}"
+
 #. placeholder {0}: counts.input
 msgid "{0, plural, one {# needs input} other {# need input}}"
 msgstr "{0, plural, one {# čeká na vstup} few {# čekají na vstup} many {# čeká na vstup} other {# čeká na vstup}}"
+
+#. placeholder {0}: model.quickCount
+msgid "{0, plural, one {# of them takes ten minutes or less.} other {# of them take ten minutes or less.}}"
+msgstr "{0, plural, one {# z nich zabere nejvýše deset minut.} few {# z nich zaberou nejvýše deset minut.} many {# z nich zaberou nejvýše deset minut.} other {# z nich zaberou nejvýše deset minut.}}"
 
 #. placeholder {0}: summary.passed
 msgid "{0, plural, one {# passed} other {# passed}}"
@@ -209,6 +223,10 @@ msgstr "{0, plural, one {# čeká} few {# čekají} many {# čeká} other {# če
 #. placeholder {0}: grantee.memberCount
 msgid "{0, plural, one {# person} other {# people}}"
 msgstr "{0, plural, one {# osoba} few {# osoby} many {# osoby} other {# osob}}"
+
+#. placeholder {0}: donePhases.length
+msgid "{0, plural, one {# phase done} other {# phases done}}"
+msgstr "{0, plural, one {# fáze hotová} few {# fáze hotové} many {# fáze hotové} other {# fází hotových}}"
 
 #. placeholder {0}: selectedProjects.length
 msgid "{0, plural, one {# project selected.} other {# projects selected.}}"
@@ -286,6 +304,14 @@ msgstr "{0, plural, one {# úkol} few {# úkoly} many {# úkolu} other {# úkol�
 #. placeholder {0}: person.runningTerminalCount
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, one {# běžící terminál} few {# běžící terminály} many {# běžícího terminálu} other {# běžících terminálů}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing for you} other {# things for you}}"
+msgstr "{0, plural, one {# věc pro vás} few {# věci pro vás} many {# věci pro vás} other {# věcí pro vás}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing waits on you} other {# things wait on you}}"
+msgstr "{0, plural, one {# věc na vás čeká} few {# věci na vás čekají} many {# věci na vás čeká} other {# věcí na vás čeká}}"
 
 #. placeholder {0}: row.worktree.uncommitted
 msgid "{0, plural, one {# uncommitted file} other {# uncommitted files}}"
@@ -369,6 +395,10 @@ msgstr "{0, plural, one {Nepodařilo se zavřít # port} few {Nepodařilo se zav
 #. placeholder {0}: projectSets.length
 msgid "{0, plural, one {from # session} other {from # sessions}}"
 msgstr "{0, plural, one {z # relace} few {z # relací} many {z # relace} other {z # relací}}"
+
+#. placeholder {0}: model.waitingPlanCount
+msgid "{0, plural, one {in # plan} other {in # plans}}"
+msgstr "{0, plural, one {v # plánu} few {ve # plánech} many {ve # plánu} other {ve # plánech}}"
 
 #. placeholder {0}: pendingGroupDelete?.ids.length ?? 0
 msgid "{0, plural, one {Its # automation moves to No group. The automation itself is kept.} other {Its # automations move to No group. The automations themselves are kept.}}"
@@ -670,6 +700,10 @@ msgstr "{0} vítězí za {1} kol"
 msgid "{0} wins on damage after {1} turns"
 msgstr "{0} vítězí na poškození po {1} kolech"
 
+#. placeholder {0}: step.phase.sessionName
+msgid "{0} works on it"
+msgstr "{0} na tom pracuje"
+
 #. placeholder {0}: check.name
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
@@ -866,6 +900,9 @@ msgstr "{archivableCount, plural, one {Archivovat # cloudový pracovní prostor}
 
 msgid "{behindCount, plural, one {Behind main by # commit, needs rebase} other {Behind main by # commits, needs rebase}}"
 msgstr "{behindCount, plural, one {Zaostává za main o # commit, je potřeba rebase} few {Zaostává za main o # commity, je potřeba rebase} many {Zaostává za main o # commitu, je potřeba rebase} other {Zaostává za main o # commitů, je potřeba rebase}}"
+
+msgid "{blocks, plural, one {holds back # phase} other {holds back # phases}}"
+msgstr "{blocks, plural, one {blokuje # fázi} few {blokuje # fáze} many {blokuje # fáze} other {blokuje # fází}}"
 
 msgid "{branchPosition} of {totalBranches}"
 msgstr "{branchPosition} z {totalBranches}"
@@ -1095,6 +1132,9 @@ msgstr "{devName} začne v ten čas"
 
 msgid "{distance} ago"
 msgstr "před {distance}"
+
+msgid "{done} of {total} phases done"
+msgstr "Dokončeno {done} z {total} fází"
 
 msgid "{duration, plural, one {Thought for # second} other {Thought for # seconds}}"
 msgstr "{duration, plural, one {Přemýšlel # sekundu} few {Přemýšlel # sekundy} many {Přemýšlel # sekundy} other {Přemýšlel # sekund}}"
@@ -1572,8 +1612,8 @@ msgstr "{toolName} přerušeno"
 msgid "{tools} aren't set up yet. You can set them up later in Settings."
 msgstr "{tools} zatím nejsou nastavené. Můžete je nastavit později v Nastavení."
 
-msgid "{total, plural, one {# question for you} other {# questions for you}}"
-msgstr "{total, plural, one {# otázka pro vás} few {# otázky pro vás} many {# otázky pro vás} other {# otázek pro vás}}"
+msgid "{total, plural, one {# thing for you} other {# things for you}}"
+msgstr "{total, plural, one {# věc pro vás} few {# věci pro vás} many {# věci pro vás} other {# věcí pro vás}}"
 
 msgid "{total, plural, one {The check passed} other {All # checks passed}}"
 msgstr "{total, plural, one {Kontrola prošla} few {Všechny # kontroly prošly} many {Všech # kontroly prošlo} other {Všech # kontrol prošlo}}"
@@ -2019,6 +2059,9 @@ msgstr "Prompt, pár spouštěčů a pracovní prostor pro každý běh"
 msgid "A pull request always gets its own worktree"
 msgstr "Pull request má vždy vlastní worktree"
 
+msgid "a question from the session"
+msgstr "otázka z relace"
+
 msgid "A quote can be up to {limit} characters"
 msgstr "Citace může mít nejvýše {limit} znaků"
 
@@ -2146,6 +2189,9 @@ msgstr "Úspěchy"
 
 msgid "Acme Inc."
 msgstr "Acme Inc."
+
+msgid "Action"
+msgstr "Akce"
 
 msgid "Actions"
 msgstr "Akce"
@@ -2510,6 +2556,9 @@ msgstr "Po"
 
 msgid "After delay (3s)"
 msgstr "Po zpoždění (3s)"
+
+msgid "after the wait above"
+msgstr "po čekání výše"
 
 msgid "Against base"
 msgstr "Proti základní větvi"
@@ -3362,6 +3411,18 @@ msgstr "Artefakt"
 msgid "As last reported. The host must be online to update."
 msgstr "Podle posledního hlášení. Hostitel musí být online, aby se mohl aktualizovat."
 
+#. placeholder {0}: asOf.ref
+msgid "as on {0}"
+msgstr "stav k {0}"
+
+#. placeholder {0}: asOf.ref
+#. placeholder {1}: formatClockTime(asOf.fetchedAt)
+msgid "as on {0} at {1}"
+msgstr "stav k {0}, {1}"
+
+msgid "as soon as you are done"
+msgstr "jakmile skončíte"
+
 msgid "ascending"
 msgstr "vzestupně"
 
@@ -3797,6 +3858,10 @@ msgstr "Na základě {0} tokenů za posledních 30 dní, počítáno z {1}."
 
 msgid "Before"
 msgstr "Před"
+
+#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
+msgid "before {0}"
+msgstr "před {0}"
 
 msgid "Behind base"
 msgstr "Za základní větví"
@@ -4239,6 +4304,9 @@ msgstr "Lze sloučit bez konfliktů"
 
 msgid "Can my team share workspaces?"
 msgstr "Může můj tým sdílet pracovní prostory?"
+
+msgid "Can only be done after the release"
+msgstr "Lze provést až po vydání"
 
 msgid "Can the headline say what happens after sign-up?"
 msgstr "Může nadpis říct, co se stane po registraci?"
@@ -9548,6 +9616,9 @@ msgstr "Dokončování přesunu…"
 msgid "First page"
 msgstr "První stránka"
 
+msgid "First this"
+msgstr "Nejdřív tohle"
+
 msgid "First time? Turn on device code sign-in in <0>ChatGPT settings</0>."
 msgstr "Poprvé? Zapněte přihlášení kódem zařízení v <0>nastavení ChatGPT</0>."
 
@@ -11652,6 +11723,9 @@ msgstr "Konec 2026"
 
 msgid "Latency"
 msgstr "Latence"
+
+msgid "Later"
+msgstr "Později"
 
 msgid "Later messages are removed."
 msgstr "Pozdější zprávy budou odstraněny."
@@ -13792,6 +13866,9 @@ msgstr "V {organizationName} nikdo neodpovídá. Zadejte celou e-mailovou adresu
 msgid "No open issues."
 msgstr "Žádné otevřené issues."
 
+msgid "No open plans found in plans/ of this project."
+msgstr "Ve složce plans/ tohoto projektu nebyly nalezeny žádné otevřené plány."
+
 msgid "No open pull requests."
 msgstr "Žádné otevřené pull requesty."
 
@@ -14277,6 +14354,9 @@ msgstr "Nepřihlášeno · potřeba pro soukromé repozitáře a pull requesty"
 msgid "not sorted"
 msgstr "neseřazeno"
 
+msgid "not started"
+msgstr "nezahájeno"
+
 msgid "Not synced yet"
 msgstr "Zatím nesynchronizováno"
 
@@ -14295,6 +14375,9 @@ msgstr "Poznámky"
 
 msgid "Nothing finished yet."
 msgstr "Zatím nic dokončeného."
+
+msgid "Nothing for you"
+msgstr "Nic pro vás"
 
 msgid "Nothing here yet."
 msgstr "Zatím tu nic není."
@@ -14328,6 +14411,9 @@ msgstr "Není co dělat. Přidejte úkol z nabídky plus v kterémkoli chatu."
 
 msgid "Nothing to open yet. Send a message first."
 msgstr "Zatím není co otevřít. Nejdřív pošlete zprávu."
+
+msgid "Nothing waits on you in this plan."
+msgstr "V tomto plánu na vás nic nečeká."
 
 msgid "Nothing waits on you."
 msgstr "Nic na vás nečeká."
@@ -15949,6 +16035,13 @@ msgstr "Fantomový vysokozdvih"
 msgid "Phase"
 msgstr "Fáze"
 
+#. placeholder {0}: phase.n
+#. placeholder {0}: step.phase.n
+#. placeholder {1}: phase.title
+#. placeholder {1}: step.phase.title
+msgid "Phase {0} · {1}"
+msgstr "Fáze {0} · {1}"
+
 #. placeholder {0}: phase.current
 #. placeholder {1}: phase.total
 msgid "phase {0}/{1}"
@@ -16092,6 +16185,9 @@ msgstr "Plán"
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "Plán a krok pocházejí ze stavového souboru, který agent vede, kontroly ze skriptů testovacího serveru a worktree z gitu."
+
+msgid "Plan done"
+msgstr "Plán hotový"
 
 msgid "Plan restored"
 msgstr "Tarif obnoven"
@@ -16779,9 +16875,6 @@ msgstr "Otázky"
 
 msgid "Questions for you"
 msgstr "Otázky pro vás"
-
-msgid "Questions for you: {total}"
-msgstr "Otázky pro vás: {total}"
 
 msgid "Questions from {sessionName}"
 msgstr "Otázky od {sessionName}"
@@ -21625,6 +21718,9 @@ msgstr "Host je online. Vyberte ho při vytváření pracovního prostoru."
 msgid "The host reported a failed update."
 msgstr "Hostitel nahlásil neúspěšnou aktualizaci."
 
+msgid "The host service did not give the plans. Actions and questions still show."
+msgstr "Služba hostitele neposkytla plány. Akce a otázky se stále zobrazují."
+
 msgid "The host service does not answer"
 msgstr "Hostitelská služba neodpovídá"
 
@@ -21711,6 +21807,9 @@ msgstr "Název se zobrazuje v postranním panelu."
 
 msgid "The network connection changed"
 msgstr "Síťové připojení se změnilo"
+
+msgid "The next release"
+msgstr "Další vydání"
 
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Open-source pracovní prostor pro Claude Code, Codex a jakéhokoli agenta. Lokálně nebo v cloudu."
@@ -21944,6 +22043,9 @@ msgstr "Tyto porty se stále používají"
 
 msgid "They run on the subscriptions and keys you already have."
 msgstr "Běží na předplatných a klíčích, které už máte."
+
+msgid "Things for you: {total}"
+msgstr "Pro vás: {total}"
 
 msgid "Thinking"
 msgstr "Uvažování"
@@ -22262,6 +22364,9 @@ msgstr "Uložené prostředí se trvale odebere pro všechny, kdo k němu mají 
 
 msgid "This plan allows up to {limit} members and your organization has {members}. Remove members or choose Team."
 msgstr "Maximální počet členů v tomto tarifu: {limit}. Počet členů vaší organizace: {members}. Odeberte členy nebo zvolte Team."
+
+msgid "This plan has no phase files."
+msgstr "Tento plán nemá žádné soubory fází."
 
 msgid "This port is still in use"
 msgstr "Tento port se stále používá"
@@ -23800,6 +23905,11 @@ msgstr "čeká na vás"
 msgid "Waiting on you"
 msgstr "Čeká na vás"
 
+#. placeholder {0}: action.waitsFor
+#. placeholder {0}: step.label
+msgid "Waits for: {0}"
+msgstr "Čeká na: {0}"
+
 msgid "Waking up workspace"
 msgstr "Probouzení pracovního prostoru"
 
@@ -24044,6 +24154,9 @@ msgstr "Co má stránka zobrazovat?"
 msgid "What should we build next?"
 msgstr "Co postavíme dál?"
 
+msgid "What still has to happen"
+msgstr "Co ještě musí nastat"
+
 msgid "What teams automate"
 msgstr "Co týmy automatizují"
 
@@ -24067,6 +24180,9 @@ msgstr "Co jsme vydali"
 
 msgid "What would you like to know?"
 msgstr "Co byste chtěli vědět?"
+
+msgid "What you do"
+msgstr "Co děláte vy"
 
 msgid "What you get"
 msgstr "Co získáte"

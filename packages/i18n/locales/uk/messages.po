@@ -142,6 +142,10 @@ msgstr "{0, plural, one {# коментар} few {# коментарі} many {# 
 msgid "{0, plural, one {# Commit} other {# Commits}}"
 msgstr "{0, plural, one {# коміт} few {# коміти} many {# комітів} other {# коміту}}"
 
+#. placeholder {0}: model.closedActions.length
+msgid "{0, plural, one {# done} other {# done}}"
+msgstr "{0, plural, one {Завершено #} few {Завершено #} many {Завершено #} other {Завершено #}}"
+
 #. placeholder {0}: summary.updated
 msgid "{0, plural, one {# existing theme updated} other {# existing themes updated}}"
 msgstr "{0, plural, one {Оновлено # наявну тему} few {Оновлено # наявні теми} many {Оновлено # наявних тем} other {Оновлено # наявної теми}}"
@@ -186,9 +190,19 @@ msgstr "{0, plural, one {# мітка} few {# мітки} many {# міток} ot
 msgid "{0, plural, one {# login} other {# logins}}"
 msgstr "{0, plural, one {# логін} few {# логіни} many {# логінів} other {# логіна}}"
 
+#. placeholder {0}: action.minutes
+#. placeholder {0}: step.action.minutes
+#. placeholder {0}: thing.minutes
+msgid "{0, plural, one {# minute} other {# minutes}}"
+msgstr "{0, plural, one {# хвилина} few {# хвилини} many {# хвилин} other {# хвилини}}"
+
 #. placeholder {0}: counts.input
 msgid "{0, plural, one {# needs input} other {# need input}}"
 msgstr "{0, plural, one {# чекає на введення} few {# чекають на введення} many {# чекають на введення} other {# чекають на введення}}"
+
+#. placeholder {0}: model.quickCount
+msgid "{0, plural, one {# of them takes ten minutes or less.} other {# of them take ten minutes or less.}}"
+msgstr "{0, plural, one {# з них займе щонайбільше десять хвилин.} few {# з них займуть щонайбільше десять хвилин.} many {# з них займуть щонайбільше десять хвилин.} other {# з них займуть щонайбільше десять хвилин.}}"
 
 #. placeholder {0}: summary.passed
 msgid "{0, plural, one {# passed} other {# passed}}"
@@ -203,6 +217,10 @@ msgstr "{0, plural, one {# в очікуванні} few {# в очікуванн
 #. placeholder {0}: grantee.memberCount
 msgid "{0, plural, one {# person} other {# people}}"
 msgstr "{0, plural, one {# людина} few {# людини} many {# людей} other {# людини}}"
+
+#. placeholder {0}: donePhases.length
+msgid "{0, plural, one {# phase done} other {# phases done}}"
+msgstr "{0, plural, one {# фаза завершена} few {# фази завершені} many {# фаз завершено} other {# фази завершено}}"
 
 #. placeholder {0}: selectedProjects.length
 msgid "{0, plural, one {# project selected.} other {# projects selected.}}"
@@ -280,6 +298,14 @@ msgstr "{0, plural, one {# завдання} few {# завдання} many {# з
 #. placeholder {0}: person.runningTerminalCount
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, one {Запущено # термінал} few {Запущено # термінали} many {Запущено # терміналів} other {Запущено # термінала}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing for you} other {# things for you}}"
+msgstr "{0, plural, one {# пункт для вас} few {# пункти для вас} many {# пунктів для вас} other {# пункту для вас}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing waits on you} other {# things wait on you}}"
+msgstr "{0, plural, one {# пункт чекає на вас} few {# пункти чекають на вас} many {# пунктів чекають на вас} other {# пункту чекають на вас}}"
 
 #. placeholder {0}: row.worktree.uncommitted
 msgid "{0, plural, one {# uncommitted file} other {# uncommitted files}}"
@@ -363,6 +389,10 @@ msgstr "{0, plural, one {Не вдалося закрити # порт} few {Н�
 #. placeholder {0}: projectSets.length
 msgid "{0, plural, one {from # session} other {from # sessions}}"
 msgstr "{0, plural, one {з # сеансу} few {з # сеансів} many {з # сеансів} other {з # сеансу}}"
+
+#. placeholder {0}: model.waitingPlanCount
+msgid "{0, plural, one {in # plan} other {in # plans}}"
+msgstr "{0, plural, one {у # плані} few {у # планах} many {у # планах} other {у # плані}}"
 
 #. placeholder {0}: pendingGroupDelete?.ids.length ?? 0
 msgid "{0, plural, one {Its # automation moves to No group. The automation itself is kept.} other {Its # automations move to No group. The automations themselves are kept.}}"
@@ -664,6 +694,10 @@ msgstr "{0} перемагає (ходів: {1})"
 msgid "{0} wins on damage after {1} turns"
 msgstr "{0} перемагає за шкодою (ходів: {1})"
 
+#. placeholder {0}: step.phase.sessionName
+msgid "{0} works on it"
+msgstr "{0} працює над цим"
+
 #. placeholder {0}: check.name
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
@@ -860,6 +894,9 @@ msgstr "{archivableCount, plural, one {Архівувати # хмарний р�
 
 msgid "{behindCount, plural, one {Behind main by # commit, needs rebase} other {Behind main by # commits, needs rebase}}"
 msgstr "{behindCount, plural, one {Відстає від main на # коміт, потрібен ребейз} few {Відстає від main на # коміти, потрібен ребейз} many {Відстає від main на # комітів, потрібен ребейз} other {Відстає від main на # коміту, потрібен ребейз}}"
+
+msgid "{blocks, plural, one {holds back # phase} other {holds back # phases}}"
+msgstr "{blocks, plural, one {блокує # фазу} few {блокує # фази} many {блокує # фаз} other {блокує # фази}}"
 
 msgid "{branchPosition} of {totalBranches}"
 msgstr "{branchPosition} з {totalBranches}"
@@ -1089,6 +1126,9 @@ msgstr "{devName} почне в цей час"
 
 msgid "{distance} ago"
 msgstr "{distance} тому"
+
+msgid "{done} of {total} phases done"
+msgstr "Завершено {done} з {total} фаз"
 
 msgid "{duration, plural, one {Thought for # second} other {Thought for # seconds}}"
 msgstr "{duration, plural, one {Думав # секунду} few {Думав # секунди} many {Думав # секунд} other {Думав # секунди}}"
@@ -1566,8 +1606,8 @@ msgstr "{toolName}: перервано"
 msgid "{tools} aren't set up yet. You can set them up later in Settings."
 msgstr "{tools} ще не налаштовано. Їх можна налаштувати пізніше в Налаштуваннях."
 
-msgid "{total, plural, one {# question for you} other {# questions for you}}"
-msgstr "{total, plural, one {# запитання для вас} few {# запитання для вас} many {# запитань для вас} other {# запитання для вас}}"
+msgid "{total, plural, one {# thing for you} other {# things for you}}"
+msgstr "{total, plural, one {# пункт для вас} few {# пункти для вас} many {# пунктів для вас} other {# пункту для вас}}"
 
 msgid "{total, plural, one {The check passed} other {All # checks passed}}"
 msgstr "{total, plural, =1 {Перевірку пройдено} one {Пройдено всі перевірки: #} few {Пройдено всі перевірки: #} many {Пройдено всі перевірки: #} other {Пройдено всі перевірки: #}}"
@@ -2013,6 +2053,9 @@ msgstr "Промпт, кілька тригерів і робочий прост
 msgid "A pull request always gets its own worktree"
 msgstr "Пул-реквест завжди отримує власний worktree"
 
+msgid "a question from the session"
+msgstr "запитання від сеансу"
+
 msgid "A quote can be up to {limit} characters"
 msgstr "Цитата може містити не більше {limit} символів"
 
@@ -2140,6 +2183,9 @@ msgstr "Досягнення"
 
 msgid "Acme Inc."
 msgstr "Acme Inc."
+
+msgid "Action"
+msgstr "Дія"
 
 msgid "Actions"
 msgstr "Дії"
@@ -2504,6 +2550,9 @@ msgstr "Після"
 
 msgid "After delay (3s)"
 msgstr "Після затримки (3 с)"
+
+msgid "after the wait above"
+msgstr "після очікування вище"
 
 msgid "Against base"
 msgstr "Порівняно з базовою гілкою"
@@ -3356,6 +3405,18 @@ msgstr "Артефакт"
 msgid "As last reported. The host must be online to update."
 msgstr "За останніми даними. Щоб оновити, хост має бути в мережі."
 
+#. placeholder {0}: asOf.ref
+msgid "as on {0}"
+msgstr "станом на {0}"
+
+#. placeholder {0}: asOf.ref
+#. placeholder {1}: formatClockTime(asOf.fetchedAt)
+msgid "as on {0} at {1}"
+msgstr "станом на {0}, {1}"
+
+msgid "as soon as you are done"
+msgstr "одразу після того, як ви закінчите"
+
 msgid "ascending"
 msgstr "за зростанням"
 
@@ -3791,6 +3852,10 @@ msgstr "На основі {0} токенів за останні 30 днів з 
 
 msgid "Before"
 msgstr "До"
+
+#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
+msgid "before {0}"
+msgstr "до {0}"
 
 msgid "Behind base"
 msgstr "Відстає від бази"
@@ -4233,6 +4298,9 @@ msgstr "Можна злити без конфліктів"
 
 msgid "Can my team share workspaces?"
 msgstr "Чи може команда спільно використовувати робочі простори?"
+
+msgid "Can only be done after the release"
+msgstr "Можна зробити лише після релізу"
 
 msgid "Can the headline say what happens after sign-up?"
 msgstr "Чи може заголовок пояснити, що відбувається після реєстрації?"
@@ -9542,6 +9610,9 @@ msgstr "Завершення переміщення…"
 msgid "First page"
 msgstr "Перша сторінка"
 
+msgid "First this"
+msgstr "Спочатку це"
+
 msgid "First time? Turn on device code sign-in in <0>ChatGPT settings</0>."
 msgstr "Уперше? Увімкніть вхід за кодом пристрою в <0>налаштуваннях ChatGPT</0>."
 
@@ -11646,6 +11717,9 @@ msgstr "Кінець 2026 року"
 
 msgid "Latency"
 msgstr "Затримка"
+
+msgid "Later"
+msgstr "Пізніше"
 
 msgid "Later messages are removed."
 msgstr "Пізніші повідомлення буде видалено."
@@ -13786,6 +13860,9 @@ msgstr "У {organizationName} немає збігів. Введіть повну
 msgid "No open issues."
 msgstr "Немає відкритих issues."
 
+msgid "No open plans found in plans/ of this project."
+msgstr "У plans/ цього проєкту не знайдено відкритих планів."
+
 msgid "No open pull requests."
 msgstr "Немає відкритих пул-реквестів."
 
@@ -14271,6 +14348,9 @@ msgstr "Вхід не виконано · потрібно для приватн
 msgid "not sorted"
 msgstr "не відсортовано"
 
+msgid "not started"
+msgstr "не розпочато"
+
 msgid "Not synced yet"
 msgstr "Ще не синхронізовано"
 
@@ -14289,6 +14369,9 @@ msgstr "Нотатки"
 
 msgid "Nothing finished yet."
 msgstr "Поки нічого не завершено."
+
+msgid "Nothing for you"
+msgstr "Для вас нічого немає"
 
 msgid "Nothing here yet."
 msgstr "Тут поки нічого немає."
@@ -14322,6 +14405,9 @@ msgstr "Робити нічого. Додайте завдання з меню �
 
 msgid "Nothing to open yet. Send a message first."
 msgstr "Поки що нічого відкривати. Спершу надішліть повідомлення."
+
+msgid "Nothing waits on you in this plan."
+msgstr "У цьому плані на вас нічого не чекає."
 
 msgid "Nothing waits on you."
 msgstr "Ніщо не чекає на вас."
@@ -15943,6 +16029,13 @@ msgstr "Примарний навантажувач"
 msgid "Phase"
 msgstr "Фаза"
 
+#. placeholder {0}: phase.n
+#. placeholder {0}: step.phase.n
+#. placeholder {1}: phase.title
+#. placeholder {1}: step.phase.title
+msgid "Phase {0} · {1}"
+msgstr "Фаза {0} · {1}"
+
 #. placeholder {0}: phase.current
 #. placeholder {1}: phase.total
 msgid "phase {0}/{1}"
@@ -16086,6 +16179,9 @@ msgstr "План"
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "План і крок беруться з файлу статусу, який веде агент, перевірки зі скриптів тестового сервера, worktree з git."
+
+msgid "Plan done"
+msgstr "План завершено"
 
 msgid "Plan restored"
 msgstr "Тариф відновлено"
@@ -16773,9 +16869,6 @@ msgstr "Запитання"
 
 msgid "Questions for you"
 msgstr "Запитання для вас"
-
-msgid "Questions for you: {total}"
-msgstr "Запитання для вас: {total}"
 
 msgid "Questions from {sessionName}"
 msgstr "Запитання від {sessionName}"
@@ -21619,6 +21712,9 @@ msgstr "Хост онлайн. Виберіть його, коли створю�
 msgid "The host reported a failed update."
 msgstr "Хост повідомив про невдале оновлення."
 
+msgid "The host service did not give the plans. Actions and questions still show."
+msgstr "Служба хоста не надала плани. Дії та запитання все одно показуються."
+
 msgid "The host service does not answer"
 msgstr "Служба хоста не відповідає"
 
@@ -21705,6 +21801,9 @@ msgstr "Ця назва показується на бічній панелі."
 
 msgid "The network connection changed"
 msgstr "Мережеве з'єднання змінилося"
+
+msgid "The next release"
+msgstr "Наступний реліз"
 
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Робочий простір з відкритим кодом для Claude Code, Codex і будь-якого агента. Локально або в хмарі."
@@ -21938,6 +22037,9 @@ msgstr "Ці порти досі використовуються"
 
 msgid "They run on the subscriptions and keys you already have."
 msgstr "Вони працюють на підписках і ключах, які у вас уже є."
+
+msgid "Things for you: {total}"
+msgstr "Для вас: {total}"
 
 msgid "Thinking"
 msgstr "Міркування"
@@ -22256,6 +22358,9 @@ msgstr "Це назавжди видалить збережене середов
 
 msgid "This plan allows up to {limit} members and your organization has {members}. Remove members or choose Team."
 msgstr "Максимум учасників у цьому тарифі: {limit}. Учасників у вашій організації: {members}. Видаліть учасників або виберіть Team."
+
+msgid "This plan has no phase files."
+msgstr "У цьому плані немає файлів фаз."
 
 msgid "This port is still in use"
 msgstr "Цей порт досі використовується"
@@ -23794,6 +23899,11 @@ msgstr "чекає на вас"
 msgid "Waiting on you"
 msgstr "Чекає на вас"
 
+#. placeholder {0}: action.waitsFor
+#. placeholder {0}: step.label
+msgid "Waits for: {0}"
+msgstr "Очікує: {0}"
+
 msgid "Waking up workspace"
 msgstr "Пробудження робочого простору"
 
@@ -24038,6 +24148,9 @@ msgstr "Що має показувати сторінка?"
 msgid "What should we build next?"
 msgstr "Що нам створити далі?"
 
+msgid "What still has to happen"
+msgstr "Що ще має відбутися"
+
 msgid "What teams automate"
 msgstr "Що автоматизують команди"
 
@@ -24061,6 +24174,9 @@ msgstr "Що ми випустили"
 
 msgid "What would you like to know?"
 msgstr "Що ви хочете дізнатися?"
+
+msgid "What you do"
+msgstr "Що робите ви"
 
 msgid "What you get"
 msgstr "Що ви отримуєте"

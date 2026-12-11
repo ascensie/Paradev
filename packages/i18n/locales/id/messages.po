@@ -148,6 +148,10 @@ msgstr "{0, plural, one {# komentar} other {# komentar}}"
 msgid "{0, plural, one {# Commit} other {# Commits}}"
 msgstr "{0, plural, one {# Commit} other {# Commit}}"
 
+#. placeholder {0}: model.closedActions.length
+msgid "{0, plural, one {# done} other {# done}}"
+msgstr "{0, plural, one {# selesai} other {# selesai}}"
+
 #. placeholder {0}: summary.updated
 msgid "{0, plural, one {# existing theme updated} other {# existing themes updated}}"
 msgstr "{0, plural, one {# tema yang ada diperbarui} other {# tema yang ada diperbarui}}"
@@ -192,9 +196,19 @@ msgstr "{0, plural, other {# label}}"
 msgid "{0, plural, one {# login} other {# logins}}"
 msgstr "{0, plural, one {# login} other {# login}}"
 
+#. placeholder {0}: action.minutes
+#. placeholder {0}: step.action.minutes
+#. placeholder {0}: thing.minutes
+msgid "{0, plural, one {# minute} other {# minutes}}"
+msgstr "{0, plural, one {# menit} other {# menit}}"
+
 #. placeholder {0}: counts.input
 msgid "{0, plural, one {# needs input} other {# need input}}"
 msgstr "{0, plural, one {# perlu input} other {# perlu input}}"
+
+#. placeholder {0}: model.quickCount
+msgid "{0, plural, one {# of them takes ten minutes or less.} other {# of them take ten minutes or less.}}"
+msgstr "{0, plural, one {# di antaranya memerlukan sepuluh menit atau kurang.} other {# di antaranya memerlukan sepuluh menit atau kurang.}}"
 
 #. placeholder {0}: summary.passed
 msgid "{0, plural, one {# passed} other {# passed}}"
@@ -209,6 +223,10 @@ msgstr "{0, plural, one {# tertunda} other {# tertunda}}"
 #. placeholder {0}: grantee.memberCount
 msgid "{0, plural, one {# person} other {# people}}"
 msgstr "{0, plural, other {# orang}}"
+
+#. placeholder {0}: donePhases.length
+msgid "{0, plural, one {# phase done} other {# phases done}}"
+msgstr "{0, plural, one {# fase selesai} other {# fase selesai}}"
 
 #. placeholder {0}: selectedProjects.length
 msgid "{0, plural, one {# project selected.} other {# projects selected.}}"
@@ -286,6 +304,14 @@ msgstr "{0, plural, one {# tugas} other {# tugas}}"
 #. placeholder {0}: person.runningTerminalCount
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, other {# terminal berjalan}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing for you} other {# things for you}}"
+msgstr "{0, plural, one {# hal untuk Anda} other {# hal untuk Anda}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing waits on you} other {# things wait on you}}"
+msgstr "{0, plural, one {# hal menunggu Anda} other {# hal menunggu Anda}}"
 
 #. placeholder {0}: row.worktree.uncommitted
 msgid "{0, plural, one {# uncommitted file} other {# uncommitted files}}"
@@ -369,6 +395,10 @@ msgstr "{0, plural, one {Gagal menutup # port} other {Gagal menutup # port}}"
 #. placeholder {0}: projectSets.length
 msgid "{0, plural, one {from # session} other {from # sessions}}"
 msgstr "{0, plural, one {dari # sesi} other {dari # sesi}}"
+
+#. placeholder {0}: model.waitingPlanCount
+msgid "{0, plural, one {in # plan} other {in # plans}}"
+msgstr "{0, plural, one {dalam # rencana} other {dalam # rencana}}"
 
 #. placeholder {0}: pendingGroupDelete?.ids.length ?? 0
 msgid "{0, plural, one {Its # automation moves to No group. The automation itself is kept.} other {Its # automations move to No group. The automations themselves are kept.}}"
@@ -670,6 +700,10 @@ msgstr "{0} menang dalam {1} giliran"
 msgid "{0} wins on damage after {1} turns"
 msgstr "{0} menang berdasarkan kerusakan setelah {1} giliran"
 
+#. placeholder {0}: step.phase.sessionName
+msgid "{0} works on it"
+msgstr "{0} sedang mengerjakannya"
+
 #. placeholder {0}: check.name
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
@@ -866,6 +900,9 @@ msgstr "{archivableCount, plural, one {Arsipkan # Workspace Cloud} other {Arsipk
 
 msgid "{behindCount, plural, one {Behind main by # commit, needs rebase} other {Behind main by # commits, needs rebase}}"
 msgstr "{behindCount, plural, one {Tertinggal # commit dari main, perlu rebase} other {Tertinggal # commit dari main, perlu rebase}}"
+
+msgid "{blocks, plural, one {holds back # phase} other {holds back # phases}}"
+msgstr "{blocks, plural, one {menghalangi # fase} other {menghalangi # fase}}"
 
 msgid "{branchPosition} of {totalBranches}"
 msgstr "{branchPosition} dari {totalBranches}"
@@ -1095,6 +1132,9 @@ msgstr "{devName} mulai saat itu"
 
 msgid "{distance} ago"
 msgstr "{distance} lalu"
+
+msgid "{done} of {total} phases done"
+msgstr "{done} dari {total} fase selesai"
 
 msgid "{duration, plural, one {Thought for # second} other {Thought for # seconds}}"
 msgstr "{duration, plural, one {Berpikir # detik} other {Berpikir # detik}}"
@@ -1572,8 +1612,8 @@ msgstr "{toolName} dihentikan"
 msgid "{tools} aren't set up yet. You can set them up later in Settings."
 msgstr "{tools} belum diatur. Anda bisa mengaturnya nanti di Pengaturan."
 
-msgid "{total, plural, one {# question for you} other {# questions for you}}"
-msgstr "{total, plural, one {# pertanyaan untuk Anda} other {# pertanyaan untuk Anda}}"
+msgid "{total, plural, one {# thing for you} other {# things for you}}"
+msgstr "{total, plural, one {# hal untuk Anda} other {# hal untuk Anda}}"
 
 msgid "{total, plural, one {The check passed} other {All # checks passed}}"
 msgstr "{total, plural, one {Semua # check lulus} other {Semua # check lulus}}"
@@ -2019,6 +2059,9 @@ msgstr "Prompt, beberapa pemicu, dan workspace untuk setiap run"
 msgid "A pull request always gets its own worktree"
 msgstr "Pull request selalu mendapat worktree sendiri"
 
+msgid "a question from the session"
+msgstr "pertanyaan dari sesi"
+
 msgid "A quote can be up to {limit} characters"
 msgstr "Kutipan bisa berisi hingga {limit} karakter"
 
@@ -2146,6 +2189,9 @@ msgstr "Pencapaian"
 
 msgid "Acme Inc."
 msgstr "Acme Inc."
+
+msgid "Action"
+msgstr "Aksi"
 
 msgid "Actions"
 msgstr "Aksi"
@@ -2510,6 +2556,9 @@ msgstr "Sesudah"
 
 msgid "After delay (3s)"
 msgstr "Setelah penundaan (3 dtk)"
+
+msgid "after the wait above"
+msgstr "setelah masa tunggu di atas"
 
 msgid "Against base"
 msgstr "Terhadap base"
@@ -3362,6 +3411,18 @@ msgstr "Artifact"
 msgid "As last reported. The host must be online to update."
 msgstr "Sesuai laporan terakhir. Host harus online untuk memperbarui."
 
+#. placeholder {0}: asOf.ref
+msgid "as on {0}"
+msgstr "per {0}"
+
+#. placeholder {0}: asOf.ref
+#. placeholder {1}: formatClockTime(asOf.fetchedAt)
+msgid "as on {0} at {1}"
+msgstr "per {0} pukul {1}"
+
+msgid "as soon as you are done"
+msgstr "segera setelah Anda selesai"
+
 msgid "ascending"
 msgstr "menaik"
 
@@ -3797,6 +3858,10 @@ msgstr "Berdasarkan {0} token dalam 30 hari terakhir, menghitung {1}."
 
 msgid "Before"
 msgstr "Sebelum"
+
+#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
+msgid "before {0}"
+msgstr "sebelum {0}"
 
 msgid "Behind base"
 msgstr "Tertinggal dari base"
@@ -4239,6 +4304,9 @@ msgstr "Dapat di-merge tanpa konflik"
 
 msgid "Can my team share workspaces?"
 msgstr "Bisakah tim saya berbagi workspace?"
+
+msgid "Can only be done after the release"
+msgstr "Hanya bisa dilakukan setelah rilis"
 
 msgid "Can the headline say what happens after sign-up?"
 msgstr "Bisakah judulnya menjelaskan apa yang terjadi setelah mendaftar?"
@@ -9548,6 +9616,9 @@ msgstr "Menyelesaikan pemindahan…"
 msgid "First page"
 msgstr "Halaman pertama"
 
+msgid "First this"
+msgstr "Ini dulu"
+
 msgid "First time? Turn on device code sign-in in <0>ChatGPT settings</0>."
 msgstr "Pertama kali? Aktifkan masuk dengan kode perangkat di <0>pengaturan ChatGPT</0>."
 
@@ -11652,6 +11723,9 @@ msgstr "Akhir 2026"
 
 msgid "Latency"
 msgstr "Latensi"
+
+msgid "Later"
+msgstr "Nanti"
 
 msgid "Later messages are removed."
 msgstr "Pesan berikutnya akan dihapus."
@@ -13792,6 +13866,9 @@ msgstr "Tidak ada yang cocok di {organizationName}. Ketik email lengkap untuk me
 msgid "No open issues."
 msgstr "Tidak ada issue terbuka."
 
+msgid "No open plans found in plans/ of this project."
+msgstr "Tidak ditemukan rencana terbuka di plans/ proyek ini."
+
 msgid "No open pull requests."
 msgstr "Tidak ada pull request terbuka."
 
@@ -14277,6 +14354,9 @@ msgstr "Belum masuk · diperlukan untuk repositori pribadi dan pull request"
 msgid "not sorted"
 msgstr "tidak diurutkan"
 
+msgid "not started"
+msgstr "belum dimulai"
+
 msgid "Not synced yet"
 msgstr "Belum disinkronkan"
 
@@ -14295,6 +14375,9 @@ msgstr "Catatan"
 
 msgid "Nothing finished yet."
 msgstr "Belum ada yang selesai."
+
+msgid "Nothing for you"
+msgstr "Tidak ada untuk Anda"
 
 msgid "Nothing here yet."
 msgstr "Belum ada apa-apa di sini."
@@ -14328,6 +14411,9 @@ msgstr "Tidak ada yang perlu dikerjakan. Tambahkan tugas dari menu plus di chat 
 
 msgid "Nothing to open yet. Send a message first."
 msgstr "Belum ada yang bisa dibuka. Kirim pesan dulu."
+
+msgid "Nothing waits on you in this plan."
+msgstr "Tidak ada yang menunggu Anda dalam rencana ini."
 
 msgid "Nothing waits on you."
 msgstr "Tidak ada yang menunggu Anda."
@@ -15949,6 +16035,13 @@ msgstr "Forklift Hantu"
 msgid "Phase"
 msgstr "Fase"
 
+#. placeholder {0}: phase.n
+#. placeholder {0}: step.phase.n
+#. placeholder {1}: phase.title
+#. placeholder {1}: step.phase.title
+msgid "Phase {0} · {1}"
+msgstr "Fase {0} · {1}"
+
 #. placeholder {0}: phase.current
 #. placeholder {1}: phase.total
 msgid "phase {0}/{1}"
@@ -16092,6 +16185,9 @@ msgstr "Rencana"
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "Rencana dan langkah berasal dari file status yang dipelihara agen, check dari skrip server uji, dan worktree dari git."
+
+msgid "Plan done"
+msgstr "Rencana selesai"
 
 msgid "Plan restored"
 msgstr "Paket dipulihkan"
@@ -16779,9 +16875,6 @@ msgstr "Pertanyaan"
 
 msgid "Questions for you"
 msgstr "Pertanyaan untuk Anda"
-
-msgid "Questions for you: {total}"
-msgstr "Pertanyaan untuk Anda: {total}"
 
 msgid "Questions from {sessionName}"
 msgstr "Pertanyaan dari {sessionName}"
@@ -21625,6 +21718,9 @@ msgstr "Host sudah online. Pilih host ini saat membuat workspace."
 msgid "The host reported a failed update."
 msgstr "Host melaporkan pembaruan yang gagal."
 
+msgid "The host service did not give the plans. Actions and questions still show."
+msgstr "Layanan host tidak memberikan rencana. Aksi dan pertanyaan tetap ditampilkan."
+
 msgid "The host service does not answer"
 msgstr "Layanan host tidak merespons"
 
@@ -21711,6 +21807,9 @@ msgstr "Nama ini ditampilkan di bilah samping."
 
 msgid "The network connection changed"
 msgstr "Koneksi jaringan berubah"
+
+msgid "The next release"
+msgstr "Rilis berikutnya"
 
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Workspace open source untuk Claude Code, Codex, dan agen apa pun. Secara lokal atau di cloud."
@@ -21944,6 +22043,9 @@ msgstr "Port ini masih dipakai"
 
 msgid "They run on the subscriptions and keys you already have."
 msgstr "Agen berjalan dengan langganan dan kunci yang sudah Anda miliki."
+
+msgid "Things for you: {total}"
+msgstr "Untuk Anda: {total}"
 
 msgid "Thinking"
 msgstr "Pemikiran"
@@ -22262,6 +22364,9 @@ msgstr "Ini menghapus environment tersimpan secara permanen untuk semua orang ya
 
 msgid "This plan allows up to {limit} members and your organization has {members}. Remove members or choose Team."
 msgstr "Paket ini mengizinkan hingga {limit} anggota dan organisasi Anda memiliki {members} anggota. Hapus anggota atau pilih Team."
+
+msgid "This plan has no phase files."
+msgstr "Rencana ini tidak memiliki file fase."
 
 msgid "This port is still in use"
 msgstr "Port ini masih dipakai"
@@ -23800,6 +23905,11 @@ msgstr "menunggu Anda"
 msgid "Waiting on you"
 msgstr "Menunggu Anda"
 
+#. placeholder {0}: action.waitsFor
+#. placeholder {0}: step.label
+msgid "Waits for: {0}"
+msgstr "Menunggu: {0}"
+
 msgid "Waking up workspace"
 msgstr "Membangunkan workspace"
 
@@ -24044,6 +24154,9 @@ msgstr "Apa yang harus ditampilkan halaman ini?"
 msgid "What should we build next?"
 msgstr "Apa yang harus kita bangun berikutnya?"
 
+msgid "What still has to happen"
+msgstr "Yang masih harus terjadi"
+
 msgid "What teams automate"
 msgstr "Apa yang diotomatisasi tim"
 
@@ -24067,6 +24180,9 @@ msgstr "Yang sudah kami rilis"
 
 msgid "What would you like to know?"
 msgstr "Apa yang ingin Anda ketahui?"
+
+msgid "What you do"
+msgstr "Yang Anda lakukan"
 
 msgid "What you get"
 msgstr "Yang Anda dapatkan"

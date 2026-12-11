@@ -148,6 +148,10 @@ msgstr "{0, plural, one {#件のコメント} other {#件のコメント}}"
 msgid "{0, plural, one {# Commit} other {# Commits}}"
 msgstr "{0, plural, one {#件のコミット} other {#件のコミット}}"
 
+#. placeholder {0}: model.closedActions.length
+msgid "{0, plural, one {# done} other {# done}}"
+msgstr "{0, plural, one {#件完了} other {#件完了}}"
+
 #. placeholder {0}: summary.updated
 msgid "{0, plural, one {# existing theme updated} other {# existing themes updated}}"
 msgstr "{0, plural, one {既存のテーマを#件更新しました} other {既存のテーマを#件更新しました}}"
@@ -192,9 +196,19 @@ msgstr "{0, plural, other {# 個のラベル}}"
 msgid "{0, plural, one {# login} other {# logins}}"
 msgstr "{0, plural, one {#件のログイン情報} other {#件のログイン情報}}"
 
+#. placeholder {0}: action.minutes
+#. placeholder {0}: step.action.minutes
+#. placeholder {0}: thing.minutes
+msgid "{0, plural, one {# minute} other {# minutes}}"
+msgstr "{0, plural, one {#分} other {#分}}"
+
 #. placeholder {0}: counts.input
 msgid "{0, plural, one {# needs input} other {# need input}}"
 msgstr "{0, plural, one {入力待ち#件} other {入力待ち#件}}"
+
+#. placeholder {0}: model.quickCount
+msgid "{0, plural, one {# of them takes ten minutes or less.} other {# of them take ten minutes or less.}}"
+msgstr "{0, plural, one {そのうち#件は10分以内で終わります。} other {そのうち#件は10分以内で終わります。}}"
 
 #. placeholder {0}: summary.passed
 msgid "{0, plural, one {# passed} other {# passed}}"
@@ -209,6 +223,10 @@ msgstr "{0, plural, one {#件保留中} other {#件保留中}}"
 #. placeholder {0}: grantee.memberCount
 msgid "{0, plural, one {# person} other {# people}}"
 msgstr "{0, plural, other {# 人}}"
+
+#. placeholder {0}: donePhases.length
+msgid "{0, plural, one {# phase done} other {# phases done}}"
+msgstr "{0, plural, one {#フェーズ完了} other {#フェーズ完了}}"
 
 #. placeholder {0}: selectedProjects.length
 msgid "{0, plural, one {# project selected.} other {# projects selected.}}"
@@ -286,6 +304,14 @@ msgstr "{0, plural, one {#件のタスク} other {#件のタスク}}"
 #. placeholder {0}: person.runningTerminalCount
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, other {ターミナル # 個が実行中}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing for you} other {# things for you}}"
+msgstr "{0, plural, one {あなた向けの項目が#件} other {あなた向けの項目が#件}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing waits on you} other {# things wait on you}}"
+msgstr "{0, plural, one {#件があなたを待っています} other {#件があなたを待っています}}"
 
 #. placeholder {0}: row.worktree.uncommitted
 msgid "{0, plural, one {# uncommitted file} other {# uncommitted files}}"
@@ -369,6 +395,10 @@ msgstr "{0, plural, one {#個のポートを閉じられませんでした} othe
 #. placeholder {0}: projectSets.length
 msgid "{0, plural, one {from # session} other {from # sessions}}"
 msgstr "{0, plural, one {#件のセッションから} other {#件のセッションから}}"
+
+#. placeholder {0}: model.waitingPlanCount
+msgid "{0, plural, one {in # plan} other {in # plans}}"
+msgstr "{0, plural, one {#件の計画で} other {#件の計画で}}"
 
 #. placeholder {0}: pendingGroupDelete?.ids.length ?? 0
 msgid "{0, plural, one {Its # automation moves to No group. The automation itself is kept.} other {Its # automations move to No group. The automations themselves are kept.}}"
@@ -670,6 +700,10 @@ msgstr "{0}が{1}ターンで勝利"
 msgid "{0} wins on damage after {1} turns"
 msgstr "{1}ターン終了、{0}がダメージ判定で勝利"
 
+#. placeholder {0}: step.phase.sessionName
+msgid "{0} works on it"
+msgstr "{0} が作業中です"
+
 #. placeholder {0}: check.name
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
@@ -866,6 +900,9 @@ msgstr "{archivableCount, plural, one {#件のクラウドワークスペース�
 
 msgid "{behindCount, plural, one {Behind main by # commit, needs rebase} other {Behind main by # commits, needs rebase}}"
 msgstr "{behindCount, plural, one {mainより#コミット遅れています。リベースが必要です} other {mainより#コミット遅れています。リベースが必要です}}"
+
+msgid "{blocks, plural, one {holds back # phase} other {holds back # phases}}"
+msgstr "{blocks, plural, one {#件のフェーズをブロックしています} other {#件のフェーズをブロックしています}}"
 
 msgid "{branchPosition} of {totalBranches}"
 msgstr "{totalBranches}件中{branchPosition}件目"
@@ -1095,6 +1132,9 @@ msgstr "{devName} はその時刻に開始します"
 
 msgid "{distance} ago"
 msgstr "{distance}前"
+
+msgid "{done} of {total} phases done"
+msgstr "{total}件中{done}件のフェーズが完了"
 
 msgid "{duration, plural, one {Thought for # second} other {Thought for # seconds}}"
 msgstr "{duration, plural, one {#秒間思考しました} other {#秒間思考しました}}"
@@ -1572,8 +1612,8 @@ msgstr "{toolName}が中断されました"
 msgid "{tools} aren't set up yet. You can set them up later in Settings."
 msgstr "{tools} はまだ設定されていません。あとで設定から設定できます。"
 
-msgid "{total, plural, one {# question for you} other {# questions for you}}"
-msgstr "{total, plural, one {あなたへの質問#件} other {あなたへの質問#件}}"
+msgid "{total, plural, one {# thing for you} other {# things for you}}"
+msgstr "{total, plural, one {あなた向けの項目が#件} other {あなた向けの項目が#件}}"
 
 msgid "{total, plural, one {The check passed} other {All # checks passed}}"
 msgstr "{total, plural, one {#件のチェックにすべて成功しました} other {#件のチェックにすべて成功しました}}"
@@ -2019,6 +2059,9 @@ msgstr "プロンプトとトリガー、そして実行ごとのワークスペ
 msgid "A pull request always gets its own worktree"
 msgstr "プルリクエストには常に専用のワークツリーが作られます"
 
+msgid "a question from the session"
+msgstr "セッションからの質問"
+
 msgid "A quote can be up to {limit} characters"
 msgstr "引用は {limit} 文字までです"
 
@@ -2146,6 +2189,9 @@ msgstr "実績"
 
 msgid "Acme Inc."
 msgstr "Acme Inc."
+
+msgid "Action"
+msgstr "アクション"
 
 msgid "Actions"
 msgstr "アクション"
@@ -2510,6 +2556,9 @@ msgstr "変更後"
 
 msgid "After delay (3s)"
 msgstr "遅延後（3秒）"
+
+msgid "after the wait above"
+msgstr "上の待ち時間の後"
 
 msgid "Against base"
 msgstr "ベースとの差分"
@@ -3362,6 +3411,18 @@ msgstr "Artifact"
 msgid "As last reported. The host must be online to update."
 msgstr "最後に報告された値です。更新するにはホストがオンラインである必要があります。"
 
+#. placeholder {0}: asOf.ref
+msgid "as on {0}"
+msgstr "{0}時点"
+
+#. placeholder {0}: asOf.ref
+#. placeholder {1}: formatClockTime(asOf.fetchedAt)
+msgid "as on {0} at {1}"
+msgstr "{0}時点 {1}"
+
+msgid "as soon as you are done"
+msgstr "あなたが終わったらすぐ"
+
 msgid "ascending"
 msgstr "昇順"
 
@@ -3797,6 +3858,10 @@ msgstr "過去30日間の{0}トークンに基づく({1}を集計)。"
 
 msgid "Before"
 msgstr "変更前"
+
+#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
+msgid "before {0}"
+msgstr "{0}まで"
 
 msgid "Behind base"
 msgstr "ベースより遅れています"
@@ -4239,6 +4304,9 @@ msgstr "コンフリクトなしでマージできます"
 
 msgid "Can my team share workspaces?"
 msgstr "チームでワークスペースを共有できますか？"
+
+msgid "Can only be done after the release"
+msgstr "リリース後でないと対応できません"
 
 msgid "Can the headline say what happens after sign-up?"
 msgstr "登録後に何が起きるか見出しで伝えられますか？"
@@ -9548,6 +9616,9 @@ msgstr "移動を完了しています…"
 msgid "First page"
 msgstr "最初のページ"
 
+msgid "First this"
+msgstr "まずこれ"
+
 msgid "First time? Turn on device code sign-in in <0>ChatGPT settings</0>."
 msgstr "初めてですか？<0>ChatGPTの設定</0>でデバイスコードによるサインインを有効にしてください。"
 
@@ -11652,6 +11723,9 @@ msgstr "2026年後半"
 
 msgid "Latency"
 msgstr "レイテンシ"
+
+msgid "Later"
+msgstr "後で"
 
 msgid "Later messages are removed."
 msgstr "以降のメッセージは削除されます。"
@@ -13792,6 +13866,9 @@ msgstr "{organizationName}に一致するユーザーはいません。新しい
 msgid "No open issues."
 msgstr "オープンなissueはありません。"
 
+msgid "No open plans found in plans/ of this project."
+msgstr "このプロジェクトの plans/ に未完了の計画が見つかりません。"
+
 msgid "No open pull requests."
 msgstr "オープンなプルリクエストはありません。"
 
@@ -14277,6 +14354,9 @@ msgstr "未サインイン · プライベートリポジトリとプルリク�
 msgid "not sorted"
 msgstr "並べ替えなし"
 
+msgid "not started"
+msgstr "未着手"
+
 msgid "Not synced yet"
 msgstr "未同期"
 
@@ -14295,6 +14375,9 @@ msgstr "ノート"
 
 msgid "Nothing finished yet."
 msgstr "完了したものはまだありません。"
+
+msgid "Nothing for you"
+msgstr "あなた向けの項目はありません"
 
 msgid "Nothing here yet."
 msgstr "まだ何もありません。"
@@ -14328,6 +14411,9 @@ msgstr "やることはありません。任意のチャットのプラスメニ
 
 msgid "Nothing to open yet. Send a message first."
 msgstr "まだ開く内容がありません。先にメッセージを送信してください。"
+
+msgid "Nothing waits on you in this plan."
+msgstr "この計画であなたを待っているものはありません。"
 
 msgid "Nothing waits on you."
 msgstr "あなたを待っているものはありません。"
@@ -15949,6 +16035,13 @@ msgstr "幻のフォークリフト"
 msgid "Phase"
 msgstr "フェーズ"
 
+#. placeholder {0}: phase.n
+#. placeholder {0}: step.phase.n
+#. placeholder {1}: phase.title
+#. placeholder {1}: step.phase.title
+msgid "Phase {0} · {1}"
+msgstr "フェーズ{0}・{1}"
+
 #. placeholder {0}: phase.current
 #. placeholder {1}: phase.total
 msgid "phase {0}/{1}"
@@ -16092,6 +16185,9 @@ msgstr "計画"
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "計画とステップはエージェントが保持するステータスファイルから、チェックはテストサーバーのスクリプトから、ワークツリーはgitから取得します。"
+
+msgid "Plan done"
+msgstr "計画完了"
 
 msgid "Plan restored"
 msgstr "プランを復元しました"
@@ -16779,9 +16875,6 @@ msgstr "よくある質問"
 
 msgid "Questions for you"
 msgstr "あなたへの質問"
-
-msgid "Questions for you: {total}"
-msgstr "あなたへの質問: {total}"
 
 msgid "Questions from {sessionName}"
 msgstr "{sessionName}からの質問"
@@ -21625,6 +21718,9 @@ msgstr "ホストはオンラインです。ワークスペースを作成する
 msgid "The host reported a failed update."
 msgstr "ホストが更新の失敗を報告しました。"
 
+msgid "The host service did not give the plans. Actions and questions still show."
+msgstr "ホストサービスから計画を取得できませんでした。アクションと質問は表示されたままです。"
+
 msgid "The host service does not answer"
 msgstr "ホストサービスが応答しません"
 
@@ -21711,6 +21807,9 @@ msgstr "この名前はサイドバーに表示されます。"
 
 msgid "The network connection changed"
 msgstr "ネットワーク接続が変更されました"
+
+msgid "The next release"
+msgstr "次のリリース"
 
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Claude Code、Codex、そしてあらゆるエージェントのための、オープンソースのワークスペース。ローカルでもクラウドでも。"
@@ -21944,6 +22043,9 @@ msgstr "これらのポートはまだ使用中です"
 
 msgid "They run on the subscriptions and keys you already have."
 msgstr "お持ちのサブスクリプションとキーでそのまま動きます。"
+
+msgid "Things for you: {total}"
+msgstr "あなた向け: {total}件"
 
 msgid "Thinking"
 msgstr "思考"
@@ -22262,6 +22364,9 @@ msgstr "保存された環境は、アクセスできるすべてのユーザー
 
 msgid "This plan allows up to {limit} members and your organization has {members}. Remove members or choose Team."
 msgstr "このプランのメンバー上限は {limit} 人ですが、組織には {members} 人のメンバーがいます。メンバーを削除するか、Team を選択してください。"
+
+msgid "This plan has no phase files."
+msgstr "この計画にはフェーズファイルがありません。"
 
 msgid "This port is still in use"
 msgstr "このポートはまだ使用中です"
@@ -23800,6 +23905,11 @@ msgstr "あなたを待っています"
 msgid "Waiting on you"
 msgstr "あなたを待っています"
 
+#. placeholder {0}: action.waitsFor
+#. placeholder {0}: step.label
+msgid "Waits for: {0}"
+msgstr "待機中: {0}"
+
 msgid "Waking up workspace"
 msgstr "ワークスペースを起動中"
 
@@ -24044,6 +24154,9 @@ msgstr "ページに何を表示しますか?"
 msgid "What should we build next?"
 msgstr "次は何を作りますか?"
 
+msgid "What still has to happen"
+msgstr "まだ必要な対応"
+
 msgid "What teams automate"
 msgstr "チームが自動化していること"
 
@@ -24067,6 +24180,9 @@ msgstr "これまでのリリース"
 
 msgid "What would you like to know?"
 msgstr "何を知りたいですか?"
+
+msgid "What you do"
+msgstr "あなたが行うこと"
 
 msgid "What you get"
 msgstr "得られるもの"

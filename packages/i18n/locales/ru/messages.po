@@ -148,6 +148,10 @@ msgstr "{0, plural, one {# комментарий} few {# комментария
 msgid "{0, plural, one {# Commit} other {# Commits}}"
 msgstr "{0, plural, one {# коммит} few {# коммита} many {# коммитов} other {# коммита}}"
 
+#. placeholder {0}: model.closedActions.length
+msgid "{0, plural, one {# done} other {# done}}"
+msgstr "{0, plural, one {Завершено #} few {Завершено #} many {Завершено #} other {Завершено #}}"
+
 #. placeholder {0}: summary.updated
 msgid "{0, plural, one {# existing theme updated} other {# existing themes updated}}"
 msgstr "{0, plural, one {# существующая тема обновлена} few {# существующие темы обновлено} many {# существующих тем обновлено} other {# существующей темы обновлено}}"
@@ -192,9 +196,19 @@ msgstr "{0, plural, one {# метка} few {# метки} many {# меток} ot
 msgid "{0, plural, one {# login} other {# logins}}"
 msgstr "{0, plural, one {# логин} few {# логина} many {# логинов} other {# логина}}"
 
+#. placeholder {0}: action.minutes
+#. placeholder {0}: step.action.minutes
+#. placeholder {0}: thing.minutes
+msgid "{0, plural, one {# minute} other {# minutes}}"
+msgstr "{0, plural, one {# минута} few {# минуты} many {# минут} other {# минуты}}"
+
 #. placeholder {0}: counts.input
 msgid "{0, plural, one {# needs input} other {# need input}}"
 msgstr "{0, plural, one {# ждёт ввода} few {# ждут ввода} many {# ждут ввода} other {# ждут ввода}}"
+
+#. placeholder {0}: model.quickCount
+msgid "{0, plural, one {# of them takes ten minutes or less.} other {# of them take ten minutes or less.}}"
+msgstr "{0, plural, one {# из них займёт не больше десяти минут.} few {# из них займут не больше десяти минут.} many {# из них займут не больше десяти минут.} other {# из них займут не больше десяти минут.}}"
 
 #. placeholder {0}: summary.passed
 msgid "{0, plural, one {# passed} other {# passed}}"
@@ -209,6 +223,10 @@ msgstr "{0, plural, one {# в ожидании} few {# в ожидании} many
 #. placeholder {0}: grantee.memberCount
 msgid "{0, plural, one {# person} other {# people}}"
 msgstr "{0, plural, one {# человек} few {# человека} many {# человек} other {# человека}}"
+
+#. placeholder {0}: donePhases.length
+msgid "{0, plural, one {# phase done} other {# phases done}}"
+msgstr "{0, plural, one {# фаза завершена} few {# фазы завершены} many {# фаз завершено} other {# фазы завершено}}"
 
 #. placeholder {0}: selectedProjects.length
 msgid "{0, plural, one {# project selected.} other {# projects selected.}}"
@@ -286,6 +304,14 @@ msgstr "{0, plural, one {# задача} few {# задачи} many {# задач
 #. placeholder {0}: person.runningTerminalCount
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, one {# терминал запущен} few {# терминала запущено} many {# терминалов запущено} other {# терминала запущено}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing for you} other {# things for you}}"
+msgstr "{0, plural, one {# пункт для вас} few {# пункта для вас} many {# пунктов для вас} other {# пункта для вас}}"
+
+#. placeholder {0}: model.waitingCount
+msgid "{0, plural, one {# thing waits on you} other {# things wait on you}}"
+msgstr "{0, plural, one {# пункт ждёт вас} few {# пункта ждут вас} many {# пунктов ждут вас} other {# пункта ждут вас}}"
 
 #. placeholder {0}: row.worktree.uncommitted
 msgid "{0, plural, one {# uncommitted file} other {# uncommitted files}}"
@@ -369,6 +395,10 @@ msgstr "{0, plural, one {Не удалось закрыть # порт} few {Н�
 #. placeholder {0}: projectSets.length
 msgid "{0, plural, one {from # session} other {from # sessions}}"
 msgstr "{0, plural, one {из # сессии} few {из # сессий} many {из # сессий} other {из # сессии}}"
+
+#. placeholder {0}: model.waitingPlanCount
+msgid "{0, plural, one {in # plan} other {in # plans}}"
+msgstr "{0, plural, one {в # плане} few {в # планах} many {в # планах} other {в # плане}}"
 
 #. placeholder {0}: pendingGroupDelete?.ids.length ?? 0
 msgid "{0, plural, one {Its # automation moves to No group. The automation itself is kept.} other {Its # automations move to No group. The automations themselves are kept.}}"
@@ -670,6 +700,10 @@ msgstr "{0} побеждает за {1} ходов"
 msgid "{0} wins on damage after {1} turns"
 msgstr "{0} побеждает по урону после {1} ходов"
 
+#. placeholder {0}: step.phase.sessionName
+msgid "{0} works on it"
+msgstr "{0} работает над этим"
+
 #. placeholder {0}: check.name
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
@@ -866,6 +900,9 @@ msgstr "{archivableCount, plural, one {Архивировать # облачно
 
 msgid "{behindCount, plural, one {Behind main by # commit, needs rebase} other {Behind main by # commits, needs rebase}}"
 msgstr "{behindCount, plural, one {Отстаёт от main на # коммит, нужен rebase} few {Отстаёт от main на # коммита, нужен rebase} many {Отстаёт от main на # коммитов, нужен rebase} other {Отстаёт от main на # коммитов, нужен rebase}}"
+
+msgid "{blocks, plural, one {holds back # phase} other {holds back # phases}}"
+msgstr "{blocks, plural, one {блокирует # фазу} few {блокирует # фазы} many {блокирует # фаз} other {блокирует # фазы}}"
 
 msgid "{branchPosition} of {totalBranches}"
 msgstr "{branchPosition} из {totalBranches}"
@@ -1095,6 +1132,9 @@ msgstr "{devName} начнёт в это время"
 
 msgid "{distance} ago"
 msgstr "{distance} назад"
+
+msgid "{done} of {total} phases done"
+msgstr "Завершено {done} из {total} фаз"
 
 msgid "{duration, plural, one {Thought for # second} other {Thought for # seconds}}"
 msgstr "{duration, plural, one {Думал # секунду} few {Думал # секунды} many {Думал # секунд} other {Думал # секунды}}"
@@ -1572,8 +1612,8 @@ msgstr "{toolName} прерван"
 msgid "{tools} aren't set up yet. You can set them up later in Settings."
 msgstr "{tools} ещё не настроены. Их можно настроить позже в Настройках."
 
-msgid "{total, plural, one {# question for you} other {# questions for you}}"
-msgstr "{total, plural, one {# вопрос для вас} few {# вопроса для вас} many {# вопросов для вас} other {# вопроса для вас}}"
+msgid "{total, plural, one {# thing for you} other {# things for you}}"
+msgstr "{total, plural, one {# пункт для вас} few {# пункта для вас} many {# пунктов для вас} other {# пункта для вас}}"
 
 msgid "{total, plural, one {The check passed} other {All # checks passed}}"
 msgstr "{total, plural, one {Проверка пройдена} few {Все # проверки пройдены} many {Все # проверок пройдены} other {Все # проверки пройдены}}"
@@ -2019,6 +2059,9 @@ msgstr "Промпт, несколько триггеров и рабочая о
 msgid "A pull request always gets its own worktree"
 msgstr "У pull request всегда есть собственный worktree"
 
+msgid "a question from the session"
+msgstr "вопрос от сессии"
+
 msgid "A quote can be up to {limit} characters"
 msgstr "Цитата может содержать не более {limit} символов"
 
@@ -2146,6 +2189,9 @@ msgstr "Достижения"
 
 msgid "Acme Inc."
 msgstr "Acme Inc."
+
+msgid "Action"
+msgstr "Действие"
 
 msgid "Actions"
 msgstr "Действия"
@@ -2510,6 +2556,9 @@ msgstr "После"
 
 msgid "After delay (3s)"
 msgstr "После задержки (3 с)"
+
+msgid "after the wait above"
+msgstr "после ожидания выше"
 
 msgid "Against base"
 msgstr "Против базовой ветки"
@@ -3362,6 +3411,18 @@ msgstr "Артефакт"
 msgid "As last reported. The host must be online to update."
 msgstr "По последним данным. Для обновления хост должен быть в сети."
 
+#. placeholder {0}: asOf.ref
+msgid "as on {0}"
+msgstr "по состоянию на {0}"
+
+#. placeholder {0}: asOf.ref
+#. placeholder {1}: formatClockTime(asOf.fetchedAt)
+msgid "as on {0} at {1}"
+msgstr "по состоянию на {0}, {1}"
+
+msgid "as soon as you are done"
+msgstr "сразу после того, как вы закончите"
+
 msgid "ascending"
 msgstr "по возрастанию"
 
@@ -3797,6 +3858,10 @@ msgstr "На основе {0} токенов за последние 30 дней
 
 msgid "Before"
 msgstr "До"
+
+#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
+msgid "before {0}"
+msgstr "до {0}"
 
 msgid "Behind base"
 msgstr "Отстаёт от базы"
@@ -4239,6 +4304,9 @@ msgstr "Можно объединить без конфликтов"
 
 msgid "Can my team share workspaces?"
 msgstr "Может ли команда делиться рабочими областями?"
+
+msgid "Can only be done after the release"
+msgstr "Можно сделать только после релиза"
 
 msgid "Can the headline say what happens after sign-up?"
 msgstr "Может ли заголовок сказать, что происходит после регистрации?"
@@ -9548,6 +9616,9 @@ msgstr "Завершение переноса…"
 msgid "First page"
 msgstr "Первая страница"
 
+msgid "First this"
+msgstr "Сначала это"
+
 msgid "First time? Turn on device code sign-in in <0>ChatGPT settings</0>."
 msgstr "Впервые? Включите вход по коду устройства в <0>настройках ChatGPT</0>."
 
@@ -11652,6 +11723,9 @@ msgstr "Конец 2026"
 
 msgid "Latency"
 msgstr "Задержка"
+
+msgid "Later"
+msgstr "Позже"
 
 msgid "Later messages are removed."
 msgstr "Последующие сообщения будут удалены."
@@ -13792,6 +13866,9 @@ msgstr "В {organizationName} никто не найден. Введите по�
 msgid "No open issues."
 msgstr "Нет открытых задач."
 
+msgid "No open plans found in plans/ of this project."
+msgstr "Открытые планы в plans/ этого проекта не найдены."
+
 msgid "No open pull requests."
 msgstr "Нет открытых пул-реквестов."
 
@@ -14277,6 +14354,9 @@ msgstr "Вход не выполнен · нужен для приватных �
 msgid "not sorted"
 msgstr "без сортировки"
 
+msgid "not started"
+msgstr "не начато"
+
 msgid "Not synced yet"
 msgstr "Ещё не синхронизировано"
 
@@ -14295,6 +14375,9 @@ msgstr "Заметки"
 
 msgid "Nothing finished yet."
 msgstr "Пока ничего не завершено."
+
+msgid "Nothing for you"
+msgstr "Для вас ничего нет"
 
 msgid "Nothing here yet."
 msgstr "Здесь пока пусто."
@@ -14328,6 +14411,9 @@ msgstr "Делать нечего. Добавьте задачу из меню �
 
 msgid "Nothing to open yet. Send a message first."
 msgstr "Пока нечего открывать. Сначала отправьте сообщение."
+
+msgid "Nothing waits on you in this plan."
+msgstr "В этом плане вас ничего не ждёт."
 
 msgid "Nothing waits on you."
 msgstr "Ничего не ждёт вас."
@@ -15949,6 +16035,13 @@ msgstr "Призрачный погрузчик"
 msgid "Phase"
 msgstr "Фаза"
 
+#. placeholder {0}: phase.n
+#. placeholder {0}: step.phase.n
+#. placeholder {1}: phase.title
+#. placeholder {1}: step.phase.title
+msgid "Phase {0} · {1}"
+msgstr "Фаза {0} · {1}"
+
 #. placeholder {0}: phase.current
 #. placeholder {1}: phase.total
 msgid "phase {0}/{1}"
@@ -16092,6 +16185,9 @@ msgstr "План"
 
 msgid "Plan and step come from the status file the agent keeps, checks from the test server scripts, the worktree from git."
 msgstr "План и шаг берутся из файла статуса, который ведёт агент, проверки из скриптов тестового сервера, worktree из git."
+
+msgid "Plan done"
+msgstr "План завершён"
 
 msgid "Plan restored"
 msgstr "Тариф восстановлен"
@@ -16779,9 +16875,6 @@ msgstr "Вопросы"
 
 msgid "Questions for you"
 msgstr "Вопросы для вас"
-
-msgid "Questions for you: {total}"
-msgstr "Вопросы для вас: {total}"
 
 msgid "Questions from {sessionName}"
 msgstr "Вопросы от {sessionName}"
@@ -21625,6 +21718,9 @@ msgstr "Хост в сети. Выберите его при создании р
 msgid "The host reported a failed update."
 msgstr "Хост сообщил о неудачном обновлении."
 
+msgid "The host service did not give the plans. Actions and questions still show."
+msgstr "Служба хоста не предоставила планы. Действия и вопросы всё равно показываются."
+
 msgid "The host service does not answer"
 msgstr "Служба хоста не отвечает"
 
@@ -21711,6 +21807,9 @@ msgstr "Это имя отображается на боковой панели.
 
 msgid "The network connection changed"
 msgstr "Сетевое соединение изменилось"
+
+msgid "The next release"
+msgstr "Следующий релиз"
 
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Рабочая область с открытым исходным кодом для Claude Code, Codex и любого агента. Локально или в облаке."
@@ -21944,6 +22043,9 @@ msgstr "Эти порты ещё используются"
 
 msgid "They run on the subscriptions and keys you already have."
 msgstr "Они работают на подписках и ключах, которые у вас уже есть."
+
+msgid "Things for you: {total}"
+msgstr "Для вас: {total}"
 
 msgid "Thinking"
 msgstr "Размышление"
@@ -22262,6 +22364,9 @@ msgstr "Сохранённое окружение будет навсегда у
 
 msgid "This plan allows up to {limit} members and your organization has {members}. Remove members or choose Team."
 msgstr "Максимум участников в этом тарифе: {limit}. Участников в вашей организации: {members}. Удалите участников или выберите Team."
+
+msgid "This plan has no phase files."
+msgstr "В этом плане нет файлов фаз."
 
 msgid "This port is still in use"
 msgstr "Этот порт ещё используется"
@@ -23800,6 +23905,11 @@ msgstr "ждёт вас"
 msgid "Waiting on you"
 msgstr "Ждёт вас"
 
+#. placeholder {0}: action.waitsFor
+#. placeholder {0}: step.label
+msgid "Waits for: {0}"
+msgstr "Ожидает: {0}"
+
 msgid "Waking up workspace"
 msgstr "Пробуждение рабочей области"
 
@@ -24044,6 +24154,9 @@ msgstr "Что должна показывать страница?"
 msgid "What should we build next?"
 msgstr "Что будем делать дальше?"
 
+msgid "What still has to happen"
+msgstr "Что ещё должно произойти"
+
 msgid "What teams automate"
 msgstr "Что автоматизируют команды"
 
@@ -24067,6 +24180,9 @@ msgstr "Что мы выпустили"
 
 msgid "What would you like to know?"
 msgstr "Что вы хотите узнать?"
+
+msgid "What you do"
+msgstr "Что делаете вы"
 
 msgid "What you get"
 msgstr "Что вы получаете"
