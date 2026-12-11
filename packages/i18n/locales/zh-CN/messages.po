@@ -11555,6 +11555,9 @@ msgstr "刚刚"
 msgid "Kbd"
 msgstr "Kbd"
 
+msgid "Keep"
+msgstr "保留"
+
 msgid "Keep {planLabel}"
 msgstr "保留 {planLabel}"
 
@@ -16906,6 +16909,9 @@ msgstr "给你的问题"
 msgid "Questions from {sessionName}"
 msgstr "来自 {sessionName} 的问题"
 
+msgid "Questions withdrawn"
+msgstr "已撤回问题"
+
 msgid "Questions, feedback, support, or anything else. Send a note and we'll route it to the right person."
 msgstr "问题、反馈、支持，或者别的什么都行。写给我们，我们会转给合适的人。"
 
@@ -21000,6 +21006,9 @@ msgstr "在GitHub上点个star来支持这个项目"
 msgid "Supported agents"
 msgstr "支持的智能体"
 
+msgid "Sure? The session hears nothing of it."
+msgstr "确定吗？会话不会收到任何消息。"
+
 msgid "Suspended"
 msgstr "已暂停"
 
@@ -24353,6 +24362,9 @@ msgstr "有无附件均可"
 
 msgid "With the Paradev mobile app, I can address production issues from anywhere."
 msgstr "有了 Paradev 手机应用，我可以随时随地处理生产环境问题。"
+
+msgid "Withdraw"
+msgstr "撤回"
 
 msgid "Withdraw questions"
 msgstr "撤回问题"

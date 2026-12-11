@@ -11555,6 +11555,9 @@ msgstr "právě teď"
 msgid "Kbd"
 msgstr "Kbd"
 
+msgid "Keep"
+msgstr "Ponechat"
+
 msgid "Keep {planLabel}"
 msgstr "Ponechat {planLabel}"
 
@@ -16906,6 +16909,9 @@ msgstr "Otázky pro vás"
 msgid "Questions from {sessionName}"
 msgstr "Otázky od {sessionName}"
 
+msgid "Questions withdrawn"
+msgstr "Otázky staženy"
+
 msgid "Questions, feedback, support, or anything else. Send a note and we'll route it to the right person."
 msgstr "Dotazy, zpětná vazba, podpora nebo cokoli jiného. Napište nám a předáme to správnému člověku."
 
@@ -21000,6 +21006,9 @@ msgstr "Podpořte projekt hvězdou na GitHubu"
 msgid "Supported agents"
 msgstr "Podporovaní agenti"
 
+msgid "Sure? The session hears nothing of it."
+msgstr "Opravdu? Relace se o tom nic nedozví."
+
 msgid "Suspended"
 msgstr "Pozastaveno"
 
@@ -24353,6 +24362,9 @@ msgstr "s přílohou i bez ní"
 
 msgid "With the Paradev mobile app, I can address production issues from anywhere."
 msgstr "S mobilní aplikací Paradev mohu řešit problémy v produkci odkudkoli."
+
+msgid "Withdraw"
+msgstr "Stáhnout"
 
 msgid "Withdraw questions"
 msgstr "Stáhnout otázky"

@@ -11555,6 +11555,9 @@ msgstr "vừa xong"
 msgid "Kbd"
 msgstr "Kbd"
 
+msgid "Keep"
+msgstr "Giữ lại"
+
 msgid "Keep {planLabel}"
 msgstr "Giữ {planLabel}"
 
@@ -16906,6 +16909,9 @@ msgstr "Câu hỏi cho bạn"
 msgid "Questions from {sessionName}"
 msgstr "Câu hỏi từ {sessionName}"
 
+msgid "Questions withdrawn"
+msgstr "Đã rút câu hỏi"
+
 msgid "Questions, feedback, support, or anything else. Send a note and we'll route it to the right person."
 msgstr "Câu hỏi, góp ý, hỗ trợ hay bất cứ điều gì. Gửi một tin nhắn và chúng tôi sẽ chuyển đến đúng người."
 
@@ -21000,6 +21006,9 @@ msgstr "Ủng hộ dự án bằng một sao trên GitHub"
 msgid "Supported agents"
 msgstr "Agent được hỗ trợ"
 
+msgid "Sure? The session hears nothing of it."
+msgstr "Chắc chưa? Phiên sẽ không biết gì về việc này."
+
 msgid "Suspended"
 msgstr "Tạm ngưng"
 
@@ -24353,6 +24362,9 @@ msgstr "có hoặc không có tệp đính kèm"
 
 msgid "With the Paradev mobile app, I can address production issues from anywhere."
 msgstr "Với ứng dụng di động Paradev, tôi có thể xử lý sự cố trên môi trường production từ bất cứ đâu."
+
+msgid "Withdraw"
+msgstr "Rút lại"
 
 msgid "Withdraw questions"
 msgstr "Rút lại câu hỏi"

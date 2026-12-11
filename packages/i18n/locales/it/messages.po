@@ -11555,6 +11555,9 @@ msgstr "proprio ora"
 msgid "Kbd"
 msgstr "Kbd"
 
+msgid "Keep"
+msgstr "Mantieni"
+
 msgid "Keep {planLabel}"
 msgstr "Mantieni {planLabel}"
 
@@ -16906,6 +16909,9 @@ msgstr "Domande per te"
 msgid "Questions from {sessionName}"
 msgstr "Domande da {sessionName}"
 
+msgid "Questions withdrawn"
+msgstr "Domande ritirate"
+
 msgid "Questions, feedback, support, or anything else. Send a note and we'll route it to the right person."
 msgstr "Domande, feedback, supporto o altro. Mandaci un messaggio e lo inoltreremo alla persona giusta."
 
@@ -21000,6 +21006,9 @@ msgstr "Sostieni il progetto con una star su GitHub"
 msgid "Supported agents"
 msgstr "Agenti supportati"
 
+msgid "Sure? The session hears nothing of it."
+msgstr "Sicuro? La sessione non ne saprà nulla."
+
 msgid "Suspended"
 msgstr "Sospesa"
 
@@ -24353,6 +24362,9 @@ msgstr "con o senza allegati"
 
 msgid "With the Paradev mobile app, I can address production issues from anywhere."
 msgstr "Con l’app mobile di Paradev posso risolvere i problemi in produzione ovunque mi trovi."
+
+msgid "Withdraw"
+msgstr "Ritira"
 
 msgid "Withdraw questions"
 msgstr "Ritira le domande"

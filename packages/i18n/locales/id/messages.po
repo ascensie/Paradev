@@ -11555,6 +11555,9 @@ msgstr "baru saja"
 msgid "Kbd"
 msgstr "Kbd"
 
+msgid "Keep"
+msgstr "Biarkan"
+
 msgid "Keep {planLabel}"
 msgstr "Pertahankan {planLabel}"
 
@@ -16906,6 +16909,9 @@ msgstr "Pertanyaan untuk Anda"
 msgid "Questions from {sessionName}"
 msgstr "Pertanyaan dari {sessionName}"
 
+msgid "Questions withdrawn"
+msgstr "Pertanyaan ditarik"
+
 msgid "Questions, feedback, support, or anything else. Send a note and we'll route it to the right person."
 msgstr "Pertanyaan, masukan, dukungan, atau apa pun. Kirim pesan dan kami akan meneruskannya ke orang yang tepat."
 
@@ -21000,6 +21006,9 @@ msgstr "Dukung proyek ini dengan star GitHub"
 msgid "Supported agents"
 msgstr "Agen yang didukung"
 
+msgid "Sure? The session hears nothing of it."
+msgstr "Yakin? Sesi tidak akan mengetahuinya."
+
 msgid "Suspended"
 msgstr "Ditangguhkan"
 
@@ -24353,6 +24362,9 @@ msgstr "dengan atau tanpa lampiran"
 
 msgid "With the Paradev mobile app, I can address production issues from anywhere."
 msgstr "Dengan aplikasi seluler Paradev, saya bisa menangani masalah produksi dari mana saja."
+
+msgid "Withdraw"
+msgstr "Tarik"
 
 msgid "Withdraw questions"
 msgstr "Tarik pertanyaan"

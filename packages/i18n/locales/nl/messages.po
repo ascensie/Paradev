@@ -11555,6 +11555,9 @@ msgstr "zojuist"
 msgid "Kbd"
 msgstr "Kbd"
 
+msgid "Keep"
+msgstr "Laat staan"
+
 msgid "Keep {planLabel}"
 msgstr "{planLabel} behouden"
 
@@ -16906,6 +16909,9 @@ msgstr "Vragen voor jou"
 msgid "Questions from {sessionName}"
 msgstr "Vragen van {sessionName}"
 
+msgid "Questions withdrawn"
+msgstr "Vragen ingetrokken"
+
 msgid "Questions, feedback, support, or anything else. Send a note and we'll route it to the right person."
 msgstr "Vragen, feedback, support of iets anders. Stuur een bericht, dan sturen we het door naar de juiste persoon."
 
@@ -21000,6 +21006,9 @@ msgstr "Steun het project met een GitHub-ster"
 msgid "Supported agents"
 msgstr "Ondersteunde agents"
 
+msgid "Sure? The session hears nothing of it."
+msgstr "Zeker? De sessie hoort er niets van."
+
 msgid "Suspended"
 msgstr "Opgeschort"
 
@@ -24353,6 +24362,9 @@ msgstr "met of zonder bijlagen"
 
 msgid "With the Paradev mobile app, I can address production issues from anywhere."
 msgstr "Met de mobiele app van Paradev kan ik overal productieproblemen aanpakken."
+
+msgid "Withdraw"
+msgstr "Intrekken"
 
 msgid "Withdraw questions"
 msgstr "Vragen intrekken"

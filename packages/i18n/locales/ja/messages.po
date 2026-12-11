@@ -11555,6 +11555,9 @@ msgstr "たった今"
 msgid "Kbd"
 msgstr "Kbd"
 
+msgid "Keep"
+msgstr "残す"
+
 msgid "Keep {planLabel}"
 msgstr "{planLabel} を維持"
 
@@ -16906,6 +16909,9 @@ msgstr "あなたへの質問"
 msgid "Questions from {sessionName}"
 msgstr "{sessionName}からの質問"
 
+msgid "Questions withdrawn"
+msgstr "質問を取り下げました"
+
 msgid "Questions, feedback, support, or anything else. Send a note and we'll route it to the right person."
 msgstr "ご質問、フィードバック、サポート、その他何でも。メッセージをお送りいただければ、適切な担当者にお繋ぎします。"
 
@@ -21000,6 +21006,9 @@ msgstr "GitHubスターでプロジェクトを応援"
 msgid "Supported agents"
 msgstr "対応エージェント"
 
+msgid "Sure? The session hears nothing of it."
+msgstr "よろしいですか？セッションには何も伝わりません。"
+
 msgid "Suspended"
 msgstr "停止中"
 
@@ -24353,6 +24362,9 @@ msgstr "添付の有無を問わず"
 
 msgid "With the Paradev mobile app, I can address production issues from anywhere."
 msgstr "Paradevのモバイルアプリがあれば、どこからでも本番環境の問題に対応できます。"
+
+msgid "Withdraw"
+msgstr "取り下げる"
 
 msgid "Withdraw questions"
 msgstr "質問を取り下げる"

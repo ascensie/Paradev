@@ -11555,6 +11555,9 @@ msgstr "az önce"
 msgid "Kbd"
 msgstr "Kbd"
 
+msgid "Keep"
+msgstr "Kalsın"
+
 msgid "Keep {planLabel}"
 msgstr "{planLabel} planını koru"
 
@@ -16906,6 +16909,9 @@ msgstr "Size sorular"
 msgid "Questions from {sessionName}"
 msgstr "{sessionName} oturumundan sorular"
 
+msgid "Questions withdrawn"
+msgstr "Sorular geri çekildi"
+
 msgid "Questions, feedback, support, or anything else. Send a note and we'll route it to the right person."
 msgstr "Sorular, geri bildirim, destek veya başka herhangi bir şey. Bir not gönderin, doğru kişiye yönlendirelim."
 
@@ -21000,6 +21006,9 @@ msgstr "Projeyi bir GitHub yıldızıyla destekleyin"
 msgid "Supported agents"
 msgstr "Desteklenen ajanlar"
 
+msgid "Sure? The session hears nothing of it."
+msgstr "Emin misiniz? Oturum bundan haberdar olmaz."
+
 msgid "Suspended"
 msgstr "Askıya alındı"
 
@@ -24353,6 +24362,9 @@ msgstr "ekli veya eksiz"
 
 msgid "With the Paradev mobile app, I can address production issues from anywhere."
 msgstr "Paradev mobil uygulamasıyla üretim ortamındaki sorunlara her yerden müdahale edebiliyorum."
+
+msgid "Withdraw"
+msgstr "Geri çek"
 
 msgid "Withdraw questions"
 msgstr "Soruları geri çek"
