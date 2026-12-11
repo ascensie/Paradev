@@ -176,6 +176,10 @@ msgstr "{0, plural, one {# bestand} other {# bestanden}}"
 msgid "{0, plural, one {# File} other {# Files}}"
 msgstr "{0, plural, one {# bestand} other {# bestanden}}"
 
+#. placeholder {0}: group.entries.length
+msgid "{0, plural, one {# finished plan, hidden} other {# finished plans, hidden}}"
+msgstr "{0, plural, one {# afgerond plan verborgen} other {# afgeronde plannen verborgen}}"
+
 #. placeholder {0}: projects.length
 msgid "{0, plural, one {# hidden project} other {# hidden projects}}"
 msgstr "{0, plural, one {# verborgen project} other {# verborgen projecten}}"
@@ -304,7 +308,7 @@ msgstr "{0, plural, one {# taak} other {# taken}}"
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, one {# terminal actief} other {# terminals actief}}"
 
-#. placeholder {0}: model.waitingCount
+#. placeholder {0}: next.count
 msgid "{0, plural, one {# thing for you} other {# things for you}}"
 msgstr "{0, plural, one {# ding voor jou} other {# dingen voor jou}}"
 
@@ -1334,12 +1338,18 @@ msgstr "{name} is ingebouwd en kan niet worden verwijderd"
 msgid "serverError.plugins.marketplaceReserved"
 msgstr "{name} is ingebouwd en kan niet worden vervangen"
 
+msgid "{name} is in dev; clean up the workspace"
+msgstr "{name} staat in dev; ruim de werkruimte op"
+
 msgid "{name} is installed"
 msgstr "{name} is geïnstalleerd"
 
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceNotAdded"
 msgstr "{name} is niet toegevoegd"
+
+msgid "{name} is not in dev yet"
+msgstr "{name} staat nog niet in dev"
 
 msgid "{name} is over the {MAX_ATTACHMENT_MB} MB limit"
 msgstr "{name} is groter dan de limiet van {MAX_ATTACHMENT_MB} MB"
@@ -1361,6 +1371,9 @@ msgstr "{name} is aan het werk"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} is nog niet geïnstalleerd"
+
+msgid "{name} passed"
+msgstr "{name} geslaagd"
 
 msgid "{name} plugin"
 msgstr "Plug-in {name}"
@@ -3856,10 +3869,6 @@ msgstr "Op basis van {0} tokens in de laatste 30 dagen, gerekend over {1}."
 msgid "Before"
 msgstr "Voor"
 
-#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
-msgid "before {0}"
-msgstr "voor {0}"
-
 msgid "Behind base"
 msgstr "Achter op de basis"
 
@@ -4219,6 +4228,9 @@ msgstr "Per dag"
 msgid "By person"
 msgstr "Per persoon"
 
+msgid "By plan"
+msgstr "Op plan"
+
 msgid "By signing in, you agree to our\n"
 "<0>Terms of Service</0> and <1>Privacy Policy</1>"
 msgstr "Door in te loggen ga je akkoord met onze\n"
@@ -4229,6 +4241,9 @@ msgstr "Door in te loggen ga je akkoord met onze <0>servicevoorwaarden</0> en he
 
 msgid "by spend"
 msgstr "op uitgaven"
+
+msgid "By status"
+msgstr "Op status"
 
 msgid "by tokens"
 msgstr "op tokens"
@@ -4610,6 +4625,9 @@ msgstr "Chats"
 msgid "Chats and tasks need {agents}. You can install it later in Settings → Agents, or when you start your first chat."
 msgstr "Chats en taken hebben {agents} nodig. Je kunt het later installeren via Instellingen → Agents, of wanneer je je eerste chat start."
 
+msgid "Check"
+msgstr "Controle"
+
 msgid "Check again"
 msgstr "Opnieuw controleren"
 
@@ -4856,6 +4874,9 @@ msgstr "Opruimen"
 
 msgid "Clean up stale TODOs…"
 msgstr "Ruim verouderde TODO's op…"
+
+msgid "Clean up the workspace"
+msgstr "Werkruimte opruimen"
 
 msgid "Clear"
 msgstr "Helder"
@@ -5400,6 +5421,10 @@ msgstr "Commando..."
 
 msgid "Commands"
 msgstr "Commando's"
+
+#. placeholder {0}: model.plan.title
+msgid "Commands for {0}"
+msgstr "Opdrachten voor {0}"
 
 msgid "Commands only"
 msgstr "Alleen opdrachten"
@@ -8139,6 +8164,9 @@ msgstr "Klaar — de omkaderde chipstijl van de presetsbalk is nu de standaard v
 msgid "Done (isShimmering=false)"
 msgstr "Klaar (isShimmering=false)"
 
+msgid "Done, not cleaned up"
+msgstr "Klaar, niet opgeruimd"
+
 msgid "Download"
 msgstr "Download"
 
@@ -9597,6 +9625,9 @@ msgstr "Zoeken is niet beschikbaar voor deze pagina"
 
 msgid "Finder"
 msgstr "Finder"
+
+msgid "Finish and put on dev"
+msgstr "Maak af en zet op dev"
 
 msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
 msgstr "Maak plan {title} ({key}) af: start of hervat een sessie voor de open fasen, maak de controles groen en merge de tak in dev."
@@ -12378,6 +12409,9 @@ msgstr "Tooltip met alleen de sneltoets bij lang hoveren; de chipstijl is nu de 
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Langlopende commando's, zoals een devserver. Elke werkruimte opent bij het starten de standaardterminal."
 
+msgid "Look at it"
+msgstr "Kijk ernaar"
+
 msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
 msgstr "Kijk naar plan {title} ({key}). Waar wacht het op? Zet het in beweging, en zeg Tim alleen wat hij zelf moet doen."
 
@@ -12554,6 +12588,9 @@ msgstr "handmatig inloggen"
 
 msgid "Manual sign-in"
 msgstr "Handmatig inloggen"
+
+msgid "Mark as done"
+msgstr "Markeer als afgerond"
 
 msgid "Mark as not viewed"
 msgstr "Markeren als niet bekeken"
@@ -14381,6 +14418,9 @@ msgstr "niet gesorteerd"
 msgid "not started"
 msgstr "nog niet begonnen"
 
+msgid "Not started"
+msgstr "Nog niet begonnen"
+
 msgid "Not synced yet"
 msgstr "Nog niet gesynchroniseerd"
 
@@ -14405,9 +14445,6 @@ msgstr "Notities"
 
 msgid "Nothing finished yet."
 msgstr "Nog niets afgerond."
-
-msgid "Nothing for you"
-msgstr "Niets voor jou"
 
 msgid "Nothing here yet."
 msgstr "Hier is nog niets."
@@ -14584,6 +14621,9 @@ msgstr "op de ranglijst"
 
 msgid "on the test server"
 msgstr "op de testserver"
+
+msgid "On the test server"
+msgstr "Op de testserver"
 
 msgid "On this pace"
 msgstr "In dit tempo"
@@ -16083,6 +16123,9 @@ msgstr "Fase {0} · {1}"
 msgid "phase {0}/{1}"
 msgstr "fase {0}/{1}"
 
+msgid "Phases"
+msgstr "Fasen"
+
 msgid "Phone"
 msgstr "Telefoon"
 
@@ -16204,6 +16247,9 @@ msgstr "PK"
 #. placeholder {0}: check.position
 msgid "place {0}"
 msgstr "plek {0}"
+
+msgid "place {position} in the queue"
+msgstr "plaats {position} in de rij"
 
 msgid "Plain text"
 msgstr "Platte tekst"
@@ -18586,6 +18632,10 @@ msgstr "bun test uitvoeren…"
 msgid "running for {elapsed}"
 msgstr "loopt sinds {elapsed}"
 
+#. placeholder {0}: phase.sessionName
+msgid "running in {0}"
+msgstr "loopt in {0}"
+
 msgid "Running now"
 msgstr "Wordt nu uitgevoerd"
 
@@ -19511,6 +19561,9 @@ msgstr "Sessies zonder plan"
 msgctxt "Paradev tool"
 msgid "Set automation prompt"
 msgstr "Automatiseringsprompt ingesteld"
+
+msgid "Set back to open"
+msgstr "Zet terug op open"
 
 #. placeholder {0}: color.name
 msgid "Set color to {0}"
@@ -23919,6 +23972,9 @@ msgstr "Wachten op werkruimte-setup voordat agents starten"
 msgid "Waiting {0}% of the last minute"
 msgstr "{0}% van de laatste minuut gewacht op de CPU"
 
+msgid "waiting {elapsed}"
+msgstr "wacht {elapsed}"
+
 #. placeholder {0}: names.a
 #. placeholder {1}: names.b
 msgid "waiting for {0} and {1}…"
@@ -24208,6 +24264,9 @@ msgstr "Waarvoor het dient en hoe het moet werken. Het volgt dit in elke chat."
 
 msgid "What needs doing"
 msgstr "Wat er moet gebeuren"
+
+msgid "What now"
+msgstr "Wat nu"
 
 msgid "What platforms does Paradev run on?"
 msgstr "Op welke platforms draait Paradev?"

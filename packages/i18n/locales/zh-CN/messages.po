@@ -176,6 +176,10 @@ msgstr "{0, plural, one {#个文件} other {#个文件}}"
 msgid "{0, plural, one {# File} other {# Files}}"
 msgstr "{0, plural, one {#个文件} other {#个文件}}"
 
+#. placeholder {0}: group.entries.length
+msgid "{0, plural, one {# finished plan, hidden} other {# finished plans, hidden}}"
+msgstr "{0, plural, other {已隐藏 # 个完成的计划}}"
+
 #. placeholder {0}: projects.length
 msgid "{0, plural, one {# hidden project} other {# hidden projects}}"
 msgstr "{0, plural, one {# 个已隐藏的项目} other {# 个已隐藏的项目}}"
@@ -304,7 +308,7 @@ msgstr "{0, plural, one {#个任务} other {#个任务}}"
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, other {# 个终端正在运行}}"
 
-#. placeholder {0}: model.waitingCount
+#. placeholder {0}: next.count
 msgid "{0, plural, one {# thing for you} other {# things for you}}"
 msgstr "{0, plural, one {#项适用于你} other {#项适用于你}}"
 
@@ -1334,12 +1338,18 @@ msgstr "{name} 是内置的，无法移除"
 msgid "serverError.plugins.marketplaceReserved"
 msgstr "{name} 是内置的，无法替换"
 
+msgid "{name} is in dev; clean up the workspace"
+msgstr "{name} 已在 dev 中；请清理工作区"
+
 msgid "{name} is installed"
 msgstr "{name} 已安装"
 
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceNotAdded"
 msgstr "{name} 尚未添加"
+
+msgid "{name} is not in dev yet"
+msgstr "{name} 尚未进入 dev"
 
 msgid "{name} is over the {MAX_ATTACHMENT_MB} MB limit"
 msgstr "{name} 超过了 {MAX_ATTACHMENT_MB} MB 的限制"
@@ -1361,6 +1371,9 @@ msgstr "{name} 正在工作"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} 尚未安装"
+
+msgid "{name} passed"
+msgstr "{name} 已通过"
 
 msgid "{name} plugin"
 msgstr "{name} 插件"
@@ -3856,10 +3869,6 @@ msgstr "基于最近30天的{0}个token，统计{1}。"
 msgid "Before"
 msgstr "变更前"
 
-#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
-msgid "before {0}"
-msgstr "{0}之前"
-
 msgid "Behind base"
 msgstr "落后于基础分支"
 
@@ -4219,6 +4228,9 @@ msgstr "按天"
 msgid "By person"
 msgstr "按人员"
 
+msgid "By plan"
+msgstr "按计划"
+
 msgid "By signing in, you agree to our\n"
 "<0>Terms of Service</0> and <1>Privacy Policy</1>"
 msgstr "登录即表示你同意我们的\n"
@@ -4229,6 +4241,9 @@ msgstr "登录即表示你同意我们的<0>服务条款</0>和<1>隐私政策</
 
 msgid "by spend"
 msgstr "按花费"
+
+msgid "By status"
+msgstr "按状态"
 
 msgid "by tokens"
 msgstr "按token"
@@ -4610,6 +4625,9 @@ msgstr "聊天"
 msgid "Chats and tasks need {agents}. You can install it later in Settings → Agents, or when you start your first chat."
 msgstr "聊天和任务需要 {agents}。你可以稍后在 设置 → 智能体 中安装，或在开始第一个聊天时安装。"
 
+msgid "Check"
+msgstr "检查"
+
 msgid "Check again"
 msgstr "重新检查"
 
@@ -4856,6 +4874,9 @@ msgstr "清理"
 
 msgid "Clean up stale TODOs…"
 msgstr "清理过期的TODO…"
+
+msgid "Clean up the workspace"
+msgstr "清理工作区"
 
 msgid "Clear"
 msgstr "透明"
@@ -5400,6 +5421,10 @@ msgstr "命令..."
 
 msgid "Commands"
 msgstr "命令"
+
+#. placeholder {0}: model.plan.title
+msgid "Commands for {0}"
+msgstr "{0} 的命令"
 
 msgid "Commands only"
 msgstr "仅命令"
@@ -8139,6 +8164,9 @@ msgstr "完成——预设栏使用的带边框chip样式现在是所有tooltip�
 msgid "Done (isShimmering=false)"
 msgstr "完成（isShimmering=false）"
 
+msgid "Done, not cleaned up"
+msgstr "已完成，未清理"
+
 msgid "Download"
 msgstr "下载"
 
@@ -9597,6 +9625,9 @@ msgstr "此页面无法使用查找"
 
 msgid "Finder"
 msgstr "Finder"
+
+msgid "Finish and put on dev"
+msgstr "完成并合入 dev"
 
 msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
 msgstr "完成计划 {title}（{key}）：为未完成的阶段启动或恢复会话，让检查全部通过，并将分支合并到 dev。"
@@ -12378,6 +12409,9 @@ msgstr "长时间悬停才出现、只显示快捷键的tooltip；它的chip样�
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "长时间运行的命令，例如开发服务器。每个工作区启动时会打开默认终端。"
 
+msgid "Look at it"
+msgstr "看一看"
+
 msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
 msgstr "查看计划 {title}（{key}）。它在等什么？让它继续推进，只告诉 Tim 他必须亲自做的事。"
 
@@ -12554,6 +12588,9 @@ msgstr "手动登录"
 
 msgid "Manual sign-in"
 msgstr "手动登录"
+
+msgid "Mark as done"
+msgstr "标记为完成"
 
 msgid "Mark as not viewed"
 msgstr "标记为未查看"
@@ -14381,6 +14418,9 @@ msgstr "未排序"
 msgid "not started"
 msgstr "未开始"
 
+msgid "Not started"
+msgstr "未开始"
+
 msgid "Not synced yet"
 msgstr "尚未同步"
 
@@ -14405,9 +14445,6 @@ msgstr "笔记"
 
 msgid "Nothing finished yet."
 msgstr "暂无已完成的任务。"
-
-msgid "Nothing for you"
-msgstr "没有适用于你的事项"
 
 msgid "Nothing here yet."
 msgstr "这里还没有内容。"
@@ -14583,6 +14620,9 @@ msgid "on the board"
 msgstr "在榜上"
 
 msgid "on the test server"
+msgstr "在测试服务器上"
+
+msgid "On the test server"
 msgstr "在测试服务器上"
 
 msgid "On this pace"
@@ -16083,6 +16123,9 @@ msgstr "阶段 {0} · {1}"
 msgid "phase {0}/{1}"
 msgstr "阶段 {0}/{1}"
 
+msgid "Phases"
+msgstr "阶段"
+
 msgid "Phone"
 msgstr "手机"
 
@@ -16204,6 +16247,9 @@ msgstr "PK"
 #. placeholder {0}: check.position
 msgid "place {0}"
 msgstr "第 {0} 位"
+
+msgid "place {position} in the queue"
+msgstr "队列第 {position} 位"
 
 msgid "Plain text"
 msgstr "纯文本"
@@ -18586,6 +18632,10 @@ msgstr "正在运行bun test…"
 msgid "running for {elapsed}"
 msgstr "已运行 {elapsed}"
 
+#. placeholder {0}: phase.sessionName
+msgid "running in {0}"
+msgstr "正在 {0} 中运行"
+
 msgid "Running now"
 msgstr "正在运行"
 
@@ -19511,6 +19561,9 @@ msgstr "没有计划的会话"
 msgctxt "Paradev tool"
 msgid "Set automation prompt"
 msgstr "已设置自动化提示词"
+
+msgid "Set back to open"
+msgstr "恢复为未完成"
 
 #. placeholder {0}: color.name
 msgid "Set color to {0}"
@@ -23919,6 +23972,9 @@ msgstr "启动智能体前等待工作区设置完成"
 msgid "Waiting {0}% of the last minute"
 msgstr "过去一分钟内 {0}% 的时间在等待 CPU"
 
+msgid "waiting {elapsed}"
+msgstr "已等待 {elapsed}"
+
 #. placeholder {0}: names.a
 #. placeholder {1}: names.b
 msgid "waiting for {0} and {1}…"
@@ -24208,6 +24264,9 @@ msgstr "它的用途和工作方式。它在每个聊天中都遵循这些。"
 
 msgid "What needs doing"
 msgstr "需要做什么"
+
+msgid "What now"
+msgstr "现在做什么"
 
 msgid "What platforms does Paradev run on?"
 msgstr "Paradev支持哪些平台？"

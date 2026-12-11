@@ -176,6 +176,10 @@ msgstr "{0, plural, one {# file} other {# file}}"
 msgid "{0, plural, one {# File} other {# Files}}"
 msgstr "{0, plural, one {# File} other {# File}}"
 
+#. placeholder {0}: group.entries.length
+msgid "{0, plural, one {# finished plan, hidden} other {# finished plans, hidden}}"
+msgstr "{0, plural, other {# rencana selesai disembunyikan}}"
+
 #. placeholder {0}: projects.length
 msgid "{0, plural, one {# hidden project} other {# hidden projects}}"
 msgstr "{0, plural, one {# proyek tersembunyi} other {# proyek tersembunyi}}"
@@ -304,7 +308,7 @@ msgstr "{0, plural, one {# tugas} other {# tugas}}"
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, other {# terminal berjalan}}"
 
-#. placeholder {0}: model.waitingCount
+#. placeholder {0}: next.count
 msgid "{0, plural, one {# thing for you} other {# things for you}}"
 msgstr "{0, plural, one {# hal untuk Anda} other {# hal untuk Anda}}"
 
@@ -1334,12 +1338,18 @@ msgstr "{name} bawaan dan tidak dapat dihapus"
 msgid "serverError.plugins.marketplaceReserved"
 msgstr "{name} bawaan dan tidak dapat diganti"
 
+msgid "{name} is in dev; clean up the workspace"
+msgstr "{name} sudah di dev; bersihkan workspace"
+
 msgid "{name} is installed"
 msgstr "{name} sudah terpasang"
 
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceNotAdded"
 msgstr "{name} belum ditambahkan"
+
+msgid "{name} is not in dev yet"
+msgstr "{name} belum ada di dev"
 
 msgid "{name} is over the {MAX_ATTACHMENT_MB} MB limit"
 msgstr "{name} melebihi batas {MAX_ATTACHMENT_MB} MB"
@@ -1361,6 +1371,9 @@ msgstr "{name} sedang bekerja"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} belum terpasang"
+
+msgid "{name} passed"
+msgstr "{name} lulus"
 
 msgid "{name} plugin"
 msgstr "Plugin {name}"
@@ -3856,10 +3869,6 @@ msgstr "Berdasarkan {0} token dalam 30 hari terakhir, menghitung {1}."
 msgid "Before"
 msgstr "Sebelum"
 
-#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
-msgid "before {0}"
-msgstr "sebelum {0}"
-
 msgid "Behind base"
 msgstr "Tertinggal dari base"
 
@@ -4219,6 +4228,9 @@ msgstr "Per hari"
 msgid "By person"
 msgstr "Per orang"
 
+msgid "By plan"
+msgstr "Per rencana"
+
 msgid "By signing in, you agree to our\n"
 "<0>Terms of Service</0> and <1>Privacy Policy</1>"
 msgstr "Dengan masuk, Anda menyetujui\n"
@@ -4229,6 +4241,9 @@ msgstr "Dengan masuk, Anda menyetujui <0>Ketentuan Layanan</0> dan <1>Kebijakan 
 
 msgid "by spend"
 msgstr "menurut pengeluaran"
+
+msgid "By status"
+msgstr "Per status"
 
 msgid "by tokens"
 msgstr "menurut token"
@@ -4610,6 +4625,9 @@ msgstr "Obrolan"
 msgid "Chats and tasks need {agents}. You can install it later in Settings → Agents, or when you start your first chat."
 msgstr "Chat dan tugas membutuhkan {agents}. Anda bisa memasangnya nanti di Pengaturan → Agen, atau saat memulai chat pertama Anda."
 
+msgid "Check"
+msgstr "Pemeriksaan"
+
 msgid "Check again"
 msgstr "Periksa lagi"
 
@@ -4856,6 +4874,9 @@ msgstr "Bersihkan"
 
 msgid "Clean up stale TODOs…"
 msgstr "Bereskan TODO yang basi…"
+
+msgid "Clean up the workspace"
+msgstr "Bersihkan workspace"
 
 msgid "Clear"
 msgstr "Bening"
@@ -5400,6 +5421,10 @@ msgstr "Perintah..."
 
 msgid "Commands"
 msgstr "Perintah"
+
+#. placeholder {0}: model.plan.title
+msgid "Commands for {0}"
+msgstr "Perintah untuk {0}"
 
 msgid "Commands only"
 msgstr "Hanya perintah"
@@ -8139,6 +8164,9 @@ msgstr "Selesai — gaya chip bergaris yang dipakai presets bar kini menjadi baw
 msgid "Done (isShimmering=false)"
 msgstr "Selesai (isShimmering=false)"
 
+msgid "Done, not cleaned up"
+msgstr "Selesai, belum dibersihkan"
+
 msgid "Download"
 msgstr "Unduh"
 
@@ -9597,6 +9625,9 @@ msgstr "Pencarian tidak tersedia untuk halaman ini"
 
 msgid "Finder"
 msgstr "Finder"
+
+msgid "Finish and put on dev"
+msgstr "Selesaikan dan masukkan ke dev"
 
 msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
 msgstr "Selesaikan rencana {title} ({key}): mulai atau lanjutkan sesi untuk fase yang terbuka, buat pemeriksaan hijau, dan gabungkan branch ke dev."
@@ -12378,6 +12409,9 @@ msgstr "Tooltip khusus pintasan saat hover lama; gaya chip-nya kini menjadi bawa
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Perintah yang berjalan lama, seperti dev server. Setiap workspace membuka terminal bawaan saat dimulai."
 
+msgid "Look at it"
+msgstr "Lihat ini"
+
 msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
 msgstr "Lihat rencana {title} ({key}). Apa yang ditunggunya? Jalankan lagi, dan beri tahu Tim hanya apa yang harus ia lakukan sendiri."
 
@@ -12554,6 +12588,9 @@ msgstr "login manual"
 
 msgid "Manual sign-in"
 msgstr "Login manual"
+
+msgid "Mark as done"
+msgstr "Tandai selesai"
 
 msgid "Mark as not viewed"
 msgstr "Tandai belum dilihat"
@@ -14381,6 +14418,9 @@ msgstr "tidak diurutkan"
 msgid "not started"
 msgstr "belum dimulai"
 
+msgid "Not started"
+msgstr "Belum dimulai"
+
 msgid "Not synced yet"
 msgstr "Belum disinkronkan"
 
@@ -14405,9 +14445,6 @@ msgstr "Catatan"
 
 msgid "Nothing finished yet."
 msgstr "Belum ada yang selesai."
-
-msgid "Nothing for you"
-msgstr "Tidak ada untuk Anda"
 
 msgid "Nothing here yet."
 msgstr "Belum ada apa-apa di sini."
@@ -14584,6 +14621,9 @@ msgstr "di papan ini"
 
 msgid "on the test server"
 msgstr "di server uji"
+
+msgid "On the test server"
+msgstr "Di server uji"
 
 msgid "On this pace"
 msgstr "Dengan laju ini"
@@ -16083,6 +16123,9 @@ msgstr "Fase {0} · {1}"
 msgid "phase {0}/{1}"
 msgstr "fase {0}/{1}"
 
+msgid "Phases"
+msgstr "Fase"
+
 msgid "Phone"
 msgstr "Ponsel"
 
@@ -16204,6 +16247,9 @@ msgstr "PK"
 #. placeholder {0}: check.position
 msgid "place {0}"
 msgstr "urutan {0}"
+
+msgid "place {position} in the queue"
+msgstr "urutan {position} dalam antrean"
 
 msgid "Plain text"
 msgstr "Teks polos"
@@ -18586,6 +18632,10 @@ msgstr "Menjalankan bun test…"
 msgid "running for {elapsed}"
 msgstr "berjalan selama {elapsed}"
 
+#. placeholder {0}: phase.sessionName
+msgid "running in {0}"
+msgstr "berjalan di {0}"
+
 msgid "Running now"
 msgstr "Berjalan sekarang"
 
@@ -19511,6 +19561,9 @@ msgstr "Sesi tanpa rencana"
 msgctxt "Paradev tool"
 msgid "Set automation prompt"
 msgstr "Prompt otomatisasi diatur"
+
+msgid "Set back to open"
+msgstr "Buka kembali"
 
 #. placeholder {0}: color.name
 msgid "Set color to {0}"
@@ -23919,6 +23972,9 @@ msgstr "Tunggu setup workspace sebelum menjalankan agen"
 msgid "Waiting {0}% of the last minute"
 msgstr "Menunggu CPU {0}% dari menit terakhir"
 
+msgid "waiting {elapsed}"
+msgstr "menunggu {elapsed}"
+
 #. placeholder {0}: names.a
 #. placeholder {1}: names.b
 msgid "waiting for {0} and {1}…"
@@ -24208,6 +24264,9 @@ msgstr "Untuk apa ia ada dan cara bekerja. Ia mengikutinya di setiap chat."
 
 msgid "What needs doing"
 msgstr "Apa yang perlu dikerjakan"
+
+msgid "What now"
+msgstr "Apa sekarang"
 
 msgid "What platforms does Paradev run on?"
 msgstr "Paradev berjalan di platform apa saja?"

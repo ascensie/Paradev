@@ -170,6 +170,10 @@ msgstr "{0, plural, one {# файл} few {# файли} many {# файлів} ot
 msgid "{0, plural, one {# File} other {# Files}}"
 msgstr "{0, plural, one {# файл} few {# файли} many {# файлів} other {# файлу}}"
 
+#. placeholder {0}: group.entries.length
+msgid "{0, plural, one {# finished plan, hidden} other {# finished plans, hidden}}"
+msgstr "{0, plural, one {# готовий план приховано} few {# готові плани приховано} many {# готових планів приховано} other {# готового плану приховано}}"
+
 #. placeholder {0}: projects.length
 msgid "{0, plural, one {# hidden project} other {# hidden projects}}"
 msgstr "{0, plural, one {# прихований проєкт} few {# приховані проєкти} many {# прихованих проєктів} other {# прихованого проєкту}}"
@@ -298,7 +302,7 @@ msgstr "{0, plural, one {# завдання} few {# завдання} many {# з
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, one {Запущено # термінал} few {Запущено # термінали} many {Запущено # терміналів} other {Запущено # термінала}}"
 
-#. placeholder {0}: model.waitingCount
+#. placeholder {0}: next.count
 msgid "{0, plural, one {# thing for you} other {# things for you}}"
 msgstr "{0, plural, one {# пункт для вас} few {# пункти для вас} many {# пунктів для вас} other {# пункту для вас}}"
 
@@ -1328,12 +1332,18 @@ msgstr "{name} вбудовано, тому його не можна видал�
 msgid "serverError.plugins.marketplaceReserved"
 msgstr "{name} вбудовано, тому його не можна замінити"
 
+msgid "{name} is in dev; clean up the workspace"
+msgstr "{name} уже в dev; приберіть робочий простір"
+
 msgid "{name} is installed"
 msgstr "{name} встановлено"
 
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceNotAdded"
 msgstr "{name} не додано"
+
+msgid "{name} is not in dev yet"
+msgstr "{name} ще не в dev"
 
 msgid "{name} is over the {MAX_ATTACHMENT_MB} MB limit"
 msgstr "{name} перевищує ліміт {MAX_ATTACHMENT_MB} МБ"
@@ -1355,6 +1365,9 @@ msgstr "{name} працює"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} ще не встановлено"
+
+msgid "{name} passed"
+msgstr "{name} пройдено"
 
 msgid "{name} plugin"
 msgstr "Плагін {name}"
@@ -3850,10 +3863,6 @@ msgstr "На основі {0} токенів за останні 30 днів з 
 msgid "Before"
 msgstr "До"
 
-#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
-msgid "before {0}"
-msgstr "до {0}"
-
 msgid "Behind base"
 msgstr "Відстає від бази"
 
@@ -4213,6 +4222,9 @@ msgstr "За днями"
 msgid "By person"
 msgstr "За людьми"
 
+msgid "By plan"
+msgstr "За планом"
+
 msgid "By signing in, you agree to our\n"
 "<0>Terms of Service</0> and <1>Privacy Policy</1>"
 msgstr "Входячи, ви погоджуєтеся з нашими\n"
@@ -4223,6 +4235,9 @@ msgstr "Входячи, ви погоджуєтеся з нашими <0>Умо�
 
 msgid "by spend"
 msgstr "за витратами"
+
+msgid "By status"
+msgstr "За статусом"
 
 msgid "by tokens"
 msgstr "за токенами"
@@ -4604,6 +4619,9 @@ msgstr "Чати"
 msgid "Chats and tasks need {agents}. You can install it later in Settings → Agents, or when you start your first chat."
 msgstr "Чатам і завданням потрібен {agents}. Його можна встановити пізніше в Налаштування → Агенти або під час запуску першого чату."
 
+msgid "Check"
+msgstr "Перевірка"
+
 msgid "Check again"
 msgstr "Перевірити знову"
 
@@ -4850,6 +4868,9 @@ msgstr "Прибрати"
 
 msgid "Clean up stale TODOs…"
 msgstr "Прибери застарілі TODO…"
+
+msgid "Clean up the workspace"
+msgstr "Прибрати робочий простір"
 
 msgid "Clear"
 msgstr "Очистити"
@@ -5394,6 +5415,10 @@ msgstr "Команда..."
 
 msgid "Commands"
 msgstr "Команди"
+
+#. placeholder {0}: model.plan.title
+msgid "Commands for {0}"
+msgstr "Команди для {0}"
 
 msgid "Commands only"
 msgstr "Лише команди"
@@ -8133,6 +8158,9 @@ msgstr "Готово — стиль чипа з рамкою, який вико�
 msgid "Done (isShimmering=false)"
 msgstr "Готово (isShimmering=false)"
 
+msgid "Done, not cleaned up"
+msgstr "Готово, не прибрано"
+
 msgid "Download"
 msgstr "Завантажити"
 
@@ -9591,6 +9619,9 @@ msgstr "Пошук недоступний для цієї сторінки"
 
 msgid "Finder"
 msgstr "Finder"
+
+msgid "Finish and put on dev"
+msgstr "Доробити й злити в dev"
 
 msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
 msgstr "Заверши план {title} ({key}): запусти або віднови сесію для відкритих фаз, доведи перевірки до зеленого і злий гілку в dev."
@@ -12372,6 +12403,9 @@ msgstr "Підказка лише з комбінацією клавіш піс�
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Довготривалі команди, як-от dev-сервер. Кожен робочий простір під час запуску відкриває термінал за замовчуванням."
 
+msgid "Look at it"
+msgstr "Поглянь"
+
 msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
 msgstr "Подивись на план {title} ({key}). На що він чекає? Зрушь його з місця і скажи Тіму лише те, що він має зробити сам."
 
@@ -12548,6 +12582,9 @@ msgstr "ручний вхід"
 
 msgid "Manual sign-in"
 msgstr "Ручний вхід"
+
+msgid "Mark as done"
+msgstr "Позначити як готове"
 
 msgid "Mark as not viewed"
 msgstr "Позначити як непереглянуте"
@@ -14375,6 +14412,9 @@ msgstr "не відсортовано"
 msgid "not started"
 msgstr "не розпочато"
 
+msgid "Not started"
+msgstr "Не розпочато"
+
 msgid "Not synced yet"
 msgstr "Ще не синхронізовано"
 
@@ -14399,9 +14439,6 @@ msgstr "Нотатки"
 
 msgid "Nothing finished yet."
 msgstr "Поки нічого не завершено."
-
-msgid "Nothing for you"
-msgstr "Для вас нічого немає"
 
 msgid "Nothing here yet."
 msgstr "Тут поки нічого немає."
@@ -14578,6 +14615,9 @@ msgstr "у рейтингу"
 
 msgid "on the test server"
 msgstr "на тестовому сервері"
+
+msgid "On the test server"
+msgstr "На тестовому сервері"
 
 msgid "On this pace"
 msgstr "За такого темпу"
@@ -16077,6 +16117,9 @@ msgstr "Фаза {0} · {1}"
 msgid "phase {0}/{1}"
 msgstr "фаза {0}/{1}"
 
+msgid "Phases"
+msgstr "Фази"
+
 msgid "Phone"
 msgstr "Телефон"
 
@@ -16198,6 +16241,9 @@ msgstr "PK"
 #. placeholder {0}: check.position
 msgid "place {0}"
 msgstr "місце {0}"
+
+msgid "place {position} in the queue"
+msgstr "місце {position} у черзі"
 
 msgid "Plain text"
 msgstr "Звичайний текст"
@@ -18580,6 +18626,10 @@ msgstr "Виконується bun test…"
 msgid "running for {elapsed}"
 msgstr "триває {elapsed}"
 
+#. placeholder {0}: phase.sessionName
+msgid "running in {0}"
+msgstr "триває в {0}"
+
 msgid "Running now"
 msgstr "Виконується зараз"
 
@@ -19505,6 +19555,9 @@ msgstr "Сесії без плану"
 msgctxt "Paradev tool"
 msgid "Set automation prompt"
 msgstr "Встановлено промпт автоматизації"
+
+msgid "Set back to open"
+msgstr "Повернути у відкриті"
 
 #. placeholder {0}: color.name
 msgid "Set color to {0}"
@@ -23913,6 +23966,9 @@ msgstr "Чекати на налаштування робочого просто
 msgid "Waiting {0}% of the last minute"
 msgstr "Очікування CPU {0}% останньої хвилини"
 
+msgid "waiting {elapsed}"
+msgstr "чекає {elapsed}"
+
 #. placeholder {0}: names.a
 #. placeholder {1}: names.b
 msgid "waiting for {0} and {1}…"
@@ -24202,6 +24258,9 @@ msgstr "Для чого він і як працювати. Він дотриму
 
 msgid "What needs doing"
 msgstr "Що потрібно зробити"
+
+msgid "What now"
+msgstr "Що далі"
 
 msgid "What platforms does Paradev run on?"
 msgstr "На яких платформах працює Paradev?"

@@ -176,6 +176,10 @@ msgstr "{0, plural, one {#ファイル} other {#ファイル}}"
 msgid "{0, plural, one {# File} other {# Files}}"
 msgstr "{0, plural, one {#ファイル} other {#ファイル}}"
 
+#. placeholder {0}: group.entries.length
+msgid "{0, plural, one {# finished plan, hidden} other {# finished plans, hidden}}"
+msgstr "{0, plural, other {完了したプラン # 件を非表示}}"
+
 #. placeholder {0}: projects.length
 msgid "{0, plural, one {# hidden project} other {# hidden projects}}"
 msgstr "{0, plural, one {非表示のプロジェクト #件} other {非表示のプロジェクト #件}}"
@@ -304,7 +308,7 @@ msgstr "{0, plural, one {#件のタスク} other {#件のタスク}}"
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, other {ターミナル # 個が実行中}}"
 
-#. placeholder {0}: model.waitingCount
+#. placeholder {0}: next.count
 msgid "{0, plural, one {# thing for you} other {# things for you}}"
 msgstr "{0, plural, one {あなた向けの項目が#件} other {あなた向けの項目が#件}}"
 
@@ -1334,12 +1338,18 @@ msgstr "{name} は組み込みのため削除できません"
 msgid "serverError.plugins.marketplaceReserved"
 msgstr "{name} は組み込みのため置き換えられません"
 
+msgid "{name} is in dev; clean up the workspace"
+msgstr "{name} は dev に入っています。ワークスペースを片付けてください"
+
 msgid "{name} is installed"
 msgstr "{name} はインストール済みです"
 
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceNotAdded"
 msgstr "{name} は追加されていません"
+
+msgid "{name} is not in dev yet"
+msgstr "{name} はまだ dev に入っていません"
 
 msgid "{name} is over the {MAX_ATTACHMENT_MB} MB limit"
 msgstr "{name} は上限の {MAX_ATTACHMENT_MB} MB を超えています"
@@ -1361,6 +1371,9 @@ msgstr "{name} が作業中"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} はまだインストールされていません"
+
+msgid "{name} passed"
+msgstr "{name} 成功"
 
 msgid "{name} plugin"
 msgstr "{name} プラグイン"
@@ -3856,10 +3869,6 @@ msgstr "過去30日間の{0}トークンに基づく({1}を集計)。"
 msgid "Before"
 msgstr "変更前"
 
-#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
-msgid "before {0}"
-msgstr "{0}まで"
-
 msgid "Behind base"
 msgstr "ベースより遅れています"
 
@@ -4219,6 +4228,9 @@ msgstr "日別"
 msgid "By person"
 msgstr "人別"
 
+msgid "By plan"
+msgstr "プラン別"
+
 msgid "By signing in, you agree to our\n"
 "<0>Terms of Service</0> and <1>Privacy Policy</1>"
 msgstr "サインインすると、以下に同意したことになります\n"
@@ -4229,6 +4241,9 @@ msgstr "サインインすると、<0>利用規約</0>と<1>プライバシー�
 
 msgid "by spend"
 msgstr "支出額順"
+
+msgid "By status"
+msgstr "ステータス別"
 
 msgid "by tokens"
 msgstr "トークン数順"
@@ -4610,6 +4625,9 @@ msgstr "チャット"
 msgid "Chats and tasks need {agents}. You can install it later in Settings → Agents, or when you start your first chat."
 msgstr "チャットとタスクには {agents} が必要です。あとで 設定 → エージェント から、または最初のチャットを始めるときにインストールできます。"
 
+msgid "Check"
+msgstr "チェック"
+
 msgid "Check again"
 msgstr "再確認"
 
@@ -4856,6 +4874,9 @@ msgstr "片付ける"
 
 msgid "Clean up stale TODOs…"
 msgstr "古いTODOを整理…"
+
+msgid "Clean up the workspace"
+msgstr "ワークスペースを片付ける"
 
 msgid "Clear"
 msgstr "クリア"
@@ -5400,6 +5421,10 @@ msgstr "コマンド..."
 
 msgid "Commands"
 msgstr "コマンド"
+
+#. placeholder {0}: model.plan.title
+msgid "Commands for {0}"
+msgstr "{0} のコマンド"
 
 msgid "Commands only"
 msgstr "コマンドのみ"
@@ -8139,6 +8164,9 @@ msgstr "完了 — プリセットバーで使っていた枠線付きチップ�
 msgid "Done (isShimmering=false)"
 msgstr "完了(isShimmering=false)"
 
+msgid "Done, not cleaned up"
+msgstr "完了・未片付け"
+
 msgid "Download"
 msgstr "ダウンロード"
 
@@ -9597,6 +9625,9 @@ msgstr "このページでは検索を使用できません"
 
 msgid "Finder"
 msgstr "Finder"
+
+msgid "Finish and put on dev"
+msgstr "仕上げて dev に入れる"
 
 msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
 msgstr "計画 {title}（{key}）を仕上げてください。未完了のフェーズのセッションを開始または再開し、チェックをすべて成功させ、ブランチを dev にマージしてください。"
@@ -12378,6 +12409,9 @@ msgstr "長めのホバーでショートカットだけを出すtooltip。そ�
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "開発サーバーなど、実行し続けるコマンドです。各ワークスペースは起動時にデフォルトのターミナルを開きます。"
 
+msgid "Look at it"
+msgstr "確認する"
+
 msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
 msgstr "計画 {title}（{key}）を確認してください。何を待っていますか？進めてください。Tim には本人がやるべきことだけを伝えてください。"
 
@@ -12554,6 +12588,9 @@ msgstr "手動サインイン"
 
 msgid "Manual sign-in"
 msgstr "手動サインイン"
+
+msgid "Mark as done"
+msgstr "完了にする"
 
 msgid "Mark as not viewed"
 msgstr "未確認にする"
@@ -14381,6 +14418,9 @@ msgstr "並べ替えなし"
 msgid "not started"
 msgstr "未着手"
 
+msgid "Not started"
+msgstr "未着手"
+
 msgid "Not synced yet"
 msgstr "未同期"
 
@@ -14405,9 +14445,6 @@ msgstr "ノート"
 
 msgid "Nothing finished yet."
 msgstr "完了したものはまだありません。"
-
-msgid "Nothing for you"
-msgstr "あなた向けの項目はありません"
 
 msgid "Nothing here yet."
 msgstr "まだ何もありません。"
@@ -14583,6 +14620,9 @@ msgid "on the board"
 msgstr "ボード上"
 
 msgid "on the test server"
+msgstr "テストサーバー上"
+
+msgid "On the test server"
 msgstr "テストサーバー上"
 
 msgid "On this pace"
@@ -16083,6 +16123,9 @@ msgstr "フェーズ{0}・{1}"
 msgid "phase {0}/{1}"
 msgstr "フェーズ {0}/{1}"
 
+msgid "Phases"
+msgstr "フェーズ"
+
 msgid "Phone"
 msgstr "スマートフォン"
 
@@ -16204,6 +16247,9 @@ msgstr "PK"
 #. placeholder {0}: check.position
 msgid "place {0}"
 msgstr "{0}番目"
+
+msgid "place {position} in the queue"
+msgstr "待ち行列の {position} 番目"
 
 msgid "Plain text"
 msgstr "プレーンテキスト"
@@ -18586,6 +18632,10 @@ msgstr "bun testを実行中…"
 msgid "running for {elapsed}"
 msgstr "{elapsed} 実行中"
 
+#. placeholder {0}: phase.sessionName
+msgid "running in {0}"
+msgstr "{0} で実行中"
+
 msgid "Running now"
 msgstr "実行中"
 
@@ -19511,6 +19561,9 @@ msgstr "計画のないセッション"
 msgctxt "Paradev tool"
 msgid "Set automation prompt"
 msgstr "オートメーションのプロンプトを設定しました"
+
+msgid "Set back to open"
+msgstr "未完了に戻す"
 
 #. placeholder {0}: color.name
 msgid "Set color to {0}"
@@ -23919,6 +23972,9 @@ msgstr "エージェント起動前にワークスペースのセットアップ
 msgid "Waiting {0}% of the last minute"
 msgstr "直近 1 分間の {0}% は CPU 待ち"
 
+msgid "waiting {elapsed}"
+msgstr "{elapsed} 待機中"
+
 #. placeholder {0}: names.a
 #. placeholder {1}: names.b
 msgid "waiting for {0} and {1}…"
@@ -24208,6 +24264,9 @@ msgstr "役割と作業の進め方。すべてのチャットでこれに従い
 
 msgid "What needs doing"
 msgstr "やること"
+
+msgid "What now"
+msgstr "次にやること"
 
 msgid "What platforms does Paradev run on?"
 msgstr "Paradevはどのプラットフォームで動きますか?"

@@ -176,6 +176,10 @@ msgstr "{0, plural, one {# tệp} other {# tệp}}"
 msgid "{0, plural, one {# File} other {# Files}}"
 msgstr "{0, plural, one {# tệp} other {# tệp}}"
 
+#. placeholder {0}: group.entries.length
+msgid "{0, plural, one {# finished plan, hidden} other {# finished plans, hidden}}"
+msgstr "{0, plural, other {Đã ẩn # kế hoạch đã xong}}"
+
 #. placeholder {0}: projects.length
 msgid "{0, plural, one {# hidden project} other {# hidden projects}}"
 msgstr "{0, plural, one {# dự án đã ẩn} other {# dự án đã ẩn}}"
@@ -304,7 +308,7 @@ msgstr "{0, plural, one {# tác vụ} other {# tác vụ}}"
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, other {# terminal đang chạy}}"
 
-#. placeholder {0}: model.waitingCount
+#. placeholder {0}: next.count
 msgid "{0, plural, one {# thing for you} other {# things for you}}"
 msgstr "{0, plural, one {# việc cho bạn} other {# việc cho bạn}}"
 
@@ -1334,12 +1338,18 @@ msgstr "{name} là tích hợp sẵn nên không thể gỡ"
 msgid "serverError.plugins.marketplaceReserved"
 msgstr "{name} là tích hợp sẵn nên không thể thay thế"
 
+msgid "{name} is in dev; clean up the workspace"
+msgstr "{name} đã vào dev; hãy dọn workspace"
+
 msgid "{name} is installed"
 msgstr "{name} đã được cài đặt"
 
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceNotAdded"
 msgstr "{name} chưa được thêm"
+
+msgid "{name} is not in dev yet"
+msgstr "{name} chưa vào dev"
 
 msgid "{name} is over the {MAX_ATTACHMENT_MB} MB limit"
 msgstr "{name} vượt quá giới hạn {MAX_ATTACHMENT_MB} MB"
@@ -1361,6 +1371,9 @@ msgstr "{name} đang làm việc"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} chưa được cài đặt"
+
+msgid "{name} passed"
+msgstr "{name} đạt"
 
 msgid "{name} plugin"
 msgstr "Plugin {name}"
@@ -3856,10 +3869,6 @@ msgstr "Dựa trên {0} token trong 30 ngày qua, tính cả {1}."
 msgid "Before"
 msgstr "Trước"
 
-#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
-msgid "before {0}"
-msgstr "trước {0}"
-
 msgid "Behind base"
 msgstr "Đi sau base"
 
@@ -4219,6 +4228,9 @@ msgstr "Theo ngày"
 msgid "By person"
 msgstr "Theo người"
 
+msgid "By plan"
+msgstr "Theo kế hoạch"
+
 msgid "By signing in, you agree to our\n"
 "<0>Terms of Service</0> and <1>Privacy Policy</1>"
 msgstr "Khi đăng nhập, bạn đồng ý với\n"
@@ -4229,6 +4241,9 @@ msgstr "Khi đăng nhập, bạn đồng ý với <0>Điều khoản dịch vụ
 
 msgid "by spend"
 msgstr "theo chi tiêu"
+
+msgid "By status"
+msgstr "Theo trạng thái"
 
 msgid "by tokens"
 msgstr "theo token"
@@ -4610,6 +4625,9 @@ msgstr "Cuộc trò chuyện"
 msgid "Chats and tasks need {agents}. You can install it later in Settings → Agents, or when you start your first chat."
 msgstr "Chat và tác vụ cần {agents}. Bạn có thể cài đặt sau trong Cài đặt → Agent, hoặc khi bắt đầu chat đầu tiên."
 
+msgid "Check"
+msgstr "Kiểm tra"
+
 msgid "Check again"
 msgstr "Kiểm tra lại"
 
@@ -4856,6 +4874,9 @@ msgstr "Dọn dẹp"
 
 msgid "Clean up stale TODOs…"
 msgstr "Dọn các TODO cũ…"
+
+msgid "Clean up the workspace"
+msgstr "Dọn workspace"
 
 msgid "Clear"
 msgstr "Trong suốt"
@@ -5400,6 +5421,10 @@ msgstr "Lệnh..."
 
 msgid "Commands"
 msgstr "Lệnh"
+
+#. placeholder {0}: model.plan.title
+msgid "Commands for {0}"
+msgstr "Lệnh cho {0}"
 
 msgid "Commands only"
 msgstr "Chỉ lệnh"
@@ -8139,6 +8164,9 @@ msgstr "Xong — kiểu chip có viền mà thanh preset dùng giờ là mặc �
 msgid "Done (isShimmering=false)"
 msgstr "Xong (isShimmering=false)"
 
+msgid "Done, not cleaned up"
+msgstr "Xong, chưa dọn"
+
 msgid "Download"
 msgstr "Tải xuống"
 
@@ -9597,6 +9625,9 @@ msgstr "Không thể tìm kiếm trên trang này"
 
 msgid "Finder"
 msgstr "Finder"
+
+msgid "Finish and put on dev"
+msgstr "Hoàn thành và đưa lên dev"
 
 msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
 msgstr "Hoàn tất kế hoạch {title} ({key}): bắt đầu hoặc tiếp tục một phiên cho các giai đoạn còn mở, làm cho các kiểm tra xanh và gộp nhánh vào dev."
@@ -12378,6 +12409,9 @@ msgstr "Tooltip chỉ hiện phím tắt khi di chuột lâu; kiểu chip của 
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Các lệnh chạy lâu dài, như dev server. Mỗi workspace mở terminal mặc định khi khởi động."
 
+msgid "Look at it"
+msgstr "Xem qua"
+
 msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
 msgstr "Xem kế hoạch {title} ({key}). Nó đang chờ gì? Làm cho nó chạy tiếp, và chỉ nói với Tim những gì anh ấy phải tự làm."
 
@@ -12554,6 +12588,9 @@ msgstr "đăng nhập thủ công"
 
 msgid "Manual sign-in"
 msgstr "Đăng nhập thủ công"
+
+msgid "Mark as done"
+msgstr "Đánh dấu đã xong"
 
 msgid "Mark as not viewed"
 msgstr "Đánh dấu chưa xem"
@@ -14381,6 +14418,9 @@ msgstr "chưa sắp xếp"
 msgid "not started"
 msgstr "chưa bắt đầu"
 
+msgid "Not started"
+msgstr "Chưa bắt đầu"
+
 msgid "Not synced yet"
 msgstr "Chưa đồng bộ"
 
@@ -14405,9 +14445,6 @@ msgstr "Ghi chú"
 
 msgid "Nothing finished yet."
 msgstr "Chưa có gì hoàn thành."
-
-msgid "Nothing for you"
-msgstr "Không có gì cho bạn"
 
 msgid "Nothing here yet."
 msgstr "Chưa có gì ở đây."
@@ -14584,6 +14621,9 @@ msgstr "trên bảng xếp hạng"
 
 msgid "on the test server"
 msgstr "trên máy chủ thử nghiệm"
+
+msgid "On the test server"
+msgstr "Trên máy chủ kiểm thử"
 
 msgid "On this pace"
 msgstr "Với tốc độ này"
@@ -16083,6 +16123,9 @@ msgstr "Giai đoạn {0} · {1}"
 msgid "phase {0}/{1}"
 msgstr "giai đoạn {0}/{1}"
 
+msgid "Phases"
+msgstr "Giai đoạn"
+
 msgid "Phone"
 msgstr "Điện thoại"
 
@@ -16204,6 +16247,9 @@ msgstr "PK"
 #. placeholder {0}: check.position
 msgid "place {0}"
 msgstr "vị trí {0}"
+
+msgid "place {position} in the queue"
+msgstr "vị trí {position} trong hàng đợi"
 
 msgid "Plain text"
 msgstr "Văn bản thuần"
@@ -18586,6 +18632,10 @@ msgstr "Đang chạy bun test…"
 msgid "running for {elapsed}"
 msgstr "đang chạy {elapsed}"
 
+#. placeholder {0}: phase.sessionName
+msgid "running in {0}"
+msgstr "đang chạy trong {0}"
+
 msgid "Running now"
 msgstr "Đang chạy ngay"
 
@@ -19511,6 +19561,9 @@ msgstr "Phiên không có kế hoạch"
 msgctxt "Paradev tool"
 msgid "Set automation prompt"
 msgstr "Đã đặt prompt tự động hóa"
+
+msgid "Set back to open"
+msgstr "Mở lại"
 
 #. placeholder {0}: color.name
 msgid "Set color to {0}"
@@ -23919,6 +23972,9 @@ msgstr "Chờ setup workspace xong rồi mới khởi động agent"
 msgid "Waiting {0}% of the last minute"
 msgstr "Chờ CPU {0}% trong phút vừa qua"
 
+msgid "waiting {elapsed}"
+msgstr "đang chờ {elapsed}"
+
 #. placeholder {0}: names.a
 #. placeholder {1}: names.b
 msgid "waiting for {0} and {1}…"
@@ -24208,6 +24264,9 @@ msgstr "Nó dùng để làm gì và cách làm việc. Nó tuân theo điều n
 
 msgid "What needs doing"
 msgstr "Việc cần làm"
+
+msgid "What now"
+msgstr "Giờ làm gì"
 
 msgid "What platforms does Paradev run on?"
 msgstr "Paradev chạy trên những nền tảng nào?"

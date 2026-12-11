@@ -176,6 +176,10 @@ msgstr "{0, plural, one {# archivo} other {# archivos}}"
 msgid "{0, plural, one {# File} other {# Files}}"
 msgstr "{0, plural, one {# archivo} other {# archivos}}"
 
+#. placeholder {0}: group.entries.length
+msgid "{0, plural, one {# finished plan, hidden} other {# finished plans, hidden}}"
+msgstr "{0, plural, one {# plan terminado oculto} other {# planes terminados ocultos}}"
+
 #. placeholder {0}: projects.length
 msgid "{0, plural, one {# hidden project} other {# hidden projects}}"
 msgstr "{0, plural, one {# proyecto oculto} other {# proyectos ocultos}}"
@@ -304,7 +308,7 @@ msgstr "{0, plural, one {# tarea} other {# tareas}}"
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, one {# terminal en ejecución} other {# terminales en ejecución}}"
 
-#. placeholder {0}: model.waitingCount
+#. placeholder {0}: next.count
 msgid "{0, plural, one {# thing for you} other {# things for you}}"
 msgstr "{0, plural, one {# cosa para ti} other {# cosas para ti}}"
 
@@ -1334,12 +1338,18 @@ msgstr "{name} es integrado y no se puede quitar"
 msgid "serverError.plugins.marketplaceReserved"
 msgstr "{name} es integrado y no se puede reemplazar"
 
+msgid "{name} is in dev; clean up the workspace"
+msgstr "{name} está en dev; limpia el espacio de trabajo"
+
 msgid "{name} is installed"
 msgstr "{name} está instalado"
 
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceNotAdded"
 msgstr "{name} no está añadido"
+
+msgid "{name} is not in dev yet"
+msgstr "{name} aún no está en dev"
 
 msgid "{name} is over the {MAX_ATTACHMENT_MB} MB limit"
 msgstr "{name} supera el límite de {MAX_ATTACHMENT_MB} MB"
@@ -1361,6 +1371,9 @@ msgstr "{name} está trabajando"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} aún no está instalado"
+
+msgid "{name} passed"
+msgstr "{name} superado"
 
 msgid "{name} plugin"
 msgstr "Plugin {name}"
@@ -3856,10 +3869,6 @@ msgstr "Según {0} tokens en los últimos 30 días, contando {1}."
 msgid "Before"
 msgstr "Antes"
 
-#. placeholder {0}: formatDate(Date.parse(due), { day: "numeric", month: "short" })
-msgid "before {0}"
-msgstr "antes de {0}"
-
 msgid "Behind base"
 msgstr "Por detrás de la base"
 
@@ -4219,6 +4228,9 @@ msgstr "Por día"
 msgid "By person"
 msgstr "Por persona"
 
+msgid "By plan"
+msgstr "Por plan"
+
 msgid "By signing in, you agree to our\n"
 "<0>Terms of Service</0> and <1>Privacy Policy</1>"
 msgstr "Al iniciar sesión, aceptas nuestros\n"
@@ -4229,6 +4241,9 @@ msgstr "Al iniciar sesión, se aceptan los <0>Términos del servicio</0> y la <1
 
 msgid "by spend"
 msgstr "por gasto"
+
+msgid "By status"
+msgstr "Por estado"
 
 msgid "by tokens"
 msgstr "por tokens"
@@ -4610,6 +4625,9 @@ msgstr "Chats"
 msgid "Chats and tasks need {agents}. You can install it later in Settings → Agents, or when you start your first chat."
 msgstr "Los chats y las tareas necesitan {agents}. Puedes instalarlo más tarde en Configuración → Agentes, o cuando inicies tu primer chat."
 
+msgid "Check"
+msgstr "Comprobación"
+
 msgid "Check again"
 msgstr "Volver a comprobar"
 
@@ -4856,6 +4874,9 @@ msgstr "Limpiar"
 
 msgid "Clean up stale TODOs…"
 msgstr "Limpiar los TODO obsoletos…"
+
+msgid "Clean up the workspace"
+msgstr "Limpiar el espacio de trabajo"
 
 msgid "Clear"
 msgstr "Transparente"
@@ -5400,6 +5421,10 @@ msgstr "Comando..."
 
 msgid "Commands"
 msgstr "Comandos"
+
+#. placeholder {0}: model.plan.title
+msgid "Commands for {0}"
+msgstr "Comandos para {0}"
 
 msgid "Commands only"
 msgstr "Solo comandos"
@@ -8139,6 +8164,9 @@ msgstr "Listo: el estilo de chip con borde que usa la barra de presets es ahora 
 msgid "Done (isShimmering=false)"
 msgstr "Listo (isShimmering=false)"
 
+msgid "Done, not cleaned up"
+msgstr "Terminado, sin limpiar"
+
 msgid "Download"
 msgstr "Descargar"
 
@@ -9597,6 +9625,9 @@ msgstr "La búsqueda no está disponible para esta página"
 
 msgid "Finder"
 msgstr "Finder"
+
+msgid "Finish and put on dev"
+msgstr "Terminar y llevar a dev"
 
 msgid "Finish plan {title} ({key}): start or resume a session for the open phases, get the checks green and merge the branch into dev."
 msgstr "Termina el plan {title} ({key}): inicia o reanuda una sesión para las fases abiertas, pon los checks en verde y fusiona la rama en dev."
@@ -12378,6 +12409,9 @@ msgstr "Tooltip de solo atajo que aparece tras un hover largo; su estilo de chip
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Comandos de larga duración, como un servidor de desarrollo. Cada espacio de trabajo abre el terminal predeterminado al iniciarse."
 
+msgid "Look at it"
+msgstr "Échale un vistazo"
+
 msgid "Look at plan {title} ({key}). What is it waiting for? Get it moving, and tell Tim only what he must do himself."
 msgstr "Mira el plan {title} ({key}). ¿A qué está esperando? Ponlo en marcha y dile a Tim solo lo que tiene que hacer él mismo."
 
@@ -12554,6 +12588,9 @@ msgstr "inicio de sesión manual"
 
 msgid "Manual sign-in"
 msgstr "Inicio de sesión manual"
+
+msgid "Mark as done"
+msgstr "Marcar como terminado"
 
 msgid "Mark as not viewed"
 msgstr "Marcar como no visto"
@@ -14381,6 +14418,9 @@ msgstr "sin ordenar"
 msgid "not started"
 msgstr "sin empezar"
 
+msgid "Not started"
+msgstr "Sin empezar"
+
 msgid "Not synced yet"
 msgstr "Aún sin sincronizar"
 
@@ -14405,9 +14445,6 @@ msgstr "Notas"
 
 msgid "Nothing finished yet."
 msgstr "Aún no hay nada terminado."
-
-msgid "Nothing for you"
-msgstr "Nada para ti"
 
 msgid "Nothing here yet."
 msgstr "Aquí todavía no hay nada."
@@ -14584,6 +14621,9 @@ msgstr "en la clasificación"
 
 msgid "on the test server"
 msgstr "en el servidor de pruebas"
+
+msgid "On the test server"
+msgstr "En el servidor de pruebas"
 
 msgid "On this pace"
 msgstr "A este ritmo"
@@ -16083,6 +16123,9 @@ msgstr "Fase {0} · {1}"
 msgid "phase {0}/{1}"
 msgstr "fase {0}/{1}"
 
+msgid "Phases"
+msgstr "Fases"
+
 msgid "Phone"
 msgstr "Teléfono"
 
@@ -16204,6 +16247,9 @@ msgstr "PK"
 #. placeholder {0}: check.position
 msgid "place {0}"
 msgstr "puesto {0}"
+
+msgid "place {position} in the queue"
+msgstr "puesto {position} en la cola"
 
 msgid "Plain text"
 msgstr "Texto sin formato"
@@ -18586,6 +18632,10 @@ msgstr "Ejecutando bun test…"
 msgid "running for {elapsed}"
 msgstr "en curso desde hace {elapsed}"
 
+#. placeholder {0}: phase.sessionName
+msgid "running in {0}"
+msgstr "en curso en {0}"
+
 msgid "Running now"
 msgstr "Ejecutando ahora"
 
@@ -19511,6 +19561,9 @@ msgstr "Sesiones sin plan"
 msgctxt "Paradev tool"
 msgid "Set automation prompt"
 msgstr "Prompt de la automatización configurado"
+
+msgid "Set back to open"
+msgstr "Volver a abrir"
 
 #. placeholder {0}: color.name
 msgid "Set color to {0}"
@@ -23919,6 +23972,9 @@ msgstr "Esperar a la configuración del espacio de trabajo antes de iniciar los 
 msgid "Waiting {0}% of the last minute"
 msgstr "Esperando la CPU el {0} % del último minuto"
 
+msgid "waiting {elapsed}"
+msgstr "esperando {elapsed}"
+
 #. placeholder {0}: names.a
 #. placeholder {1}: names.b
 msgid "waiting for {0} and {1}…"
@@ -24208,6 +24264,9 @@ msgstr "Para qué sirve y cómo trabajar. Lo sigue en todos los chats."
 
 msgid "What needs doing"
 msgstr "Qué hay que hacer"
+
+msgid "What now"
+msgstr "Qué ahora"
 
 msgid "What platforms does Paradev run on?"
 msgstr "¿En qué plataformas funciona Paradev?"
