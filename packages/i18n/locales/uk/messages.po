@@ -9604,6 +9604,9 @@ msgstr "Завершено"
 msgid "Finished · unread"
 msgstr "Завершено · не прочитано"
 
+msgid "Finished without an error"
+msgstr "Завершено без помилок"
+
 msgid "Finishing the move…"
 msgstr "Завершення переміщення…"
 
@@ -11371,6 +11374,9 @@ msgstr "URL issue має відповідати {repoMismatch}."
 
 msgid "Issue…"
 msgstr "Issue…"
+
+msgid "It can be done now"
+msgstr "Вже можна зробити"
 
 msgid "It can start workspaces and coding agents with your access, also when someone else asks it in a group."
 msgstr "Він може запускати робочі простори та агентів для коду з вашим доступом, зокрема коли його просить хтось інший у групі."
@@ -13776,6 +13782,9 @@ msgstr "Міток не знайдено."
 msgid "No lead"
 msgstr "Без керівника"
 
+msgid "No link in the terminal yet"
+msgstr "У терміналі ще немає посилання"
+
 msgid "No listening agents"
 msgstr "Немає агентів, що слухають"
 
@@ -13796,6 +13805,9 @@ msgstr "немає входів"
 
 msgid "No longer in source"
 msgstr "Більше немає в джерелі"
+
+msgid "No longer needed"
+msgstr "Більше не потрібно"
 
 msgid "No match"
 msgstr "Немає збігу"
@@ -14155,6 +14167,9 @@ msgstr "немає вістей"
 msgid "no word for {elapsed}"
 msgstr "немає вістей {elapsed}"
 
+msgid "No workspace of this project is open to run it in."
+msgstr "Жодного робочого простору цього проєкту не відкрито, щоб запустити це в ньому."
+
 msgid "No workspace run command configured"
 msgstr "Не налаштовано команду запуску робочого простору"
 
@@ -14363,6 +14378,12 @@ msgstr "Поки що ні. Він працює на macOS та Linux. Кори�
 
 msgid "Note"
 msgstr "Примітка"
+
+msgid "Note for the session"
+msgstr "Примітка для сеансу"
+
+msgid "Note for the session (optional)"
+msgstr "Примітка для сеансу (необов'язково)"
 
 msgid "Notes"
 msgstr "Нотатки"
@@ -15170,6 +15191,9 @@ msgstr "Відкритий код.<0/>Безпека на рівні архіт�
 msgid "Open System Settings"
 msgstr "Відкрити Системні параметри"
 
+msgid "Open terminal"
+msgstr "Відкрити термінал"
+
 msgid "Open Terminal"
 msgstr "Відкрити термінал"
 
@@ -15889,6 +15913,9 @@ msgstr "Натомість вставити ключ API"
 
 msgid "Paste attachment"
 msgstr "Вставити вкладення"
+
+msgid "Paste the key"
+msgstr "Вставити ключ"
 
 msgid "Paste this into Paradev CLI:"
 msgstr "Вставте це в Paradev CLI:"
@@ -18442,6 +18469,9 @@ msgstr "Виконайте в терміналі на цьому хості; в�
 msgid "Run in a terminal on this host:"
 msgstr "Виконайте в терміналі на цьому хості:"
 
+msgid "Run in terminal"
+msgstr "Запустити в терміналі"
+
 msgid "Run in Workspace"
 msgstr "Запустити в робочому просторі"
 
@@ -18556,6 +18586,9 @@ msgstr "Запускається як bash-скрипт у кожному нов
 msgid "Runs as a bash script when the environment builds. New workspaces start from the result."
 msgstr "Запускається як bash-скрипт під час збирання середовища. Нові робочі простори починаються з його результату."
 
+msgid "Runs in a new terminal tab in {workspaceName}. One line after it reports the outcome here."
+msgstr "Виконується в новій вкладці термінала в {workspaceName}. Коли буде результат, тут з'явиться один рядок."
+
 msgid "Runs inside the Paradev app on that device, so updating it means updating the app there."
 msgstr "Працює всередині застосунку Paradev на тому пристрої, тож щоб оновити його, оновіть застосунок там."
 
@@ -18628,6 +18661,9 @@ msgstr "Зберегти середовище"
 msgid "Save failed: {message}"
 msgstr "Не вдалося зберегти: {message}"
 
+msgid "Save in 1Password"
+msgstr "Зберегти в 1Password"
+
 msgid "Save preferences"
 msgstr "Зберегти налаштування"
 
@@ -18664,6 +18700,9 @@ msgstr "{name} збережено, але не вдалося запустити
 
 msgid "Saved from a workspace"
 msgstr "Збережено з робочого простору"
+
+msgid "Saved in 1Password as"
+msgstr "Збережено в 1Password як"
 
 msgctxt "Paradev tool"
 msgid "Saved page storage"
@@ -20812,6 +20851,10 @@ msgstr "Зупинено через ліміт використання"
 msgid "Stopped moving {name}"
 msgstr "Перенесення {name} зупинено"
 
+#. placeholder {0}: runResult.exitCode
+msgid "Stopped with error {0}"
+msgstr "Зупинено з помилкою {0}"
+
 msgid "Stopped."
 msgstr "Зупинено."
 
@@ -21739,6 +21782,9 @@ msgstr "Встановлення перестало відповідати."
 msgid "The job description shifts. Engineers stop being typists with taste and become dispatchers with taste: decomposing work, routing it to fleets, arbitrating conflicts between agents that both touched the same module."
 msgstr "Суть професії змінюється. Інженери перестають бути друкарями зі смаком і стають диспетчерами зі смаком: розбивають роботу на частини, розподіляють її між флотами агентів, розв'язують конфлікти між агентами, які змінили той самий модуль."
 
+msgid "The key goes straight to 1Password. The session only gets an op:// reference."
+msgstr "Ключ іде прямо до 1Password. Сеанс отримує лише посилання op://."
+
 msgid "The latest updates, improvements, and new features in Paradev."
 msgstr "Останні оновлення, покращення й нові функції в Paradev."
 
@@ -21918,6 +21964,9 @@ msgstr "Самокерована фабрика програмного забе�
 
 msgid "The server could not be found"
 msgstr "Не вдалося знайти сервер"
+
+msgid "The session that asked is no longer running. The voorman picks it up."
+msgstr "Сеанс, який запитував, більше не працює. Voorman бере це на себе."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Посилання для входу неповне. Спробуйте ще раз."
@@ -23651,6 +23700,9 @@ msgstr "Значення"
 msgid "Variables"
 msgstr "Змінні"
 
+msgid "Vault"
+msgstr "Сховище"
+
 msgid "Vercel AI Gateway"
 msgstr "Vercel AI Gateway"
 
@@ -23903,6 +23955,9 @@ msgstr "Чекає на вас"
 #. placeholder {0}: step.label
 msgid "Waits for: {0}"
 msgstr "Очікує: {0}"
+
+msgid "Waits for: {waitsFor}"
+msgstr "Очікує: {waitsFor}"
 
 msgid "Waking up workspace"
 msgstr "Пробудження робочого простору"

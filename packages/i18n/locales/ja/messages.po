@@ -9610,6 +9610,9 @@ msgstr "完了"
 msgid "Finished · unread"
 msgstr "完了 · 未読"
 
+msgid "Finished without an error"
+msgstr "エラーなく完了しました"
+
 msgid "Finishing the move…"
 msgstr "移動を完了しています…"
 
@@ -11377,6 +11380,9 @@ msgstr "IssueのURLは{repoMismatch}と一致する必要があります。"
 
 msgid "Issue…"
 msgstr "Issue…"
+
+msgid "It can be done now"
+msgstr "今すぐ実行できます"
 
 msgid "It can start workspaces and coding agents with your access, also when someone else asks it in a group."
 msgstr "グループで他の人に頼まれた場合も含め、あなたのアクセス権でワークスペースやコーディングエージェントを開始できます。"
@@ -13782,6 +13788,9 @@ msgstr "ラベルが見つかりません。"
 msgid "No lead"
 msgstr "リードなし"
 
+msgid "No link in the terminal yet"
+msgstr "ターミナルにまだリンクがありません"
+
 msgid "No listening agents"
 msgstr "コメントを受け取るエージェントはいません"
 
@@ -13802,6 +13811,9 @@ msgstr "ログイン情報なし"
 
 msgid "No longer in source"
 msgstr "ソースから削除済み"
+
+msgid "No longer needed"
+msgstr "不要になりました"
 
 msgid "No match"
 msgstr "一致なし"
@@ -14161,6 +14173,9 @@ msgstr "応答なし"
 msgid "no word for {elapsed}"
 msgstr "{elapsed} 応答なし"
 
+msgid "No workspace of this project is open to run it in."
+msgstr "このプロジェクトで実行できるワークスペースが開いていません。"
+
 msgid "No workspace run command configured"
 msgstr "ワークスペース実行コマンドが設定されていません"
 
@@ -14369,6 +14384,12 @@ msgstr "まだです。macOS と Linux で動作します。Windows をお使い
 
 msgid "Note"
 msgstr "メモ"
+
+msgid "Note for the session"
+msgstr "セッションへのメモ"
+
+msgid "Note for the session (optional)"
+msgstr "セッションへのメモ（任意）"
 
 msgid "Notes"
 msgstr "ノート"
@@ -15176,6 +15197,9 @@ msgstr "オープンソース。<0/>設計段階からセキュア。"
 msgid "Open System Settings"
 msgstr "システム設定を開く"
 
+msgid "Open terminal"
+msgstr "ターミナルを開く"
+
 msgid "Open Terminal"
 msgstr "ターミナルを開く"
 
@@ -15895,6 +15919,9 @@ msgstr "代わりにAPIキーを貼り付ける"
 
 msgid "Paste attachment"
 msgstr "添付ファイルをペースト"
+
+msgid "Paste the key"
+msgstr "キーを貼り付け"
 
 msgid "Paste this into Paradev CLI:"
 msgstr "これをParadev CLIに貼り付けてください:"
@@ -18448,6 +18475,9 @@ msgstr "このホストのターミナルで実行し、求められたらキー
 msgid "Run in a terminal on this host:"
 msgstr "このホストのターミナルで実行してください:"
 
+msgid "Run in terminal"
+msgstr "ターミナルで実行"
+
 msgid "Run in Workspace"
 msgstr "ワークスペースで実行"
 
@@ -18562,6 +18592,9 @@ msgstr "エージェントが起動する前に、新しいクラウドワーク
 msgid "Runs as a bash script when the environment builds. New workspaces start from the result."
 msgstr "環境のビルド時にbashスクリプトとして実行されます。新しいワークスペースはその結果から始まります。"
 
+msgid "Runs in a new terminal tab in {workspaceName}. One line after it reports the outcome here."
+msgstr "{workspaceName} の新しいターミナルタブで実行されます。結果が出たらここに1行で表示されます。"
+
 msgid "Runs inside the Paradev app on that device, so updating it means updating the app there."
 msgstr "そのデバイスのParadevアプリ内で動作しているため、更新するにはそのデバイスのアプリを更新する必要があります。"
 
@@ -18634,6 +18667,9 @@ msgstr "環境を保存"
 msgid "Save failed: {message}"
 msgstr "保存に失敗しました: {message}"
 
+msgid "Save in 1Password"
+msgstr "1Password に保存"
+
 msgid "Save preferences"
 msgstr "設定を保存"
 
@@ -18670,6 +18706,9 @@ msgstr "{name} を保存しましたが、セットアップ用ワークスペ�
 
 msgid "Saved from a workspace"
 msgstr "ワークスペースから保存"
+
+msgid "Saved in 1Password as"
+msgstr "1Password への保存名"
 
 msgctxt "Paradev tool"
 msgid "Saved page storage"
@@ -20818,6 +20857,10 @@ msgstr "使用量の上限により停止"
 msgid "Stopped moving {name}"
 msgstr "{name} の移動を停止しました"
 
+#. placeholder {0}: runResult.exitCode
+msgid "Stopped with error {0}"
+msgstr "エラー {0} で停止しました"
+
 msgid "Stopped."
 msgstr "停止しました。"
 
@@ -21745,6 +21788,9 @@ msgstr "インストールが応答しなくなりました。"
 msgid "The job description shifts. Engineers stop being typists with taste and become dispatchers with taste: decomposing work, routing it to fleets, arbitrating conflicts between agents that both touched the same module."
 msgstr "職務の中身が変わります。エンジニアは審美眼のあるタイピストであることをやめ、審美眼のあるディスパッチャーになります。作業を分解し、フリートに割り振り、同じモジュールに触れたエージェント同士の衝突を裁く役です。"
 
+msgid "The key goes straight to 1Password. The session only gets an op:// reference."
+msgstr "キーは直接 1Password に送られます。セッションが受け取るのは op:// の参照だけです。"
+
 msgid "The latest updates, improvements, and new features in Paradev."
 msgstr "Paradevの最新のアップデート、改善、新機能。"
 
@@ -21924,6 +21970,9 @@ msgstr "自動運転するソフトウェア工場"
 
 msgid "The server could not be found"
 msgstr "サーバーが見つかりませんでした"
+
+msgid "The session that asked is no longer running. The voorman picks it up."
+msgstr "質問したセッションはもう実行されていません。Voorman が引き継ぎます。"
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "サインインリンクが不完全でした。もう一度お試しください。"
@@ -23657,6 +23706,9 @@ msgstr "値"
 msgid "Variables"
 msgstr "変数"
 
+msgid "Vault"
+msgstr "保管庫"
+
 msgid "Vercel AI Gateway"
 msgstr "Vercel AI Gateway"
 
@@ -23909,6 +23961,9 @@ msgstr "あなたを待っています"
 #. placeholder {0}: step.label
 msgid "Waits for: {0}"
 msgstr "待機中: {0}"
+
+msgid "Waits for: {waitsFor}"
+msgstr "待機中: {waitsFor}"
 
 msgid "Waking up workspace"
 msgstr "ワークスペースを起動中"

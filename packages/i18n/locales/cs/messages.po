@@ -9610,6 +9610,9 @@ msgstr "Dokončeno"
 msgid "Finished · unread"
 msgstr "Hotovo · nepřečteno"
 
+msgid "Finished without an error"
+msgstr "Dokončeno bez chyby"
+
 msgid "Finishing the move…"
 msgstr "Dokončování přesunu…"
 
@@ -11377,6 +11380,9 @@ msgstr "URL issue musí odpovídat {repoMismatch}."
 
 msgid "Issue…"
 msgstr "Issue…"
+
+msgid "It can be done now"
+msgstr "Teď už se to dá udělat"
 
 msgid "It can start workspaces and coding agents with your access, also when someone else asks it in a group."
 msgstr "Může spouštět pracovní prostory a kódovací agenty s vaším přístupem, i když ho o to ve skupině požádá někdo jiný."
@@ -13782,6 +13788,9 @@ msgstr "Nebyly nalezeny žádné štítky."
 msgid "No lead"
 msgstr "Bez vedoucího"
 
+msgid "No link in the terminal yet"
+msgstr "V terminálu ještě není žádný odkaz"
+
 msgid "No listening agents"
 msgstr "Žádní naslouchající agenti"
 
@@ -13802,6 +13811,9 @@ msgstr "žádná přihlášení"
 
 msgid "No longer in source"
 msgstr "Už není ve zdroji"
+
+msgid "No longer needed"
+msgstr "Už není potřeba"
 
 msgid "No match"
 msgstr "Žádná shoda"
@@ -14161,6 +14173,9 @@ msgstr "bez zprávy"
 msgid "no word for {elapsed}"
 msgstr "bez zprávy {elapsed}"
 
+msgid "No workspace of this project is open to run it in."
+msgstr "Není otevřený žádný pracovní prostor tohoto projektu, ve kterém by se to dalo spustit."
+
 msgid "No workspace run command configured"
 msgstr "Není nastavený žádný spouštěcí příkaz pracovního prostoru"
 
@@ -14369,6 +14384,12 @@ msgstr "Zatím ne. Běží na macOS a Linuxu. Uživatelé Windows se mohou přes
 
 msgid "Note"
 msgstr "Poznámka"
+
+msgid "Note for the session"
+msgstr "Poznámka pro relaci"
+
+msgid "Note for the session (optional)"
+msgstr "Poznámka pro relaci (nepovinné)"
 
 msgid "Notes"
 msgstr "Poznámky"
@@ -15176,6 +15197,9 @@ msgstr "Open source.<0/>Bezpečné už od návrhu."
 msgid "Open System Settings"
 msgstr "Otevřít Nastavení systému"
 
+msgid "Open terminal"
+msgstr "Otevřít terminál"
+
 msgid "Open Terminal"
 msgstr "Otevřít terminál"
 
@@ -15895,6 +15919,9 @@ msgstr "Místo toho vložit klíč API"
 
 msgid "Paste attachment"
 msgstr "Vložit přílohu"
+
+msgid "Paste the key"
+msgstr "Vložit klíč"
 
 msgid "Paste this into Paradev CLI:"
 msgstr "Vložte to do Paradev CLI:"
@@ -18448,6 +18475,9 @@ msgstr "Spusťte to v terminálu na tomto hostu a na výzvu vložte svůj klíč
 msgid "Run in a terminal on this host:"
 msgstr "Spusťte to v terminálu na tomto hostu:"
 
+msgid "Run in terminal"
+msgstr "Spustit v terminálu"
+
 msgid "Run in Workspace"
 msgstr "Spustit v pracovním prostoru"
 
@@ -18562,6 +18592,9 @@ msgstr "Spustí se jako bash skript v každém novém cloudovém pracovním pros
 msgid "Runs as a bash script when the environment builds. New workspaces start from the result."
 msgstr "Spustí se jako bash skript při sestavení prostředí. Nové pracovní prostory začínají z jeho výsledku."
 
+msgid "Runs in a new terminal tab in {workspaceName}. One line after it reports the outcome here."
+msgstr "Spustí se na nové kartě terminálu v {workspaceName}. Jakmile bude výsledek, objeví se tu jeden řádek."
+
 msgid "Runs inside the Paradev app on that device, so updating it means updating the app there."
 msgstr "Běží uvnitř aplikace Paradev na tom zařízení, takže aktualizace znamená aktualizovat tam aplikaci."
 
@@ -18634,6 +18667,9 @@ msgstr "Uložit prostředí"
 msgid "Save failed: {message}"
 msgstr "Uložení selhalo: {message}"
 
+msgid "Save in 1Password"
+msgstr "Uložit do 1Password"
+
 msgid "Save preferences"
 msgstr "Uložit předvolby"
 
@@ -18670,6 +18706,9 @@ msgstr "{name} uloženo, ale jeho pracovní prostor pro nastavení se nepodařil
 
 msgid "Saved from a workspace"
 msgstr "Uloženo z pracovního prostoru"
+
+msgid "Saved in 1Password as"
+msgstr "Uloženo do 1Password jako"
 
 msgctxt "Paradev tool"
 msgid "Saved page storage"
@@ -20818,6 +20857,10 @@ msgstr "Zastaveno limitem využití"
 msgid "Stopped moving {name}"
 msgstr "Přesun {name} byl zastaven"
 
+#. placeholder {0}: runResult.exitCode
+msgid "Stopped with error {0}"
+msgstr "Zastaveno s chybou {0}"
+
 msgid "Stopped."
 msgstr "Zastaveno."
 
@@ -21745,6 +21788,9 @@ msgstr "Instalace přestala odpovídat."
 msgid "The job description shifts. Engineers stop being typists with taste and become dispatchers with taste: decomposing work, routing it to fleets, arbitrating conflicts between agents that both touched the same module."
 msgstr "Popis práce se posouvá. Z inženýrů přestávají být písaři s vkusem a stávají se dispečery s vkusem: rozkládají práci, směrují ji flotilám a rozsuzují konflikty mezi agenty, kteří sáhli na stejný modul."
 
+msgid "The key goes straight to 1Password. The session only gets an op:// reference."
+msgstr "Klíč jde přímo do 1Password. Relace dostane jen odkaz op://."
+
 msgid "The latest updates, improvements, and new features in Paradev."
 msgstr "Nejnovější aktualizace, vylepšení a nové funkce v Paradevu."
 
@@ -21924,6 +21970,9 @@ msgstr "Samořídící softwarová továrna"
 
 msgid "The server could not be found"
 msgstr "Server se nepodařilo najít"
+
+msgid "The session that asked is no longer running. The voorman picks it up."
+msgstr "Relace, která se ptala, už neběží. Převezme to voorman."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Přihlašovací odkaz byl neúplný. Zkuste to prosím znovu."
@@ -23657,6 +23706,9 @@ msgstr "Hodnota"
 msgid "Variables"
 msgstr "Proměnné"
 
+msgid "Vault"
+msgstr "Trezor"
+
 msgid "Vercel AI Gateway"
 msgstr "Vercel AI Gateway"
 
@@ -23909,6 +23961,9 @@ msgstr "Čeká na vás"
 #. placeholder {0}: step.label
 msgid "Waits for: {0}"
 msgstr "Čeká na: {0}"
+
+msgid "Waits for: {waitsFor}"
+msgstr "Čeká na: {waitsFor}"
 
 msgid "Waking up workspace"
 msgstr "Probouzení pracovního prostoru"

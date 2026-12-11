@@ -9610,6 +9610,9 @@ msgstr "Selesai"
 msgid "Finished · unread"
 msgstr "Selesai · belum dibaca"
 
+msgid "Finished without an error"
+msgstr "Selesai tanpa error"
+
 msgid "Finishing the move…"
 msgstr "Menyelesaikan pemindahan…"
 
@@ -11377,6 +11380,9 @@ msgstr "URL issue harus cocok dengan {repoMismatch}."
 
 msgid "Issue…"
 msgstr "Issue…"
+
+msgid "It can be done now"
+msgstr "Sudah bisa dilakukan sekarang"
 
 msgid "It can start workspaces and coding agents with your access, also when someone else asks it in a group."
 msgstr "Ia dapat memulai workspace dan agen coding dengan akses Anda, juga saat orang lain memintanya di grup."
@@ -13782,6 +13788,9 @@ msgstr "Label tidak ditemukan."
 msgid "No lead"
 msgstr "Tanpa pemimpin"
 
+msgid "No link in the terminal yet"
+msgstr "Belum ada link di terminal"
+
 msgid "No listening agents"
 msgstr "Tidak ada agen pendengar"
 
@@ -13802,6 +13811,9 @@ msgstr "tanpa login"
 
 msgid "No longer in source"
 msgstr "Tidak lagi ada di sumber"
+
+msgid "No longer needed"
+msgstr "Sudah tidak diperlukan"
 
 msgid "No match"
 msgstr "Tidak ada yang cocok"
@@ -14161,6 +14173,9 @@ msgstr "tanpa kabar"
 msgid "no word for {elapsed}"
 msgstr "tanpa kabar selama {elapsed}"
 
+msgid "No workspace of this project is open to run it in."
+msgstr "Tidak ada workspace proyek ini yang terbuka untuk menjalankannya."
+
 msgid "No workspace run command configured"
 msgstr "Tidak ada perintah run workspace yang dikonfigurasi"
 
@@ -14369,6 +14384,12 @@ msgstr "Belum. Berjalan di macOS dan Linux. Pengguna Windows dapat bergabung ke 
 
 msgid "Note"
 msgstr "Catatan"
+
+msgid "Note for the session"
+msgstr "Catatan untuk sesi"
+
+msgid "Note for the session (optional)"
+msgstr "Catatan untuk sesi (opsional)"
 
 msgid "Notes"
 msgstr "Catatan"
@@ -15176,6 +15197,9 @@ msgstr "Open source.<0/>Aman sejak dirancang."
 msgid "Open System Settings"
 msgstr "Buka System Settings"
 
+msgid "Open terminal"
+msgstr "Buka terminal"
+
 msgid "Open Terminal"
 msgstr "Buka Terminal"
 
@@ -15895,6 +15919,9 @@ msgstr "Tempel kunci API saja"
 
 msgid "Paste attachment"
 msgstr "Tempel lampiran"
+
+msgid "Paste the key"
+msgstr "Tempel kunci"
 
 msgid "Paste this into Paradev CLI:"
 msgstr "Tempel ini ke Paradev CLI:"
@@ -18448,6 +18475,9 @@ msgstr "Jalankan ini di terminal pada host ini dan tempel kunci Anda saat dimint
 msgid "Run in a terminal on this host:"
 msgstr "Jalankan ini di terminal pada host ini:"
 
+msgid "Run in terminal"
+msgstr "Jalankan di terminal"
+
 msgid "Run in Workspace"
 msgstr "Jalankan di Workspace"
 
@@ -18562,6 +18592,9 @@ msgstr "Berjalan sebagai skrip bash di setiap workspace cloud baru sebelum agen 
 msgid "Runs as a bash script when the environment builds. New workspaces start from the result."
 msgstr "Berjalan sebagai skrip bash saat lingkungan di-build. Workspace baru dimulai dari hasilnya."
 
+msgid "Runs in a new terminal tab in {workspaceName}. One line after it reports the outcome here."
+msgstr "Berjalan di tab terminal baru di {workspaceName}. Satu baris akan muncul di sini setelah ada hasilnya."
+
 msgid "Runs inside the Paradev app on that device, so updating it means updating the app there."
 msgstr "Berjalan di dalam aplikasi Paradev di perangkat itu, jadi memperbaruinya berarti memperbarui aplikasi di sana."
 
@@ -18634,6 +18667,9 @@ msgstr "Simpan environment"
 msgid "Save failed: {message}"
 msgstr "Gagal menyimpan: {message}"
 
+msgid "Save in 1Password"
+msgstr "Simpan ke 1Password"
+
 msgid "Save preferences"
 msgstr "Simpan preferensi"
 
@@ -18670,6 +18706,9 @@ msgstr "{name} disimpan, tetapi workspace penyiapannya tidak dapat dimulai: {rea
 
 msgid "Saved from a workspace"
 msgstr "Disimpan dari workspace"
+
+msgid "Saved in 1Password as"
+msgstr "Disimpan ke 1Password sebagai"
 
 msgctxt "Paradev tool"
 msgid "Saved page storage"
@@ -20818,6 +20857,10 @@ msgstr "Dihentikan oleh batas penggunaan"
 msgid "Stopped moving {name}"
 msgstr "Pemindahan {name} dihentikan"
 
+#. placeholder {0}: runResult.exitCode
+msgid "Stopped with error {0}"
+msgstr "Berhenti dengan error {0}"
+
 msgid "Stopped."
 msgstr "Dihentikan."
 
@@ -21745,6 +21788,9 @@ msgstr "Pemasangan berhenti merespons."
 msgid "The job description shifts. Engineers stop being typists with taste and become dispatchers with taste: decomposing work, routing it to fleets, arbitrating conflicts between agents that both touched the same module."
 msgstr "Deskripsi pekerjaannya bergeser. Engineer berhenti menjadi juru ketik berselera dan menjadi pengatur lalu lintas berselera: memecah pekerjaan, mengarahkannya ke armada agen, menengahi konflik antara agen yang sama-sama menyentuh modul yang sama."
 
+msgid "The key goes straight to 1Password. The session only gets an op:// reference."
+msgstr "Kunci langsung masuk ke 1Password. Sesi hanya mendapatkan referensi op://."
+
 msgid "The latest updates, improvements, and new features in Paradev."
 msgstr "Pembaruan, peningkatan, dan fitur baru terkini di Paradev."
 
@@ -21924,6 +21970,9 @@ msgstr "Pabrik perangkat lunak yang menyetir sendiri"
 
 msgid "The server could not be found"
 msgstr "Servernya tidak ditemukan"
+
+msgid "The session that asked is no longer running. The voorman picks it up."
+msgstr "Sesi yang bertanya sudah tidak berjalan lagi. Voorman yang melanjutkan."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Tautan masuk tidak lengkap. Silakan coba lagi."
@@ -23657,6 +23706,9 @@ msgstr "Nilai"
 msgid "Variables"
 msgstr "Variabel"
 
+msgid "Vault"
+msgstr "Brankas"
+
 msgid "Vercel AI Gateway"
 msgstr "Vercel AI Gateway"
 
@@ -23909,6 +23961,9 @@ msgstr "Menunggu Anda"
 #. placeholder {0}: step.label
 msgid "Waits for: {0}"
 msgstr "Menunggu: {0}"
+
+msgid "Waits for: {waitsFor}"
+msgstr "Menunggu: {waitsFor}"
 
 msgid "Waking up workspace"
 msgstr "Membangunkan workspace"

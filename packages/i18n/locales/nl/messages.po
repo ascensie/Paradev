@@ -9610,6 +9610,9 @@ msgstr "Voltooid"
 msgid "Finished · unread"
 msgstr "Klaar · ongelezen"
 
+msgid "Finished without an error"
+msgstr "Klaar zonder fout"
+
 msgid "Finishing the move…"
 msgstr "Verplaatsing afronden…"
 
@@ -11377,6 +11380,9 @@ msgstr "Issue-URL moet overeenkomen met {repoMismatch}."
 
 msgid "Issue…"
 msgstr "Issue…"
+
+msgid "It can be done now"
+msgstr "Het kan nu"
 
 msgid "It can start workspaces and coding agents with your access, also when someone else asks it in a group."
 msgstr "Hij kan met jouw toegang workspaces en codeeragents starten, ook wanneer iemand anders hem dat in een groep vraagt."
@@ -13782,6 +13788,9 @@ msgstr "Geen labels gevonden."
 msgid "No lead"
 msgstr "Geen leider"
 
+msgid "No link in the terminal yet"
+msgstr "Nog geen link in de terminal"
+
 msgid "No listening agents"
 msgstr "Geen luisterende agents"
 
@@ -13802,6 +13811,9 @@ msgstr "geen logins"
 
 msgid "No longer in source"
 msgstr "Niet meer in de bron"
+
+msgid "No longer needed"
+msgstr "Niet meer nodig"
 
 msgid "No match"
 msgstr "Geen overeenkomst"
@@ -14161,6 +14173,9 @@ msgstr "geen bericht"
 msgid "no word for {elapsed}"
 msgstr "geen bericht sinds {elapsed}"
 
+msgid "No workspace of this project is open to run it in."
+msgstr "Er is geen werkruimte van dit project open om het in uit te voeren."
+
 msgid "No workspace run command configured"
 msgstr "Geen run-commando voor de werkruimte geconfigureerd"
 
@@ -14369,6 +14384,12 @@ msgstr "Nog niet. Het draait op macOS en Linux. Windows-gebruikers kunnen zich v
 
 msgid "Note"
 msgstr "Opmerking"
+
+msgid "Note for the session"
+msgstr "Opmerking voor de sessie"
+
+msgid "Note for the session (optional)"
+msgstr "Opmerking voor de sessie (optioneel)"
 
 msgid "Notes"
 msgstr "Notities"
@@ -15176,6 +15197,9 @@ msgstr "Open source.<0/>Veilig door ontwerp."
 msgid "Open System Settings"
 msgstr "Systeeminstellingen openen"
 
+msgid "Open terminal"
+msgstr "Terminal openen"
+
 msgid "Open Terminal"
 msgstr "Terminal openen"
 
@@ -15895,6 +15919,9 @@ msgstr "In plaats daarvan een API-sleutel plakken"
 
 msgid "Paste attachment"
 msgstr "Bijlage plakken"
+
+msgid "Paste the key"
+msgstr "Sleutel plakken"
 
 msgid "Paste this into Paradev CLI:"
 msgstr "Plak dit in de Paradev-CLI:"
@@ -18448,6 +18475,9 @@ msgstr "Voer dit uit in een terminal op deze host en plak je sleutel wanneer daa
 msgid "Run in a terminal on this host:"
 msgstr "Voer dit uit in een terminal op deze host:"
 
+msgid "Run in terminal"
+msgstr "Uitvoeren in terminal"
+
 msgid "Run in Workspace"
 msgstr "Uitvoeren in werkruimte"
 
@@ -18562,6 +18592,9 @@ msgstr "Wordt als bash-script uitgevoerd in elke nieuwe cloudwerkruimte voordat 
 msgid "Runs as a bash script when the environment builds. New workspaces start from the result."
 msgstr "Wordt als bash-script uitgevoerd wanneer de omgeving wordt gebouwd. Nieuwe werkruimtes starten vanuit het resultaat."
 
+msgid "Runs in a new terminal tab in {workspaceName}. One line after it reports the outcome here."
+msgstr "Draait in een nieuw terminaltabblad in {workspaceName}. Een regel erachter meldt de uitkomst hier."
+
 msgid "Runs inside the Paradev app on that device, so updating it means updating the app there."
 msgstr "Draait in de Paradev-app op dat apparaat, dus bijwerken betekent de app daar bijwerken."
 
@@ -18634,6 +18667,9 @@ msgstr "Omgeving opslaan"
 msgid "Save failed: {message}"
 msgstr "Opslaan mislukt: {message}"
 
+msgid "Save in 1Password"
+msgstr "Opslaan in 1Password"
+
 msgid "Save preferences"
 msgstr "Voorkeuren opslaan"
 
@@ -18670,6 +18706,9 @@ msgstr "{name} opgeslagen, maar de setup-workspace kon niet starten: {reason}"
 
 msgid "Saved from a workspace"
 msgstr "Opgeslagen vanuit een werkruimte"
+
+msgid "Saved in 1Password as"
+msgstr "Opgeslagen in 1Password als"
 
 msgctxt "Paradev tool"
 msgid "Saved page storage"
@@ -20818,6 +20857,10 @@ msgstr "Gestopt door de gebruikslimiet"
 msgid "Stopped moving {name}"
 msgstr "Verplaatsen van {name} gestopt"
 
+#. placeholder {0}: runResult.exitCode
+msgid "Stopped with error {0}"
+msgstr "Gestopt met fout {0}"
+
 msgid "Stopped."
 msgstr "Gestopt."
 
@@ -21745,6 +21788,9 @@ msgstr "De installatie reageert niet meer."
 msgid "The job description shifts. Engineers stop being typists with taste and become dispatchers with taste: decomposing work, routing it to fleets, arbitrating conflicts between agents that both touched the same module."
 msgstr "De functieomschrijving verschuift. Engineers zijn geen typisten met smaak meer, maar dispatchers met smaak: werk opdelen, het naar vloten routeren, en conflicten beslechten tussen agents die dezelfde module aanraakten."
 
+msgid "The key goes straight to 1Password. The session only gets an op:// reference."
+msgstr "De sleutel gaat direct naar 1Password. De sessie krijgt alleen een op://-verwijzing."
+
 msgid "The latest updates, improvements, and new features in Paradev."
 msgstr "De nieuwste updates, verbeteringen en functies in Paradev."
 
@@ -21924,6 +21970,9 @@ msgstr "De zelfrijdende softwarefabriek"
 
 msgid "The server could not be found"
 msgstr "De server is niet gevonden"
+
+msgid "The session that asked is no longer running. The voorman picks it up."
+msgstr "De sessie die het vroeg, draait niet meer. De voorman neemt het over."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "De inloglink was onvolledig. Probeer het opnieuw."
@@ -23657,6 +23706,9 @@ msgstr "Waarde"
 msgid "Variables"
 msgstr "Variabelen"
 
+msgid "Vault"
+msgstr "Kluis"
+
 msgid "Vercel AI Gateway"
 msgstr "Vercel AI Gateway"
 
@@ -23909,6 +23961,9 @@ msgstr "Wacht op jou"
 #. placeholder {0}: step.label
 msgid "Waits for: {0}"
 msgstr "Wacht op: {0}"
+
+msgid "Waits for: {waitsFor}"
+msgstr "Wacht op: {waitsFor}"
 
 msgid "Waking up workspace"
 msgstr "Werkruimte wordt gewekt"

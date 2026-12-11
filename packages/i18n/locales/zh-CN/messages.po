@@ -9610,6 +9610,9 @@ msgstr "已完成"
 msgid "Finished · unread"
 msgstr "已完成 · 未读"
 
+msgid "Finished without an error"
+msgstr "已完成，没有出错"
+
 msgid "Finishing the move…"
 msgstr "正在完成移动…"
 
@@ -11377,6 +11380,9 @@ msgstr "议题URL必须匹配{repoMismatch}。"
 
 msgid "Issue…"
 msgstr "议题…"
+
+msgid "It can be done now"
+msgstr "现在可以执行"
 
 msgid "It can start workspaces and coding agents with your access, also when someone else asks it in a group."
 msgstr "它可以使用你的访问权限启动工作区和编码智能体，即使是群组中的其他人提出请求。"
@@ -13782,6 +13788,9 @@ msgstr "未找到标签。"
 msgid "No lead"
 msgstr "无负责人"
 
+msgid "No link in the terminal yet"
+msgstr "终端中还没有链接"
+
 msgid "No listening agents"
 msgstr "没有监听智能体"
 
@@ -13802,6 +13811,9 @@ msgstr "无登录信息"
 
 msgid "No longer in source"
 msgstr "已不在来源中"
+
+msgid "No longer needed"
+msgstr "不再需要"
 
 msgid "No match"
 msgstr "无匹配项"
@@ -14161,6 +14173,9 @@ msgstr "无消息"
 msgid "no word for {elapsed}"
 msgstr "{elapsed} 无消息"
 
+msgid "No workspace of this project is open to run it in."
+msgstr "没有打开此项目的工作区可用于运行它。"
+
 msgid "No workspace run command configured"
 msgstr "未配置工作区运行命令"
 
@@ -14369,6 +14384,12 @@ msgstr "暂不支持。目前支持 macOS 和 Linux。Windows 用户可以通过
 
 msgid "Note"
 msgstr "注意"
+
+msgid "Note for the session"
+msgstr "给会话的备注"
+
+msgid "Note for the session (optional)"
+msgstr "给会话的备注（可选）"
 
 msgid "Notes"
 msgstr "笔记"
@@ -15176,6 +15197,9 @@ msgstr "开源。<0/>安全源于设计。"
 msgid "Open System Settings"
 msgstr "打开系统设置"
 
+msgid "Open terminal"
+msgstr "打开终端"
+
 msgid "Open Terminal"
 msgstr "打开终端"
 
@@ -15895,6 +15919,9 @@ msgstr "改为粘贴 API 密钥"
 
 msgid "Paste attachment"
 msgstr "粘贴附件"
+
+msgid "Paste the key"
+msgstr "粘贴密钥"
 
 msgid "Paste this into Paradev CLI:"
 msgstr "把它粘贴到Paradev CLI："
@@ -18448,6 +18475,9 @@ msgstr "在此主机的终端中运行，出现提示时粘贴你的密钥："
 msgid "Run in a terminal on this host:"
 msgstr "在此主机的终端中运行："
 
+msgid "Run in terminal"
+msgstr "在终端中运行"
+
 msgid "Run in Workspace"
 msgstr "在工作区中运行"
 
@@ -18562,6 +18592,9 @@ msgstr "在每个新的云端工作区中、智能体启动之前，作为bash�
 msgid "Runs as a bash script when the environment builds. New workspaces start from the result."
 msgstr "在构建环境时作为bash脚本运行。新工作区从构建结果开始。"
 
+msgid "Runs in a new terminal tab in {workspaceName}. One line after it reports the outcome here."
+msgstr "在 {workspaceName} 中的新终端标签页运行。有结果后会在这里显示一行。"
+
 msgid "Runs inside the Paradev app on that device, so updating it means updating the app there."
 msgstr "运行在该设备的 Paradev 应用内，因此更新它意味着更新那台设备上的应用。"
 
@@ -18634,6 +18667,9 @@ msgstr "保存环境"
 msgid "Save failed: {message}"
 msgstr "保存失败：{message}"
 
+msgid "Save in 1Password"
+msgstr "保存到 1Password"
+
 msgid "Save preferences"
 msgstr "保存偏好设置"
 
@@ -18670,6 +18706,9 @@ msgstr "已保存 {name}，但其设置工作区无法启动：{reason}"
 
 msgid "Saved from a workspace"
 msgstr "从工作区保存"
+
+msgid "Saved in 1Password as"
+msgstr "已保存到 1Password，名称为"
 
 msgctxt "Paradev tool"
 msgid "Saved page storage"
@@ -20818,6 +20857,10 @@ msgstr "因使用上限而停止"
 msgid "Stopped moving {name}"
 msgstr "已停止移动 {name}"
 
+#. placeholder {0}: runResult.exitCode
+msgid "Stopped with error {0}"
+msgstr "已停止，错误 {0}"
+
 msgid "Stopped."
 msgstr "已停止。"
 
@@ -21745,6 +21788,9 @@ msgstr "安装已停止响应。"
 msgid "The job description shifts. Engineers stop being typists with taste and become dispatchers with taste: decomposing work, routing it to fleets, arbitrating conflicts between agents that both touched the same module."
 msgstr "岗位描述变了。工程师不再是有品味的打字员，而成了有品味的调度员：拆解工作、分派给智能体集群、在两个改了同一个模块的智能体之间做裁决。"
 
+msgid "The key goes straight to 1Password. The session only gets an op:// reference."
+msgstr "密钥会直接发送到 1Password。会话只会得到一个 op:// 引用。"
+
 msgid "The latest updates, improvements, and new features in Paradev."
 msgstr "Paradev 的最新更新、改进与新功能。"
 
@@ -21924,6 +21970,9 @@ msgstr "自动驾驶的软件工厂"
 
 msgid "The server could not be found"
 msgstr "找不到服务器"
+
+msgid "The session that asked is no longer running. The voorman picks it up."
+msgstr "提问的会话已不再运行。voorman 会接手处理。"
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "登录链接不完整。请重试。"
@@ -23657,6 +23706,9 @@ msgstr "值"
 msgid "Variables"
 msgstr "变量"
 
+msgid "Vault"
+msgstr "保管库"
+
 msgid "Vercel AI Gateway"
 msgstr "Vercel AI Gateway"
 
@@ -23909,6 +23961,9 @@ msgstr "正在等你"
 #. placeholder {0}: step.label
 msgid "Waits for: {0}"
 msgstr "等待：{0}"
+
+msgid "Waits for: {waitsFor}"
+msgstr "等待：{waitsFor}"
 
 msgid "Waking up workspace"
 msgstr "正在唤醒工作区"

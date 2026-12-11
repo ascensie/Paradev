@@ -9610,6 +9610,9 @@ msgstr "Đã xong"
 msgid "Finished · unread"
 msgstr "Đã xong · chưa đọc"
 
+msgid "Finished without an error"
+msgstr "Đã xong, không có lỗi"
+
 msgid "Finishing the move…"
 msgstr "Đang hoàn tất việc chuyển…"
 
@@ -11377,6 +11380,9 @@ msgstr "URL của issue phải khớp với {repoMismatch}."
 
 msgid "Issue…"
 msgstr "Issue…"
+
+msgid "It can be done now"
+msgstr "Giờ đã có thể làm"
 
 msgid "It can start workspaces and coding agents with your access, also when someone else asks it in a group."
 msgstr "Nó có thể khởi tạo workspace và agent lập trình bằng quyền truy cập của bạn, kể cả khi người khác yêu cầu nó trong nhóm."
@@ -13782,6 +13788,9 @@ msgstr "Không tìm thấy nhãn."
 msgid "No lead"
 msgstr "Không có người phụ trách"
 
+msgid "No link in the terminal yet"
+msgstr "Terminal chưa có liên kết nào"
+
 msgid "No listening agents"
 msgstr "Không có tác nhân lắng nghe"
 
@@ -13802,6 +13811,9 @@ msgstr "không có đăng nhập"
 
 msgid "No longer in source"
 msgstr "Không còn trong nguồn"
+
+msgid "No longer needed"
+msgstr "Không còn cần nữa"
 
 msgid "No match"
 msgstr "Không khớp"
@@ -14161,6 +14173,9 @@ msgstr "không có tin"
 msgid "no word for {elapsed}"
 msgstr "không có tin trong {elapsed}"
 
+msgid "No workspace of this project is open to run it in."
+msgstr "Không có workspace nào của dự án này đang mở để chạy việc này."
+
 msgid "No workspace run command configured"
 msgstr "Chưa cấu hình lệnh chạy cho workspace"
 
@@ -14369,6 +14384,12 @@ msgstr "Chưa. Hiện chạy trên macOS và Linux. Người dùng Windows có t
 
 msgid "Note"
 msgstr "Lưu ý"
+
+msgid "Note for the session"
+msgstr "Ghi chú cho phiên"
+
+msgid "Note for the session (optional)"
+msgstr "Ghi chú cho phiên (không bắt buộc)"
 
 msgid "Notes"
 msgstr "Ghi chú"
@@ -15176,6 +15197,9 @@ msgstr "Mã nguồn mở.<0/>Bảo mật ngay từ thiết kế."
 msgid "Open System Settings"
 msgstr "Mở System Settings"
 
+msgid "Open terminal"
+msgstr "Mở terminal"
+
 msgid "Open Terminal"
 msgstr "Mở terminal"
 
@@ -15895,6 +15919,9 @@ msgstr "Dán khóa API thay thế"
 
 msgid "Paste attachment"
 msgstr "Dán tệp đính kèm"
+
+msgid "Paste the key"
+msgstr "Dán khóa"
 
 msgid "Paste this into Paradev CLI:"
 msgstr "Dán mã này vào Paradev CLI:"
@@ -18448,6 +18475,9 @@ msgstr "Chạy lệnh này trong terminal trên host này và dán khóa khi đ�
 msgid "Run in a terminal on this host:"
 msgstr "Chạy lệnh này trong terminal trên host này:"
 
+msgid "Run in terminal"
+msgstr "Chạy trong terminal"
+
 msgid "Run in Workspace"
 msgstr "Chạy trong workspace"
 
@@ -18562,6 +18592,9 @@ msgstr "Chạy dưới dạng script bash trong mỗi workspace cloud mới trư
 msgid "Runs as a bash script when the environment builds. New workspaces start from the result."
 msgstr "Chạy dưới dạng script bash khi build môi trường. Workspace mới bắt đầu từ kết quả đó."
 
+msgid "Runs in a new terminal tab in {workspaceName}. One line after it reports the outcome here."
+msgstr "Chạy trong một tab terminal mới ở {workspaceName}. Khi có kết quả, một dòng sẽ hiện ra ở đây."
+
 msgid "Runs inside the Paradev app on that device, so updating it means updating the app there."
 msgstr "Chạy bên trong ứng dụng Paradev trên thiết bị đó, nên cập nhật nó nghĩa là cập nhật ứng dụng ở đó."
 
@@ -18634,6 +18667,9 @@ msgstr "Lưu môi trường"
 msgid "Save failed: {message}"
 msgstr "Lưu thất bại: {message}"
 
+msgid "Save in 1Password"
+msgstr "Lưu vào 1Password"
+
 msgid "Save preferences"
 msgstr "Lưu tùy chọn"
 
@@ -18670,6 +18706,9 @@ msgstr "Đã lưu {name}, nhưng không thể khởi động workspace thiết l
 
 msgid "Saved from a workspace"
 msgstr "Được lưu từ một workspace"
+
+msgid "Saved in 1Password as"
+msgstr "Đã lưu vào 1Password với tên"
 
 msgctxt "Paradev tool"
 msgid "Saved page storage"
@@ -20818,6 +20857,10 @@ msgstr "Đã dừng do giới hạn sử dụng"
 msgid "Stopped moving {name}"
 msgstr "Đã dừng chuyển {name}"
 
+#. placeholder {0}: runResult.exitCode
+msgid "Stopped with error {0}"
+msgstr "Đã dừng với lỗi {0}"
+
 msgid "Stopped."
 msgstr "Đã dừng."
 
@@ -21745,6 +21788,9 @@ msgstr "Quá trình cài đặt đã ngừng phản hồi."
 msgid "The job description shifts. Engineers stop being typists with taste and become dispatchers with taste: decomposing work, routing it to fleets, arbitrating conflicts between agents that both touched the same module."
 msgstr "Mô tả công việc thay đổi. Kỹ sư thôi làm thợ gõ phím có gu và trở thành người điều phối có gu: chia nhỏ công việc, phân về các đội agent, phân xử xung đột giữa những agent cùng chạm vào một module."
 
+msgid "The key goes straight to 1Password. The session only gets an op:// reference."
+msgstr "Khóa được gửi thẳng tới 1Password. Phiên chỉ nhận được một tham chiếu op://."
+
 msgid "The latest updates, improvements, and new features in Paradev."
 msgstr "Các cập nhật, cải tiến và tính năng mới nhất trong Paradev."
 
@@ -21924,6 +21970,9 @@ msgstr "Nhà máy phần mềm tự vận hành"
 
 msgid "The server could not be found"
 msgstr "Không tìm thấy server"
+
+msgid "The session that asked is no longer running. The voorman picks it up."
+msgstr "Phiên đã hỏi không còn chạy nữa. Voorman sẽ xử lý tiếp."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Liên kết đăng nhập không đầy đủ. Vui lòng thử lại."
@@ -23657,6 +23706,9 @@ msgstr "Giá trị"
 msgid "Variables"
 msgstr "Biến"
 
+msgid "Vault"
+msgstr "Kho"
+
 msgid "Vercel AI Gateway"
 msgstr "Vercel AI Gateway"
 
@@ -23909,6 +23961,9 @@ msgstr "Đang chờ bạn"
 #. placeholder {0}: step.label
 msgid "Waits for: {0}"
 msgstr "Đang chờ: {0}"
+
+msgid "Waits for: {waitsFor}"
+msgstr "Đang chờ: {waitsFor}"
 
 msgid "Waking up workspace"
 msgstr "Đang đánh thức workspace"

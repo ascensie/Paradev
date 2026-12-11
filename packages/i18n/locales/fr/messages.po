@@ -9610,6 +9610,9 @@ msgstr "Terminé"
 msgid "Finished · unread"
 msgstr "Terminé · non lu"
 
+msgid "Finished without an error"
+msgstr "Terminé sans erreur"
+
 msgid "Finishing the move…"
 msgstr "Finalisation du déplacement…"
 
@@ -11377,6 +11380,9 @@ msgstr "L'URL de l'issue doit correspondre à {repoMismatch}."
 
 msgid "Issue…"
 msgstr "Issue…"
+
+msgid "It can be done now"
+msgstr "Peut être fait maintenant"
 
 msgid "It can start workspaces and coding agents with your access, also when someone else asks it in a group."
 msgstr "Il peut lancer des espaces de travail et des agents de code avec votre accès, y compris quand quelqu'un d'autre le lui demande dans un groupe."
@@ -13782,6 +13788,9 @@ msgstr "Aucune étiquette trouvée."
 msgid "No lead"
 msgstr "Aucun responsable"
 
+msgid "No link in the terminal yet"
+msgstr "Pas encore de lien dans le terminal"
+
 msgid "No listening agents"
 msgstr "Aucun agent à l’écoute"
 
@@ -13802,6 +13811,9 @@ msgstr "aucun identifiant"
 
 msgid "No longer in source"
 msgstr "Plus dans la source"
+
+msgid "No longer needed"
+msgstr "Plus nécessaire"
 
 msgid "No match"
 msgstr "Aucune correspondance"
@@ -14161,6 +14173,9 @@ msgstr "sans nouvelles"
 msgid "no word for {elapsed}"
 msgstr "sans nouvelles depuis {elapsed}"
 
+msgid "No workspace of this project is open to run it in."
+msgstr "Aucun espace de travail de ce projet n'est ouvert pour l'exécuter."
+
 msgid "No workspace run command configured"
 msgstr "Aucune commande d'exécution configurée pour l'espace de travail"
 
@@ -14369,6 +14384,12 @@ msgstr "Pas encore. Il fonctionne sous macOS et Linux. Les utilisateurs Windows 
 
 msgid "Note"
 msgstr "Remarque"
+
+msgid "Note for the session"
+msgstr "Remarque pour la session"
+
+msgid "Note for the session (optional)"
+msgstr "Remarque pour la session (facultatif)"
 
 msgid "Notes"
 msgstr "Notes"
@@ -15176,6 +15197,9 @@ msgstr "Open source.<0/>Sécurisé dès la conception."
 msgid "Open System Settings"
 msgstr "Ouvrir les Réglages Système"
 
+msgid "Open terminal"
+msgstr "Ouvrir le terminal"
+
 msgid "Open Terminal"
 msgstr "Ouvrir le terminal"
 
@@ -15895,6 +15919,9 @@ msgstr "Coller plutôt une clé API"
 
 msgid "Paste attachment"
 msgstr "Coller la pièce jointe"
+
+msgid "Paste the key"
+msgstr "Coller la clé"
 
 msgid "Paste this into Paradev CLI:"
 msgstr "Collez ceci dans la CLI Paradev :"
@@ -18448,6 +18475,9 @@ msgstr "Exécutez ceci dans un terminal sur cet hôte et collez votre clé quand
 msgid "Run in a terminal on this host:"
 msgstr "Exécutez ceci dans un terminal sur cet hôte :"
 
+msgid "Run in terminal"
+msgstr "Exécuter dans le terminal"
+
 msgid "Run in Workspace"
 msgstr "Exécuter dans un espace de travail"
 
@@ -18562,6 +18592,9 @@ msgstr "S'exécute comme script bash dans chaque nouvel espace de travail cloud,
 msgid "Runs as a bash script when the environment builds. New workspaces start from the result."
 msgstr "S'exécute comme script bash lors de la compilation de l'environnement. Les nouveaux espaces de travail partent du résultat."
 
+msgid "Runs in a new terminal tab in {workspaceName}. One line after it reports the outcome here."
+msgstr "S'exécute dans un nouvel onglet de terminal dans {workspaceName}. Une ligne s'affichera ici une fois le résultat connu."
+
 msgid "Runs inside the Paradev app on that device, so updating it means updating the app there."
 msgstr "S'exécute dans l'application Paradev de cet appareil ; le mettre à jour revient à mettre à jour l'application là-bas."
 
@@ -18634,6 +18667,9 @@ msgstr "Enregistrer l’environnement"
 msgid "Save failed: {message}"
 msgstr "Échec de l'enregistrement : {message}"
 
+msgid "Save in 1Password"
+msgstr "Enregistrer dans 1Password"
+
 msgid "Save preferences"
 msgstr "Enregistrer les préférences"
 
@@ -18670,6 +18706,9 @@ msgstr "{name} enregistré, mais son espace de travail de configuration n’a pa
 
 msgid "Saved from a workspace"
 msgstr "Enregistré depuis un espace de travail"
+
+msgid "Saved in 1Password as"
+msgstr "Enregistré dans 1Password sous"
 
 msgctxt "Paradev tool"
 msgid "Saved page storage"
@@ -20818,6 +20857,10 @@ msgstr "Arrêté par la limite d'utilisation"
 msgid "Stopped moving {name}"
 msgstr "Déplacement de {name} arrêté"
 
+#. placeholder {0}: runResult.exitCode
+msgid "Stopped with error {0}"
+msgstr "Arrêté avec l'erreur {0}"
+
 msgid "Stopped."
 msgstr "Arrêté."
 
@@ -21745,6 +21788,9 @@ msgstr "L'installation ne répond plus."
 msgid "The job description shifts. Engineers stop being typists with taste and become dispatchers with taste: decomposing work, routing it to fleets, arbitrating conflicts between agents that both touched the same module."
 msgstr "La fiche de poste change. Les ingénieurs cessent d'être des dactylos avec du goût pour devenir des répartiteurs avec du goût : découper le travail, l'acheminer vers des flottes, arbitrer les conflits entre agents qui ont touché le même module."
 
+msgid "The key goes straight to 1Password. The session only gets an op:// reference."
+msgstr "La clé va directement dans 1Password. La session reçoit seulement une référence op://."
+
 msgid "The latest updates, improvements, and new features in Paradev."
 msgstr "Les dernières mises à jour, améliorations et nouveautés de Paradev."
 
@@ -21924,6 +21970,9 @@ msgstr "L'usine logicielle autonome"
 
 msgid "The server could not be found"
 msgstr "Le serveur est introuvable"
+
+msgid "The session that asked is no longer running. The voorman picks it up."
+msgstr "La session qui a demandé n'est plus en cours d'exécution. Le voorman prend le relais."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Le lien de connexion était incomplet. Veuillez réessayer."
@@ -23657,6 +23706,9 @@ msgstr "Valeur"
 msgid "Variables"
 msgstr "Variables"
 
+msgid "Vault"
+msgstr "Coffre"
+
 msgid "Vercel AI Gateway"
 msgstr "Vercel AI Gateway"
 
@@ -23909,6 +23961,9 @@ msgstr "Vous attend"
 #. placeholder {0}: step.label
 msgid "Waits for: {0}"
 msgstr "Attend : {0}"
+
+msgid "Waits for: {waitsFor}"
+msgstr "Attend : {waitsFor}"
 
 msgid "Waking up workspace"
 msgstr "Réveil de l’espace de travail"

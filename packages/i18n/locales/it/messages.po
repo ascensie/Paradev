@@ -9610,6 +9610,9 @@ msgstr "Completato"
 msgid "Finished · unread"
 msgstr "Terminato · non letto"
 
+msgid "Finished without an error"
+msgstr "Finito senza errori"
+
 msgid "Finishing the move…"
 msgstr "Completamento dello spostamento…"
 
@@ -11377,6 +11380,9 @@ msgstr "L'URL della issue deve corrispondere a {repoMismatch}."
 
 msgid "Issue…"
 msgstr "Issue…"
+
+msgid "It can be done now"
+msgstr "Si può fare adesso"
 
 msgid "It can start workspaces and coding agents with your access, also when someone else asks it in a group."
 msgstr "Può avviare workspace e agenti di programmazione con il tuo accesso, anche quando glielo chiede qualcun altro in un gruppo."
@@ -13782,6 +13788,9 @@ msgstr "Nessuna etichetta trovata."
 msgid "No lead"
 msgstr "Nessun responsabile"
 
+msgid "No link in the terminal yet"
+msgstr "Ancora nessun link nel terminale"
+
 msgid "No listening agents"
 msgstr "Nessun agente in ascolto"
 
@@ -13802,6 +13811,9 @@ msgstr "nessun accesso"
 
 msgid "No longer in source"
 msgstr "Non più nella sorgente"
+
+msgid "No longer needed"
+msgstr "Non più necessario"
 
 msgid "No match"
 msgstr "Nessuna corrispondenza"
@@ -14161,6 +14173,9 @@ msgstr "nessuna notizia"
 msgid "no word for {elapsed}"
 msgstr "nessuna notizia da {elapsed}"
 
+msgid "No workspace of this project is open to run it in."
+msgstr "Nessun workspace di questo progetto è aperto per eseguirlo."
+
 msgid "No workspace run command configured"
 msgstr "Nessun comando di esecuzione del workspace configurato"
 
@@ -14369,6 +14384,12 @@ msgstr "Non ancora. Funziona su macOS e Linux. Gli utenti Windows possono iscriv
 
 msgid "Note"
 msgstr "Nota"
+
+msgid "Note for the session"
+msgstr "Nota per la sessione"
+
+msgid "Note for the session (optional)"
+msgstr "Nota per la sessione (facoltativo)"
 
 msgid "Notes"
 msgstr "Note"
@@ -15176,6 +15197,9 @@ msgstr "Open source.<0/>Sicuro fin dalla progettazione."
 msgid "Open System Settings"
 msgstr "Apri Impostazioni di Sistema"
 
+msgid "Open terminal"
+msgstr "Apri terminale"
+
 msgid "Open Terminal"
 msgstr "Apri il terminale"
 
@@ -15895,6 +15919,9 @@ msgstr "Incolla invece una chiave API"
 
 msgid "Paste attachment"
 msgstr "Incolla allegato"
+
+msgid "Paste the key"
+msgstr "Incolla la chiave"
 
 msgid "Paste this into Paradev CLI:"
 msgstr "Incolla questo nella CLI di Paradev:"
@@ -18448,6 +18475,9 @@ msgstr "Esegui questo in un terminale su questo host e incolla la chiave quando 
 msgid "Run in a terminal on this host:"
 msgstr "Esegui questo in un terminale su questo host:"
 
+msgid "Run in terminal"
+msgstr "Esegui nel terminale"
+
 msgid "Run in Workspace"
 msgstr "Esegui nel workspace"
 
@@ -18562,6 +18592,9 @@ msgstr "Viene eseguito come script bash in ogni nuovo workspace cloud prima dell
 msgid "Runs as a bash script when the environment builds. New workspaces start from the result."
 msgstr "Viene eseguito come script bash quando l'ambiente viene compilato. I nuovi workspace partono dal risultato."
 
+msgid "Runs in a new terminal tab in {workspaceName}. One line after it reports the outcome here."
+msgstr "Viene eseguito in una nuova scheda del terminale in {workspaceName}. Una riga comparirà qui quando si conoscerà il risultato."
+
 msgid "Runs inside the Paradev app on that device, so updating it means updating the app there."
 msgstr "Viene eseguito nell'app Paradev su quel dispositivo, quindi aggiornarlo significa aggiornare l'app lì."
 
@@ -18634,6 +18667,9 @@ msgstr "Salva ambiente"
 msgid "Save failed: {message}"
 msgstr "Salvataggio non riuscito: {message}"
 
+msgid "Save in 1Password"
+msgstr "Salva in 1Password"
+
 msgid "Save preferences"
 msgstr "Salva le preferenze"
 
@@ -18670,6 +18706,9 @@ msgstr "{name} salvato, ma non è stato possibile avviare il workspace di config
 
 msgid "Saved from a workspace"
 msgstr "Salvato da un workspace"
+
+msgid "Saved in 1Password as"
+msgstr "Salvato in 1Password come"
 
 msgctxt "Paradev tool"
 msgid "Saved page storage"
@@ -20818,6 +20857,10 @@ msgstr "Fermato dal limite di utilizzo"
 msgid "Stopped moving {name}"
 msgstr "Spostamento di {name} interrotto"
 
+#. placeholder {0}: runResult.exitCode
+msgid "Stopped with error {0}"
+msgstr "Interrotto con errore {0}"
+
 msgid "Stopped."
 msgstr "Interrotto."
 
@@ -21745,6 +21788,9 @@ msgstr "L'installazione non risponde più."
 msgid "The job description shifts. Engineers stop being typists with taste and become dispatchers with taste: decomposing work, routing it to fleets, arbitrating conflicts between agents that both touched the same module."
 msgstr "La descrizione del lavoro cambia. Gli ingegneri smettono di essere dattilografi con gusto e diventano dispatcher con gusto: scompongono il lavoro, lo instradano alle flotte, arbitrano i conflitti tra agenti che hanno toccato lo stesso modulo."
 
+msgid "The key goes straight to 1Password. The session only gets an op:// reference."
+msgstr "La chiave va direttamente a 1Password. La sessione riceve solo un riferimento op://."
+
 msgid "The latest updates, improvements, and new features in Paradev."
 msgstr "Gli ultimi aggiornamenti, miglioramenti e nuove funzionalità di Paradev."
 
@@ -21924,6 +21970,9 @@ msgstr "La fabbrica di software a guida autonoma"
 
 msgid "The server could not be found"
 msgstr "Impossibile trovare il server"
+
+msgid "The session that asked is no longer running. The voorman picks it up."
+msgstr "La sessione che ha chiesto non è più in esecuzione. Il voorman se ne occupa."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Il link di accesso era incompleto. Riprova."
@@ -23657,6 +23706,9 @@ msgstr "Valore"
 msgid "Variables"
 msgstr "Variabili"
 
+msgid "Vault"
+msgstr "Cassaforte"
+
 msgid "Vercel AI Gateway"
 msgstr "Vercel AI Gateway"
 
@@ -23909,6 +23961,9 @@ msgstr "Aspetta te"
 #. placeholder {0}: step.label
 msgid "Waits for: {0}"
 msgstr "In attesa di: {0}"
+
+msgid "Waits for: {waitsFor}"
+msgstr "In attesa di: {waitsFor}"
 
 msgid "Waking up workspace"
 msgstr "Riattivazione del workspace"

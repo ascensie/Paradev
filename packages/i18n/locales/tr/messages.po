@@ -9610,6 +9610,9 @@ msgstr "Tamamlandı"
 msgid "Finished · unread"
 msgstr "Tamamlandı · okunmadı"
 
+msgid "Finished without an error"
+msgstr "Hata olmadan tamamlandı"
+
 msgid "Finishing the move…"
 msgstr "Taşıma tamamlanıyor…"
 
@@ -11377,6 +11380,9 @@ msgstr "Issue URL'si {repoMismatch} ile eşleşmeli."
 
 msgid "Issue…"
 msgstr "Issue…"
+
+msgid "It can be done now"
+msgstr "Artık yapılabilir"
 
 msgid "It can start workspaces and coding agents with your access, also when someone else asks it in a group."
 msgstr "Bir grupta başka biri istediğinde de, sizin erişiminizle çalışma alanları ve kodlama ajanları başlatabilir."
@@ -13782,6 +13788,9 @@ msgstr "Etiket bulunamadı."
 msgid "No lead"
 msgstr "Lider yok"
 
+msgid "No link in the terminal yet"
+msgstr "Terminalde henüz bağlantı yok"
+
 msgid "No listening agents"
 msgstr "Dinleyen ajan yok"
 
@@ -13802,6 +13811,9 @@ msgstr "oturum bilgisi yok"
 
 msgid "No longer in source"
 msgstr "Artık kaynakta yok"
+
+msgid "No longer needed"
+msgstr "Artık gerekli değil"
 
 msgid "No match"
 msgstr "Eşleşme yok"
@@ -14161,6 +14173,9 @@ msgstr "haber yok"
 msgid "no word for {elapsed}"
 msgstr "{elapsed} süredir haber yok"
 
+msgid "No workspace of this project is open to run it in."
+msgstr "Bu projenin çalışır durumda bir çalışma alanı yok, bu yüzden çalıştırılamıyor."
+
 msgid "No workspace run command configured"
 msgstr "Yapılandırılmış çalışma alanı çalıştırma komutu yok"
 
@@ -14369,6 +14384,12 @@ msgstr "Henüz değil. macOS ve Linux'ta çalışır. Windows kullanıcıları i
 
 msgid "Note"
 msgstr "Not"
+
+msgid "Note for the session"
+msgstr "Oturum için not"
+
+msgid "Note for the session (optional)"
+msgstr "Oturum için not (isteğe bağlı)"
 
 msgid "Notes"
 msgstr "Notlar"
@@ -15176,6 +15197,9 @@ msgstr "Açık kaynak.<0/>Tasarımdan itibaren güvenli."
 msgid "Open System Settings"
 msgstr "Sistem Ayarları'nı aç"
 
+msgid "Open terminal"
+msgstr "Terminali aç"
+
 msgid "Open Terminal"
 msgstr "Terminali aç"
 
@@ -15895,6 +15919,9 @@ msgstr "Bunun yerine bir API anahtarı yapıştır"
 
 msgid "Paste attachment"
 msgstr "Eki yapıştır"
+
+msgid "Paste the key"
+msgstr "Anahtarı yapıştır"
 
 msgid "Paste this into Paradev CLI:"
 msgstr "Bunu Paradev CLI'ye yapıştırın:"
@@ -18448,6 +18475,9 @@ msgstr "Bunu bu host'taki bir terminalde çalıştırın ve istendiğinde anahta
 msgid "Run in a terminal on this host:"
 msgstr "Bunu bu host'taki bir terminalde çalıştırın:"
 
+msgid "Run in terminal"
+msgstr "Terminalde çalıştır"
+
 msgid "Run in Workspace"
 msgstr "Çalışma alanında çalıştır"
 
@@ -18562,6 +18592,9 @@ msgstr "Ajanlar başlamadan önce her yeni bulut çalışma alanında bash beti�
 msgid "Runs as a bash script when the environment builds. New workspaces start from the result."
 msgstr "Ortam derlenirken bash betiği olarak çalışır. Yeni çalışma alanları bu sonuçtan başlar."
 
+msgid "Runs in a new terminal tab in {workspaceName}. One line after it reports the outcome here."
+msgstr "{workspaceName} içinde yeni bir terminal sekmesinde çalışır. Sonuç gelince burada bir satır görünür."
+
 msgid "Runs inside the Paradev app on that device, so updating it means updating the app there."
 msgstr "O cihazdaki Paradev uygulamasının içinde çalışır; bu yüzden güncellemek, oradaki uygulamayı güncellemek demektir."
 
@@ -18634,6 +18667,9 @@ msgstr "Ortamı kaydet"
 msgid "Save failed: {message}"
 msgstr "Kaydedilemedi: {message}"
 
+msgid "Save in 1Password"
+msgstr "1Password'a kaydet"
+
 msgid "Save preferences"
 msgstr "Tercihleri kaydet"
 
@@ -18670,6 +18706,9 @@ msgstr "{name} kaydedildi, ancak kurulum çalışma alanı başlatılamadı: {re
 
 msgid "Saved from a workspace"
 msgstr "Bir çalışma alanından kaydedildi"
+
+msgid "Saved in 1Password as"
+msgstr "1Password'a şu adla kaydedildi"
 
 msgctxt "Paradev tool"
 msgid "Saved page storage"
@@ -20818,6 +20857,10 @@ msgstr "Kullanım sınırı nedeniyle durduruldu"
 msgid "Stopped moving {name}"
 msgstr "{name} taşınması durduruldu"
 
+#. placeholder {0}: runResult.exitCode
+msgid "Stopped with error {0}"
+msgstr "{0} hatasıyla durdu"
+
 msgid "Stopped."
 msgstr "Durduruldu."
 
@@ -21745,6 +21788,9 @@ msgstr "Yükleme yanıt vermiyor."
 msgid "The job description shifts. Engineers stop being typists with taste and become dispatchers with taste: decomposing work, routing it to fleets, arbitrating conflicts between agents that both touched the same module."
 msgstr "İş tanımı değişir. Mühendisler zevk sahibi daktilocular olmayı bırakıp zevk sahibi dağıtıcılar olur: işi parçalara ayırır, filolara yönlendirir ve aynı modüle dokunan iki ajan arasındaki çakışmalara hakemlik eder."
 
+msgid "The key goes straight to 1Password. The session only gets an op:// reference."
+msgstr "Anahtar doğrudan 1Password'a gider. Oturum yalnızca bir op:// referansı alır."
+
 msgid "The latest updates, improvements, and new features in Paradev."
 msgstr "Paradev'deki en son güncellemeler, iyileştirmeler ve yeni özellikler."
 
@@ -21924,6 +21970,9 @@ msgstr "Kendi kendini süren yazılım fabrikası"
 
 msgid "The server could not be found"
 msgstr "Sunucu bulunamadı"
+
+msgid "The session that asked is no longer running. The voorman picks it up."
+msgstr "Soran oturum artık çalışmıyor. Voorman devralır."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Oturum açma bağlantısı eksikti. Lütfen yeniden deneyin."
@@ -23657,6 +23706,9 @@ msgstr "Değer"
 msgid "Variables"
 msgstr "Değişkenler"
 
+msgid "Vault"
+msgstr "Kasa"
+
 msgid "Vercel AI Gateway"
 msgstr "Vercel AI Gateway"
 
@@ -23909,6 +23961,9 @@ msgstr "Sizi bekliyor"
 #. placeholder {0}: step.label
 msgid "Waits for: {0}"
 msgstr "Bekliyor: {0}"
+
+msgid "Waits for: {waitsFor}"
+msgstr "Bekliyor: {waitsFor}"
 
 msgid "Waking up workspace"
 msgstr "Çalışma alanı uyandırılıyor"

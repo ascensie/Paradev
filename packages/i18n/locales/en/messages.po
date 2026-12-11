@@ -9610,6 +9610,9 @@ msgstr "Finished"
 msgid "Finished · unread"
 msgstr "Finished · unread"
 
+msgid "Finished without an error"
+msgstr "Finished without an error"
+
 msgid "Finishing the move…"
 msgstr "Finishing the move…"
 
@@ -11377,6 +11380,9 @@ msgstr "Issue URL must match {repoMismatch}."
 
 msgid "Issue…"
 msgstr "Issue…"
+
+msgid "It can be done now"
+msgstr "It can be done now"
 
 msgid "It can start workspaces and coding agents with your access, also when someone else asks it in a group."
 msgstr "It can start workspaces and coding agents with your access, also when someone else asks it in a group."
@@ -13782,6 +13788,9 @@ msgstr "No labels found."
 msgid "No lead"
 msgstr "No lead"
 
+msgid "No link in the terminal yet"
+msgstr "No link in the terminal yet"
+
 msgid "No listening agents"
 msgstr "No listening agents"
 
@@ -13802,6 +13811,9 @@ msgstr "no logins"
 
 msgid "No longer in source"
 msgstr "No longer in source"
+
+msgid "No longer needed"
+msgstr "No longer needed"
 
 msgid "No match"
 msgstr "No match"
@@ -14161,6 +14173,9 @@ msgstr "no word"
 msgid "no word for {elapsed}"
 msgstr "no word for {elapsed}"
 
+msgid "No workspace of this project is open to run it in."
+msgstr "No workspace of this project is open to run it in."
+
 msgid "No workspace run command configured"
 msgstr "No workspace run command configured"
 
@@ -14369,6 +14384,12 @@ msgstr "Not yet. It runs on macOS and Linux. Windows users can join the waitlist
 
 msgid "Note"
 msgstr "Note"
+
+msgid "Note for the session"
+msgstr "Note for the session"
+
+msgid "Note for the session (optional)"
+msgstr "Note for the session (optional)"
 
 msgid "Notes"
 msgstr "Notes"
@@ -15176,6 +15197,9 @@ msgstr "Open source.<0/>Secure by design."
 msgid "Open System Settings"
 msgstr "Open System Settings"
 
+msgid "Open terminal"
+msgstr "Open terminal"
+
 msgid "Open Terminal"
 msgstr "Open Terminal"
 
@@ -15895,6 +15919,9 @@ msgstr "Paste an API key instead"
 
 msgid "Paste attachment"
 msgstr "Paste attachment"
+
+msgid "Paste the key"
+msgstr "Paste the key"
 
 msgid "Paste this into Paradev CLI:"
 msgstr "Paste this into Paradev CLI:"
@@ -18448,6 +18475,9 @@ msgstr "Run in a terminal on this host; paste your key when asked:"
 msgid "Run in a terminal on this host:"
 msgstr "Run in a terminal on this host:"
 
+msgid "Run in terminal"
+msgstr "Run in terminal"
+
 msgid "Run in Workspace"
 msgstr "Run in Workspace"
 
@@ -18562,6 +18592,9 @@ msgstr "Runs as a bash script in each new cloud workspace before agents start."
 msgid "Runs as a bash script when the environment builds. New workspaces start from the result."
 msgstr "Runs as a bash script when the environment builds. New workspaces start from the result."
 
+msgid "Runs in a new terminal tab in {workspaceName}. One line after it reports the outcome here."
+msgstr "Runs in a new terminal tab in {workspaceName}. One line after it reports the outcome here."
+
 msgid "Runs inside the Paradev app on that device, so updating it means updating the app there."
 msgstr "Runs inside the Paradev app on that device, so updating it means updating the app there."
 
@@ -18634,6 +18667,9 @@ msgstr "Save environment"
 msgid "Save failed: {message}"
 msgstr "Save failed: {message}"
 
+msgid "Save in 1Password"
+msgstr "Save in 1Password"
+
 msgid "Save preferences"
 msgstr "Save preferences"
 
@@ -18670,6 +18706,9 @@ msgstr "Saved {name}, but its setup workspace could not start: {reason}"
 
 msgid "Saved from a workspace"
 msgstr "Saved from a workspace"
+
+msgid "Saved in 1Password as"
+msgstr "Saved in 1Password as"
 
 msgctxt "Paradev tool"
 msgid "Saved page storage"
@@ -20818,6 +20857,10 @@ msgstr "Stopped by the usage limit"
 msgid "Stopped moving {name}"
 msgstr "Stopped moving {name}"
 
+#. placeholder {0}: runResult.exitCode
+msgid "Stopped with error {0}"
+msgstr "Stopped with error {0}"
+
 msgid "Stopped."
 msgstr "Stopped."
 
@@ -21745,6 +21788,9 @@ msgstr "The install stopped responding."
 msgid "The job description shifts. Engineers stop being typists with taste and become dispatchers with taste: decomposing work, routing it to fleets, arbitrating conflicts between agents that both touched the same module."
 msgstr "The job description shifts. Engineers stop being typists with taste and become dispatchers with taste: decomposing work, routing it to fleets, arbitrating conflicts between agents that both touched the same module."
 
+msgid "The key goes straight to 1Password. The session only gets an op:// reference."
+msgstr "The key goes straight to 1Password. The session only gets an op:// reference."
+
 msgid "The latest updates, improvements, and new features in Paradev."
 msgstr "The latest updates, improvements, and new features in Paradev."
 
@@ -21924,6 +21970,9 @@ msgstr "The self-driving software factory"
 
 msgid "The server could not be found"
 msgstr "The server could not be found"
+
+msgid "The session that asked is no longer running. The voorman picks it up."
+msgstr "The session that asked is no longer running. The voorman picks it up."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "The sign-in link was incomplete. Please try again."
@@ -23657,6 +23706,9 @@ msgstr "Value"
 msgid "Variables"
 msgstr "Variables"
 
+msgid "Vault"
+msgstr "Vault"
+
 msgid "Vercel AI Gateway"
 msgstr "Vercel AI Gateway"
 
@@ -23909,6 +23961,9 @@ msgstr "Waiting on you"
 #. placeholder {0}: step.label
 msgid "Waits for: {0}"
 msgstr "Waits for: {0}"
+
+msgid "Waits for: {waitsFor}"
+msgstr "Waits for: {waitsFor}"
 
 msgid "Waking up workspace"
 msgstr "Waking up workspace"
