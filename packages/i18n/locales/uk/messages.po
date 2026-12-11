@@ -485,7 +485,7 @@ msgstr "{0}, закінчується на {1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "У {where} уже є такі файли ({0}). Замінити їх?"
 
-#. placeholder {0}: rows.length - visibleRows.length
+#. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "Приховано неактивних сеансів: {0}"
 
@@ -621,6 +621,11 @@ msgstr "{0} токенів за {1}"
 msgid "{0} tokens over {1} active days"
 msgstr "{0} токенів · активних днів: {1}"
 
+#. placeholder {0}: row.worktree.uncommitted
+#. placeholder {1}: row.worktree.unpushed
+msgid "{0} uncommitted, {1} unpushed"
+msgstr "{0} не закомічено, {1} не надіслано"
+
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} uninstalled"
 msgstr "{0} видалено"
@@ -656,6 +661,11 @@ msgstr "{0} перемагає за шкодою (ходів: {1})"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}, {outcome}{1}"
+
+#. placeholder {0}: waitingOn.check.name
+#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
+msgid "{0}, no word for {1}"
+msgstr "{0}, немає вістей {1}"
 
 #. placeholder {0}: waitingOn.check.name
 #. placeholder {1}: waitingOn.check.position
@@ -916,6 +926,9 @@ msgstr "{count, plural, one {# запитання} few {# запитання} ma
 
 msgid "{count, plural, one {# search} other {# searches}}"
 msgstr "{count, plural, one {# пошук} few {# пошуки} many {# пошуків} other {# пошуку}}"
+
+msgid "{count, plural, one {# session} other {# sessions}}"
+msgstr "{count, plural, one {# сесія} few {# сесії} many {# сесій} other {# сесії}}"
 
 msgid "{count, plural, one {# step} other {# steps}}"
 msgstr "{count, plural, one {# крок} few {# кроки} many {# кроків} other {# кроку}}"
@@ -1314,6 +1327,12 @@ msgstr "{name} запитує більше доступу"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} сам пише ці нотатки з того, що йому кажуть. Щоб змінити нотатку, скажіть йому про це в чаті."
+
+msgid "{name}, place {position}, queued for {waited}"
+msgstr "{name}, місце {position}, у черзі {waited}"
+
+msgid "{name}, queued for {waited}"
+msgstr "{name}, у черзі {waited}"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}: {hours} год ({gbHours} ГБ-год) на місце"
@@ -1895,6 +1914,9 @@ msgstr "Чат не можна перемкнути на іншого прова
 
 msgid "A chat interface for Claude Code, Codex, OpenCode, and Pi. Picks up your Claude Code sessions."
 msgstr "Чат-інтерфейс для Claude Code, Codex, OpenCode і Pi. Підхоплює ваші сеанси Claude Code."
+
+msgid "A check that says running has not reported for hours. The run is probably over, but nobody wrote the result. Ask the session to fetch the result."
+msgstr "Перевірка, позначена як запущена, не звітує вже кілька годин. Імовірно, вона завершилася, але результат ніхто не записав. Попросіть сесію отримати результат."
 
 msgid "A cloud automation needs an environment or a cloud workspace"
 msgstr "Хмарній автоматизації потрібне середовище або хмарний робочий простір"
@@ -2636,6 +2658,9 @@ msgstr "псевдонім:"
 #. placeholder {0}: cmd.aliases.map((alias) => `/${alias}`).join(", ")
 msgid "aliases: {0}"
 msgstr "псевдоніми: {0}"
+
+msgid "alive"
+msgstr "активний"
 
 msgid "Alive"
 msgstr "Працює"
@@ -4536,6 +4561,9 @@ msgstr "Перевірити ресурси"
 
 msgid "Check Resources"
 msgstr "Перевірити ресурси"
+
+msgid "Check without word"
+msgstr "Перевірка без вістей"
 
 msgid "Check your access under Settings > Security on that device."
 msgstr "Перевірте доступ у розділі Налаштування > Безпека на тому пристрої."
@@ -13062,6 +13090,9 @@ msgstr "Потрібна дія"
 msgid "Needs attention"
 msgstr "Потребує уваги"
 
+msgid "Needs from you:"
+msgstr "Потрібно від вас:"
+
 msgid "Needs input"
 msgstr "Потрібне введення"
 
@@ -14003,6 +14034,12 @@ msgstr "Версій ще немає"
 
 msgid "No versions yet."
 msgstr "Версій ще немає."
+
+msgid "no word"
+msgstr "немає вістей"
+
+msgid "no word for {elapsed}"
+msgstr "немає вістей {elapsed}"
 
 msgid "No workspace run command configured"
 msgstr "Не налаштовано команду запуску робочого простору"
@@ -16745,6 +16782,9 @@ msgstr "У черзі"
 msgid "Queued · {position}"
 msgstr "У черзі · {position}"
 
+msgid "queued for {elapsed}"
+msgstr "у черзі {elapsed}"
+
 msgid "Queued messages"
 msgstr "Повідомлення в черзі"
 
@@ -16770,8 +16810,15 @@ msgstr "Швидко відкрити файл"
 msgid "Quickly create a workspace in the current project"
 msgstr "Швидко створити робочий простір у поточному проєкті"
 
+msgid "quiet"
+msgstr "мовчить"
+
 msgid "Quiet"
 msgstr "Тихо"
+
+#. placeholder {0}: formatElapsed(Date.parse(activity.updatedAt), now)
+msgid "quiet for {0}"
+msgstr "мовчить {0}"
 
 msgid "Quit"
 msgstr "Вийти"
@@ -18358,6 +18405,9 @@ msgstr "Запуск автоматизації"
 msgid "Running bun test…"
 msgstr "Виконується bun test…"
 
+msgid "running for {elapsed}"
+msgstr "триває {elapsed}"
+
 msgid "Running now"
 msgstr "Виконується зараз"
 
@@ -19264,6 +19314,9 @@ msgstr "Сеанси"
 msgid "Sessions · top {0} by cost"
 msgstr "Сеанси · топ-{0} за вартістю"
 
+msgid "Sessions without a plan"
+msgstr "Сесії без плану"
+
 msgctxt "Paradev tool"
 msgid "Set automation prompt"
 msgstr "Встановлено промпт автоматизації"
@@ -19565,6 +19618,9 @@ msgstr "Показати менше файлів"
 
 msgid "Show file tree"
 msgstr "Показати дерево файлів"
+
+msgid "Show files"
+msgstr "Показати файли"
 
 msgid "Show how much quota each model provider has used, at the bottom of the sidebar"
 msgstr "Показувати внизу бічної панелі, скільки ліміту використав кожен постачальник моделей"
@@ -23615,6 +23671,9 @@ msgstr "VoiceOver"
 msgid "Volume"
 msgstr "Гучність"
 
+msgid "Voorman"
+msgstr "Voorman"
+
 msgid "VS Code"
 msgstr "VS Code"
 
@@ -24066,6 +24125,9 @@ msgstr "Завдяки мобільному застосунку Paradev я мо
 
 msgid "Withdraw questions"
 msgstr "Відкликати запитання"
+
+msgid "Without a plan"
+msgstr "Без плану"
 
 msgid "Wordmark, black"
 msgstr "Логотип-напис, чорний"

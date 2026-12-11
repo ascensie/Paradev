@@ -491,7 +491,7 @@ msgstr "{0} končící na {1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "V {where} už existuje {0} souborů. Chcete je nahradit?"
 
-#. placeholder {0}: rows.length - visibleRows.length
+#. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "{0} nečinných relací skryto"
 
@@ -627,6 +627,11 @@ msgstr "{0} tokenů dne {1}"
 msgid "{0} tokens over {1} active days"
 msgstr "{0} tokenů za {1} aktivních dní"
 
+#. placeholder {0}: row.worktree.uncommitted
+#. placeholder {1}: row.worktree.unpushed
+msgid "{0} uncommitted, {1} unpushed"
+msgstr "{0} necommitnutých, {1} neodeslaných"
+
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} uninstalled"
 msgstr "{0} odinstalováno"
@@ -662,6 +667,11 @@ msgstr "{0} vítězí na poškození po {1} kolech"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}, {outcome}{1}"
+
+#. placeholder {0}: waitingOn.check.name
+#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
+msgid "{0}, no word for {1}"
+msgstr "{0}, bez zprávy {1}"
 
 #. placeholder {0}: waitingOn.check.name
 #. placeholder {1}: waitingOn.check.position
@@ -922,6 +932,9 @@ msgstr "{count, plural, one {# otázka} few {# otázky} many {# otázky} other {
 
 msgid "{count, plural, one {# search} other {# searches}}"
 msgstr "{count, plural, one {# hledání} few {# hledání} many {# hledání} other {# hledání}}"
+
+msgid "{count, plural, one {# session} other {# sessions}}"
+msgstr "{count, plural, one {# relace} few {# relace} many {# relací} other {# relací}}"
 
 msgid "{count, plural, one {# step} other {# steps}}"
 msgstr "{count, plural, one {# krok} few {# kroky} many {# kroku} other {# kroků}}"
@@ -1320,6 +1333,12 @@ msgstr "{name} chce rozšířený přístup"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} si tyto poznámky píše samo podle toho, co se dozví. Chcete-li některou změnit, řekněte mu to v chatu."
+
+msgid "{name}, place {position}, queued for {waited}"
+msgstr "{name}, místo {position}, ve frontě {waited}"
+
+msgid "{name}, queued for {waited}"
+msgstr "{name}, ve frontě {waited}"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}: {hours} hodin ({gbHours} GB-hodin) na místo"
@@ -1901,6 +1920,9 @@ msgstr "Chat nemůže uprostřed přejít k jinému poskytovateli. Začněte nov
 
 msgid "A chat interface for Claude Code, Codex, OpenCode, and Pi. Picks up your Claude Code sessions."
 msgstr "Chatové rozhraní pro Claude Code, Codex, OpenCode a Pi. Převezme vaše relace Claude Code."
+
+msgid "A check that says running has not reported for hours. The run is probably over, but nobody wrote the result. Ask the session to fetch the result."
+msgstr "Kontrola, která uvádí, že běží, se už hodiny neozvala. Běh nejspíš skončil, ale nikdo nezapsal výsledek. Požádejte relaci, ať výsledek zjistí."
 
 msgid "A cloud automation needs an environment or a cloud workspace"
 msgstr "Cloudová automatizace potřebuje prostředí nebo cloudový pracovní prostor"
@@ -2642,6 +2664,9 @@ msgstr "alias:"
 #. placeholder {0}: cmd.aliases.map((alias) => `/${alias}`).join(", ")
 msgid "aliases: {0}"
 msgstr "aliasy: {0}"
+
+msgid "alive"
+msgstr "aktivní"
 
 msgid "Alive"
 msgstr "Běží"
@@ -4542,6 +4567,9 @@ msgstr "Zkontrolovat prostředky"
 
 msgid "Check Resources"
 msgstr "Zkontrolovat prostředky"
+
+msgid "Check without word"
+msgstr "Kontrola bez zprávy"
 
 msgid "Check your access under Settings > Security on that device."
 msgstr "Zkontrolujte svůj přístup v Nastavení > Zabezpečení na daném zařízení."
@@ -13068,6 +13096,9 @@ msgstr "Vyžaduje akci"
 msgid "Needs attention"
 msgstr "Vyžaduje pozornost"
 
+msgid "Needs from you:"
+msgstr "Potřebuje od vás:"
+
 msgid "Needs input"
 msgstr "Čeká na vstup"
 
@@ -14009,6 +14040,12 @@ msgstr "Zatím žádné verze"
 
 msgid "No versions yet."
 msgstr "Zatím žádné verze."
+
+msgid "no word"
+msgstr "bez zprávy"
+
+msgid "no word for {elapsed}"
+msgstr "bez zprávy {elapsed}"
 
 msgid "No workspace run command configured"
 msgstr "Není nastavený žádný spouštěcí příkaz pracovního prostoru"
@@ -16751,6 +16788,9 @@ msgstr "Ve frontě"
 msgid "Queued · {position}"
 msgstr "Ve frontě · {position}"
 
+msgid "queued for {elapsed}"
+msgstr "ve frontě {elapsed}"
+
 msgid "Queued messages"
 msgstr "Zprávy ve frontě"
 
@@ -16776,8 +16816,15 @@ msgstr "Rychle otevřít soubor"
 msgid "Quickly create a workspace in the current project"
 msgstr "Rychle vytvořit pracovní prostor v aktuálním projektu"
 
+msgid "quiet"
+msgstr "nečinný"
+
 msgid "Quiet"
 msgstr "Potichu"
+
+#. placeholder {0}: formatElapsed(Date.parse(activity.updatedAt), now)
+msgid "quiet for {0}"
+msgstr "nečinný {0}"
 
 msgid "Quit"
 msgstr "Ukončit"
@@ -18364,6 +18411,9 @@ msgstr "Spouštím automatizaci"
 msgid "Running bun test…"
 msgstr "Spouštím bun test…"
 
+msgid "running for {elapsed}"
+msgstr "běží {elapsed}"
+
 msgid "Running now"
 msgstr "Spouštím"
 
@@ -19270,6 +19320,9 @@ msgstr "Relace"
 msgid "Sessions · top {0} by cost"
 msgstr "Relace · top {0} podle nákladů"
 
+msgid "Sessions without a plan"
+msgstr "Relace bez plánu"
+
 msgctxt "Paradev tool"
 msgid "Set automation prompt"
 msgstr "Prompt automatizace nastaven"
@@ -19571,6 +19624,9 @@ msgstr "Zobrazit méně souborů"
 
 msgid "Show file tree"
 msgstr "Zobrazit strom souborů"
+
+msgid "Show files"
+msgstr "Zobrazit soubory"
 
 msgid "Show how much quota each model provider has used, at the bottom of the sidebar"
 msgstr "Zobrazit dole v postranním panelu, kolik kvóty každý poskytovatel modelů využil"
@@ -23621,6 +23677,9 @@ msgstr "VoiceOver"
 msgid "Volume"
 msgstr "Hlasitost"
 
+msgid "Voorman"
+msgstr "Voorman"
+
 msgid "VS Code"
 msgstr "VS Code"
 
@@ -24072,6 +24131,9 @@ msgstr "S mobilní aplikací Paradev mohu řešit problémy v produkci odkudkoli
 
 msgid "Withdraw questions"
 msgstr "Stáhnout otázky"
+
+msgid "Without a plan"
+msgstr "Bez plánu"
 
 msgid "Wordmark, black"
 msgstr "Logotyp, černý"

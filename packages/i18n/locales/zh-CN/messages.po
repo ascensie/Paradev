@@ -491,7 +491,7 @@ msgstr "{0}，尾号{1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "{where}中已存在{0}个文件。是否要替换它们？"
 
-#. placeholder {0}: rows.length - visibleRows.length
+#. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "已隐藏 {0} 个空闲会话"
 
@@ -627,6 +627,11 @@ msgstr "{1} 的 {0} 个 token"
 msgid "{0} tokens over {1} active days"
 msgstr "{1} 个活跃日内共 {0} 个 Token"
 
+#. placeholder {0}: row.worktree.uncommitted
+#. placeholder {1}: row.worktree.unpushed
+msgid "{0} uncommitted, {1} unpushed"
+msgstr "{0} 个未提交，{1} 个未推送"
+
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} uninstalled"
 msgstr "{0}已卸载"
@@ -662,6 +667,11 @@ msgstr "{1} 回合结束，{0} 以伤害判定获胜"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}，{outcome}{1}"
+
+#. placeholder {0}: waitingOn.check.name
+#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
+msgid "{0}, no word for {1}"
+msgstr "{0}，{1} 无消息"
 
 #. placeholder {0}: waitingOn.check.name
 #. placeholder {1}: waitingOn.check.position
@@ -922,6 +932,9 @@ msgstr "{count, plural, one {# 个问题} other {# 个问题}}"
 
 msgid "{count, plural, one {# search} other {# searches}}"
 msgstr "{count, plural, one {#次搜索} other {#次搜索}}"
+
+msgid "{count, plural, one {# session} other {# sessions}}"
+msgstr "{count, plural, one {# 个会话} other {# 个会话}}"
 
 msgid "{count, plural, one {# step} other {# steps}}"
 msgstr "{count, plural, other {# 个步骤}}"
@@ -1320,6 +1333,12 @@ msgstr "{name} 请求更多访问权限"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} 会根据别人告诉它的内容自己写下这些笔记。要修改某一条,请在聊天中告诉它。"
+
+msgid "{name}, place {position}, queued for {waited}"
+msgstr "{name}，第 {position} 位，已排队 {waited}"
+
+msgid "{name}, queued for {waited}"
+msgstr "{name}，已排队 {waited}"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}：每席位 {hours} 小时（{gbHours} GB 小时）"
@@ -1901,6 +1920,9 @@ msgstr "聊天进行中无法切换到其他提供方。请开始一个新的 {l
 
 msgid "A chat interface for Claude Code, Codex, OpenCode, and Pi. Picks up your Claude Code sessions."
 msgstr "适用于 Claude Code、Codex、OpenCode 和 Pi 的聊天界面。可接续你的 Claude Code 会话。"
+
+msgid "A check that says running has not reported for hours. The run is probably over, but nobody wrote the result. Ask the session to fetch the result."
+msgstr "一项显示为运行中的检查已数小时没有报告。运行可能已经结束，但没有人写入结果。请让会话获取结果。"
 
 msgid "A cloud automation needs an environment or a cloud workspace"
 msgstr "云端自动化需要一个环境或一个云端工作区"
@@ -2642,6 +2664,9 @@ msgstr "别名："
 #. placeholder {0}: cmd.aliases.map((alias) => `/${alias}`).join(", ")
 msgid "aliases: {0}"
 msgstr "别名：{0}"
+
+msgid "alive"
+msgstr "活跃"
 
 msgid "Alive"
 msgstr "运行中"
@@ -4542,6 +4567,9 @@ msgstr "检查资源"
 
 msgid "Check Resources"
 msgstr "查看资源"
+
+msgid "Check without word"
+msgstr "无消息的检查"
 
 msgid "Check your access under Settings > Security on that device."
 msgstr "请在该设备的“设置 > 安全”中检查你的访问权限。"
@@ -13068,6 +13096,9 @@ msgstr "需要处理"
 msgid "Needs attention"
 msgstr "需要处理"
 
+msgid "Needs from you:"
+msgstr "需要你提供："
+
 msgid "Needs input"
 msgstr "需要输入"
 
@@ -14009,6 +14040,12 @@ msgstr "还没有版本"
 
 msgid "No versions yet."
 msgstr "还没有任何版本。"
+
+msgid "no word"
+msgstr "无消息"
+
+msgid "no word for {elapsed}"
+msgstr "{elapsed} 无消息"
 
 msgid "No workspace run command configured"
 msgstr "未配置工作区运行命令"
@@ -16751,6 +16788,9 @@ msgstr "排队中"
 msgid "Queued · {position}"
 msgstr "排队中 · {position}"
 
+msgid "queued for {elapsed}"
+msgstr "已排队 {elapsed}"
+
 msgid "Queued messages"
 msgstr "排队中的消息"
 
@@ -16776,8 +16816,15 @@ msgstr "快速打开文件"
 msgid "Quickly create a workspace in the current project"
 msgstr "在当前项目中快速创建工作区"
 
+msgid "quiet"
+msgstr "静默"
+
 msgid "Quiet"
 msgstr "轻"
+
+#. placeholder {0}: formatElapsed(Date.parse(activity.updatedAt), now)
+msgid "quiet for {0}"
+msgstr "静默 {0}"
 
 msgid "Quit"
 msgstr "退出"
@@ -18364,6 +18411,9 @@ msgstr "正在运行自动化"
 msgid "Running bun test…"
 msgstr "正在运行bun test…"
 
+msgid "running for {elapsed}"
+msgstr "已运行 {elapsed}"
+
 msgid "Running now"
 msgstr "正在运行"
 
@@ -19270,6 +19320,9 @@ msgstr "会话"
 msgid "Sessions · top {0} by cost"
 msgstr "会话 · 按费用排名前{0}"
 
+msgid "Sessions without a plan"
+msgstr "没有计划的会话"
+
 msgctxt "Paradev tool"
 msgid "Set automation prompt"
 msgstr "已设置自动化提示词"
@@ -19571,6 +19624,9 @@ msgstr "显示更少文件"
 
 msgid "Show file tree"
 msgstr "显示文件树"
+
+msgid "Show files"
+msgstr "显示文件"
 
 msgid "Show how much quota each model provider has used, at the bottom of the sidebar"
 msgstr "在侧边栏底部显示每个模型提供商已用的配额"
@@ -23621,6 +23677,9 @@ msgstr "VoiceOver"
 msgid "Volume"
 msgstr "音量"
 
+msgid "Voorman"
+msgstr "Voorman"
+
 msgid "VS Code"
 msgstr "VS Code"
 
@@ -24072,6 +24131,9 @@ msgstr "有了 Paradev 手机应用，我可以随时随地处理生产环境问
 
 msgid "Withdraw questions"
 msgstr "撤回问题"
+
+msgid "Without a plan"
+msgstr "无计划"
 
 msgid "Wordmark, black"
 msgstr "文字标志，黑色"

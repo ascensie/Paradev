@@ -491,7 +491,7 @@ msgstr "{0} che termina con {1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "{0} file esistono già in {where}. Vuoi sostituirli?"
 
-#. placeholder {0}: rows.length - visibleRows.length
+#. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "{0} sessioni inattive nascoste"
 
@@ -627,6 +627,11 @@ msgstr "{0} token il {1}"
 msgid "{0} tokens over {1} active days"
 msgstr "{0} token in {1} giorni attivi"
 
+#. placeholder {0}: row.worktree.uncommitted
+#. placeholder {1}: row.worktree.unpushed
+msgid "{0} uncommitted, {1} unpushed"
+msgstr "{0} non committati, {1} non inviati"
+
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} uninstalled"
 msgstr "{0} disinstallato"
@@ -662,6 +667,11 @@ msgstr "{0} vince ai danni dopo {1} turni"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}, {outcome}{1}"
+
+#. placeholder {0}: waitingOn.check.name
+#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
+msgid "{0}, no word for {1}"
+msgstr "{0}, nessuna notizia da {1}"
 
 #. placeholder {0}: waitingOn.check.name
 #. placeholder {1}: waitingOn.check.position
@@ -922,6 +932,9 @@ msgstr "{count, plural, one {# domanda} other {# domande}}"
 
 msgid "{count, plural, one {# search} other {# searches}}"
 msgstr "{count, plural, one {# ricerca} other {# ricerche}}"
+
+msgid "{count, plural, one {# session} other {# sessions}}"
+msgstr "{count, plural, one {# sessione} other {# sessioni}}"
 
 msgid "{count, plural, one {# step} other {# steps}}"
 msgstr "{count, plural, one {# passaggio} other {# passaggi}}"
@@ -1320,6 +1333,12 @@ msgstr "{name} chiede più accesso"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} scrive queste note da sé, in base a ciò che gli viene detto. Per cambiarne una, diglielo nella chat."
+
+msgid "{name}, place {position}, queued for {waited}"
+msgstr "{name}, posto {position}, in coda da {waited}"
+
+msgid "{name}, queued for {waited}"
+msgstr "{name}, in coda da {waited}"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}: {hours} ore ({gbHours} GB-ore) per postazione"
@@ -1901,6 +1920,9 @@ msgstr "Una chat non può passare a un altro provider a metà. Avvia una nuova c
 
 msgid "A chat interface for Claude Code, Codex, OpenCode, and Pi. Picks up your Claude Code sessions."
 msgstr "Un'interfaccia chat per Claude Code, Codex, OpenCode e Pi. Riprende le tue sessioni di Claude Code."
+
+msgid "A check that says running has not reported for hours. The run is probably over, but nobody wrote the result. Ask the session to fetch the result."
+msgstr "Un controllo indicato in corso non dà notizie da ore. Probabilmente è finito, ma nessuno ha scritto il risultato. Chiedi alla sessione di recuperare il risultato."
 
 msgid "A cloud automation needs an environment or a cloud workspace"
 msgstr "Un'automazione cloud richiede un ambiente o un workspace cloud"
@@ -2642,6 +2664,9 @@ msgstr "alias:"
 #. placeholder {0}: cmd.aliases.map((alias) => `/${alias}`).join(", ")
 msgid "aliases: {0}"
 msgstr "alias: {0}"
+
+msgid "alive"
+msgstr "attivo"
 
 msgid "Alive"
 msgstr "Attiva"
@@ -4542,6 +4567,9 @@ msgstr "Controlla le risorse"
 
 msgid "Check Resources"
 msgstr "Controlla le risorse"
+
+msgid "Check without word"
+msgstr "Controllo senza notizie"
 
 msgid "Check your access under Settings > Security on that device."
 msgstr "Controlla il tuo accesso in Impostazioni > Sicurezza su quel dispositivo."
@@ -13068,6 +13096,9 @@ msgstr "Richiede un'azione"
 msgid "Needs attention"
 msgstr "Richiede attenzione"
 
+msgid "Needs from you:"
+msgstr "Ha bisogno da te:"
+
 msgid "Needs input"
 msgstr "Richiede input"
 
@@ -14009,6 +14040,12 @@ msgstr "Ancora nessuna versione"
 
 msgid "No versions yet."
 msgstr "Ancora nessuna versione."
+
+msgid "no word"
+msgstr "nessuna notizia"
+
+msgid "no word for {elapsed}"
+msgstr "nessuna notizia da {elapsed}"
 
 msgid "No workspace run command configured"
 msgstr "Nessun comando di esecuzione del workspace configurato"
@@ -16751,6 +16788,9 @@ msgstr "In coda"
 msgid "Queued · {position}"
 msgstr "In coda · {position}"
 
+msgid "queued for {elapsed}"
+msgstr "in coda da {elapsed}"
+
 msgid "Queued messages"
 msgstr "Messaggi in coda"
 
@@ -16776,8 +16816,15 @@ msgstr "Apertura rapida file"
 msgid "Quickly create a workspace in the current project"
 msgstr "Crea rapidamente un workspace nel progetto corrente"
 
+msgid "quiet"
+msgstr "inattivo"
+
 msgid "Quiet"
 msgstr "Silenzioso"
+
+#. placeholder {0}: formatElapsed(Date.parse(activity.updatedAt), now)
+msgid "quiet for {0}"
+msgstr "inattivo da {0}"
 
 msgid "Quit"
 msgstr "Esci"
@@ -18364,6 +18411,9 @@ msgstr "Esecuzione dell'automazione"
 msgid "Running bun test…"
 msgstr "Esecuzione di bun test…"
 
+msgid "running for {elapsed}"
+msgstr "in corso da {elapsed}"
+
 msgid "Running now"
 msgstr "Esecuzione in corso"
 
@@ -19270,6 +19320,9 @@ msgstr "Sessioni"
 msgid "Sessions · top {0} by cost"
 msgstr "Sessioni · prime {0} per costo"
 
+msgid "Sessions without a plan"
+msgstr "Sessioni senza piano"
+
 msgctxt "Paradev tool"
 msgid "Set automation prompt"
 msgstr "Prompt dell'automazione impostato"
@@ -19571,6 +19624,9 @@ msgstr "Mostra meno file"
 
 msgid "Show file tree"
 msgstr "Mostra l'albero dei file"
+
+msgid "Show files"
+msgstr "Mostra file"
 
 msgid "Show how much quota each model provider has used, at the bottom of the sidebar"
 msgstr "Mostra in fondo alla barra laterale quanta quota ha usato ogni provider di modelli"
@@ -23621,6 +23677,9 @@ msgstr "VoiceOver"
 msgid "Volume"
 msgstr "Volume"
 
+msgid "Voorman"
+msgstr "Voorman"
+
 msgid "VS Code"
 msgstr "VS Code"
 
@@ -24072,6 +24131,9 @@ msgstr "Con l’app mobile di Paradev posso risolvere i problemi in produzione o
 
 msgid "Withdraw questions"
 msgstr "Ritira le domande"
+
+msgid "Without a plan"
+msgstr "Senza piano"
 
 msgid "Wordmark, black"
 msgstr "Logotipo, nero"

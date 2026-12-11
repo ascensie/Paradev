@@ -491,7 +491,7 @@ msgstr "{0} berakhiran {1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "{0} file sudah ada di {where}. Ingin menggantinya?"
 
-#. placeholder {0}: rows.length - visibleRows.length
+#. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "{0} sesi idle disembunyikan"
 
@@ -627,6 +627,11 @@ msgstr "{0} token pada {1}"
 msgid "{0} tokens over {1} active days"
 msgstr "{0} token dalam {1} hari aktif"
 
+#. placeholder {0}: row.worktree.uncommitted
+#. placeholder {1}: row.worktree.unpushed
+msgid "{0} uncommitted, {1} unpushed"
+msgstr "{0} belum di-commit, {1} belum di-push"
+
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} uninstalled"
 msgstr "{0} dicopot"
@@ -662,6 +667,11 @@ msgstr "{0} menang berdasarkan kerusakan setelah {1} giliran"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}, {outcome}{1}"
+
+#. placeholder {0}: waitingOn.check.name
+#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
+msgid "{0}, no word for {1}"
+msgstr "{0}, tanpa kabar selama {1}"
 
 #. placeholder {0}: waitingOn.check.name
 #. placeholder {1}: waitingOn.check.position
@@ -922,6 +932,9 @@ msgstr "{count, plural, one {# pertanyaan} other {# pertanyaan}}"
 
 msgid "{count, plural, one {# search} other {# searches}}"
 msgstr "{count, plural, one {# pencarian} other {# pencarian}}"
+
+msgid "{count, plural, one {# session} other {# sessions}}"
+msgstr "{count, plural, one {# sesi} other {# sesi}}"
 
 msgid "{count, plural, one {# step} other {# steps}}"
 msgstr "{count, plural, other {# langkah}}"
@@ -1320,6 +1333,12 @@ msgstr "{name} meminta akses lebih"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} menulis catatan ini sendiri, dari apa yang diberitahukan kepadanya. Untuk mengubahnya, beri tahu di chat."
+
+msgid "{name}, place {position}, queued for {waited}"
+msgstr "{name}, posisi {position}, mengantre selama {waited}"
+
+msgid "{name}, queued for {waited}"
+msgstr "{name}, mengantre selama {waited}"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}: {hours} jam ({gbHours} GB-jam) per kursi"
@@ -1901,6 +1920,9 @@ msgstr "Chat tidak bisa beralih ke penyedia lain di tengah jalan. Mulai chat {la
 
 msgid "A chat interface for Claude Code, Codex, OpenCode, and Pi. Picks up your Claude Code sessions."
 msgstr "Antarmuka chat untuk Claude Code, Codex, OpenCode, dan Pi. Melanjutkan sesi Claude Code Anda."
+
+msgid "A check that says running has not reported for hours. The run is probably over, but nobody wrote the result. Ask the session to fetch the result."
+msgstr "Pemeriksaan yang tercatat berjalan sudah berjam-jam tidak melapor. Kemungkinan sudah selesai, tetapi hasilnya tidak dicatat. Minta sesi untuk mengambil hasilnya."
 
 msgid "A cloud automation needs an environment or a cloud workspace"
 msgstr "Otomatisasi cloud memerlukan environment atau workspace cloud"
@@ -2642,6 +2664,9 @@ msgstr "alias:"
 #. placeholder {0}: cmd.aliases.map((alias) => `/${alias}`).join(", ")
 msgid "aliases: {0}"
 msgstr "alias: {0}"
+
+msgid "alive"
+msgstr "aktif"
 
 msgid "Alive"
 msgstr "Hidup"
@@ -4542,6 +4567,9 @@ msgstr "Periksa sumber daya"
 
 msgid "Check Resources"
 msgstr "Periksa Sumber Daya"
+
+msgid "Check without word"
+msgstr "Pemeriksaan tanpa kabar"
 
 msgid "Check your access under Settings > Security on that device."
 msgstr "Periksa akses Anda di Pengaturan > Keamanan pada perangkat tersebut."
@@ -13068,6 +13096,9 @@ msgstr "Perlu Tindakan"
 msgid "Needs attention"
 msgstr "Perlu perhatian"
 
+msgid "Needs from you:"
+msgstr "Butuh dari Anda:"
+
 msgid "Needs input"
 msgstr "Perlu input"
 
@@ -14009,6 +14040,12 @@ msgstr "Belum ada versi"
 
 msgid "No versions yet."
 msgstr "Belum ada versi."
+
+msgid "no word"
+msgstr "tanpa kabar"
+
+msgid "no word for {elapsed}"
+msgstr "tanpa kabar selama {elapsed}"
 
 msgid "No workspace run command configured"
 msgstr "Tidak ada perintah run workspace yang dikonfigurasi"
@@ -16751,6 +16788,9 @@ msgstr "Antre"
 msgid "Queued · {position}"
 msgstr "Antre · {position}"
 
+msgid "queued for {elapsed}"
+msgstr "mengantre selama {elapsed}"
+
 msgid "Queued messages"
 msgstr "Pesan dalam antrean"
 
@@ -16776,8 +16816,15 @@ msgstr "Buka File Cepat"
 msgid "Quickly create a workspace in the current project"
 msgstr "Buat workspace dengan cepat di proyek saat ini"
 
+msgid "quiet"
+msgstr "diam"
+
 msgid "Quiet"
 msgstr "Pelan"
+
+#. placeholder {0}: formatElapsed(Date.parse(activity.updatedAt), now)
+msgid "quiet for {0}"
+msgstr "diam selama {0}"
 
 msgid "Quit"
 msgstr "Keluar"
@@ -18364,6 +18411,9 @@ msgstr "Sedang menjalankan otomatisasi"
 msgid "Running bun test…"
 msgstr "Menjalankan bun test…"
 
+msgid "running for {elapsed}"
+msgstr "berjalan selama {elapsed}"
+
 msgid "Running now"
 msgstr "Berjalan sekarang"
 
@@ -19270,6 +19320,9 @@ msgstr "Sesi"
 msgid "Sessions · top {0} by cost"
 msgstr "Sesi · {0} teratas menurut biaya"
 
+msgid "Sessions without a plan"
+msgstr "Sesi tanpa rencana"
+
 msgctxt "Paradev tool"
 msgid "Set automation prompt"
 msgstr "Prompt otomatisasi diatur"
@@ -19571,6 +19624,9 @@ msgstr "Tampilkan lebih sedikit file"
 
 msgid "Show file tree"
 msgstr "Tampilkan pohon file"
+
+msgid "Show files"
+msgstr "Tampilkan file"
 
 msgid "Show how much quota each model provider has used, at the bottom of the sidebar"
 msgstr "Tampilkan berapa banyak kuota yang telah dipakai setiap penyedia model, di bagian bawah bilah samping"
@@ -23621,6 +23677,9 @@ msgstr "VoiceOver"
 msgid "Volume"
 msgstr "Volume"
 
+msgid "Voorman"
+msgstr "Voorman"
+
 msgid "VS Code"
 msgstr "VS Code"
 
@@ -24072,6 +24131,9 @@ msgstr "Dengan aplikasi seluler Paradev, saya bisa menangani masalah produksi da
 
 msgid "Withdraw questions"
 msgstr "Tarik pertanyaan"
+
+msgid "Without a plan"
+msgstr "Tanpa rencana"
 
 msgid "Wordmark, black"
 msgstr "Wordmark, hitam"

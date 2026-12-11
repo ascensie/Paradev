@@ -491,7 +491,7 @@ msgstr "{0} eindigend op {1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "{0} bestanden bestaan al in {where}. Wil je ze vervangen?"
 
-#. placeholder {0}: rows.length - visibleRows.length
+#. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "{0} rustige sessies verborgen"
 
@@ -627,6 +627,11 @@ msgstr "{0} tokens op {1}"
 msgid "{0} tokens over {1} active days"
 msgstr "{0} tokens over {1} actieve dagen"
 
+#. placeholder {0}: row.worktree.uncommitted
+#. placeholder {1}: row.worktree.unpushed
+msgid "{0} uncommitted, {1} unpushed"
+msgstr "{0} niet gecommit, {1} niet gepusht"
+
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} uninstalled"
 msgstr "{0} verwijderd"
@@ -662,6 +667,11 @@ msgstr "{0} wint op schade na {1} beurten"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}, {outcome}{1}"
+
+#. placeholder {0}: waitingOn.check.name
+#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
+msgid "{0}, no word for {1}"
+msgstr "{0}, geen bericht sinds {1}"
 
 #. placeholder {0}: waitingOn.check.name
 #. placeholder {1}: waitingOn.check.position
@@ -922,6 +932,9 @@ msgstr "{count, plural, one {# vraag} other {# vragen}}"
 
 msgid "{count, plural, one {# search} other {# searches}}"
 msgstr "{count, plural, one {# zoekopdracht} other {# zoekopdrachten}}"
+
+msgid "{count, plural, one {# session} other {# sessions}}"
+msgstr "{count, plural, one {# sessie} other {# sessies}}"
 
 msgid "{count, plural, one {# step} other {# steps}}"
 msgstr "{count, plural, one {# stap} other {# stappen}}"
@@ -1320,6 +1333,12 @@ msgstr "{name} wil meer toegang"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} schrijft deze notities zelf, op basis van wat het te horen krijgt. Zeg het in de chat om er een te wijzigen."
+
+msgid "{name}, place {position}, queued for {waited}"
+msgstr "{name}, plek {position}, in de rij sinds {waited}"
+
+msgid "{name}, queued for {waited}"
+msgstr "{name}, in de rij sinds {waited}"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}: {hours} uur ({gbHours} GB-uren) per gebruiker"
@@ -1901,6 +1920,9 @@ msgstr "Een chat kan niet halverwege naar een andere provider overstappen. Start
 
 msgid "A chat interface for Claude Code, Codex, OpenCode, and Pi. Picks up your Claude Code sessions."
 msgstr "Een chatinterface voor Claude Code, Codex, OpenCode en Pi. Neemt je Claude Code-sessies over."
+
+msgid "A check that says running has not reported for hours. The run is probably over, but nobody wrote the result. Ask the session to fetch the result."
+msgstr "Een controle die op loopt staat, meldt zich al uren niet. De run is waarschijnlijk voorbij, maar niemand schreef de uitkomst weg. Vraag de sessie de uitkomst op te halen."
 
 msgid "A cloud automation needs an environment or a cloud workspace"
 msgstr "Een cloudautomatisering heeft een omgeving of een cloudwerkruimte nodig"
@@ -2642,6 +2664,9 @@ msgstr "alias:"
 #. placeholder {0}: cmd.aliases.map((alias) => `/${alias}`).join(", ")
 msgid "aliases: {0}"
 msgstr "aliassen: {0}"
+
+msgid "alive"
+msgstr "actief"
 
 msgid "Alive"
 msgstr "Actief"
@@ -4542,6 +4567,9 @@ msgstr "Resources controleren"
 
 msgid "Check Resources"
 msgstr "Resources controleren"
+
+msgid "Check without word"
+msgstr "Controle zonder bericht"
 
 msgid "Check your access under Settings > Security on that device."
 msgstr "Controleer je toegang onder Instellingen > Beveiliging op dat apparaat."
@@ -13068,6 +13096,9 @@ msgstr "Actie nodig"
 msgid "Needs attention"
 msgstr "Vraagt aandacht"
 
+msgid "Needs from you:"
+msgstr "Heeft van je nodig:"
+
 msgid "Needs input"
 msgstr "Invoer nodig"
 
@@ -14009,6 +14040,12 @@ msgstr "Nog geen versies"
 
 msgid "No versions yet."
 msgstr "Nog geen versies."
+
+msgid "no word"
+msgstr "geen bericht"
+
+msgid "no word for {elapsed}"
+msgstr "geen bericht sinds {elapsed}"
 
 msgid "No workspace run command configured"
 msgstr "Geen run-commando voor de werkruimte geconfigureerd"
@@ -16751,6 +16788,9 @@ msgstr "In wachtrij"
 msgid "Queued · {position}"
 msgstr "In wachtrij · {position}"
 
+msgid "queued for {elapsed}"
+msgstr "in de rij sinds {elapsed}"
+
 msgid "Queued messages"
 msgstr "Berichten in wachtrij"
 
@@ -16776,8 +16816,15 @@ msgstr "Bestand snel openen"
 msgid "Quickly create a workspace in the current project"
 msgstr "Snel een werkruimte aanmaken in het huidige project"
 
+msgid "quiet"
+msgstr "stil"
+
 msgid "Quiet"
 msgstr "Zacht"
+
+#. placeholder {0}: formatElapsed(Date.parse(activity.updatedAt), now)
+msgid "quiet for {0}"
+msgstr "stil sinds {0}"
 
 msgid "Quit"
 msgstr "Afsluiten"
@@ -18364,6 +18411,9 @@ msgstr "Automatisering uitvoeren"
 msgid "Running bun test…"
 msgstr "bun test uitvoeren…"
 
+msgid "running for {elapsed}"
+msgstr "loopt sinds {elapsed}"
+
 msgid "Running now"
 msgstr "Wordt nu uitgevoerd"
 
@@ -19270,6 +19320,9 @@ msgstr "Sessies"
 msgid "Sessions · top {0} by cost"
 msgstr "Sessies · top {0} op kosten"
 
+msgid "Sessions without a plan"
+msgstr "Sessies zonder plan"
+
 msgctxt "Paradev tool"
 msgid "Set automation prompt"
 msgstr "Automatiseringsprompt ingesteld"
@@ -19571,6 +19624,9 @@ msgstr "Minder bestanden tonen"
 
 msgid "Show file tree"
 msgstr "Bestandsboom tonen"
+
+msgid "Show files"
+msgstr "Toon bestanden"
 
 msgid "Show how much quota each model provider has used, at the bottom of the sidebar"
 msgstr "Onder in de zijbalk tonen hoeveel quotum elke modelaanbieder heeft gebruikt"
@@ -23621,6 +23677,9 @@ msgstr "VoiceOver"
 msgid "Volume"
 msgstr "Volume"
 
+msgid "Voorman"
+msgstr "Voorman"
+
 msgid "VS Code"
 msgstr "VS Code"
 
@@ -24072,6 +24131,9 @@ msgstr "Met de mobiele app van Paradev kan ik overal productieproblemen aanpakke
 
 msgid "Withdraw questions"
 msgstr "Vragen intrekken"
+
+msgid "Without a plan"
+msgstr "Zonder plan"
 
 msgid "Wordmark, black"
 msgstr "Woordmerk, zwart"
