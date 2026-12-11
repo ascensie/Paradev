@@ -16,6 +16,7 @@ import { mobileRouter } from "./mobile";
 import { notificationsRouter } from "./notifications";
 import { pageWatchRouter } from "./page-watch";
 import { panesRouter } from "./panes";
+import { planProgressRouter } from "./plan-progress";
 import { portsRouter } from "./ports";
 import { projectRouter } from "./project";
 import { pullRequestsRouter } from "./pull-requests";
@@ -43,6 +44,7 @@ export const appRouter = router({
 	sessionStatus: sessionStatusRouter,
 	sessionQuestions: sessionQuestionsRouter,
 	sessionActions: sessionActionsRouter,
+	planProgress: planProgressRouter,
 	agentTooling: agentToolingRouter,
 	attachments: attachmentsRouter,
 	browser: browserRouter,
