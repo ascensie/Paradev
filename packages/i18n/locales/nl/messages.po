@@ -491,6 +491,10 @@ msgstr "{0} eindigend op {1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "{0} bestanden bestaan al in {where}. Wil je ze vervangen?"
 
+#. placeholder {0}: target.name
+msgid "{0} has no running agent any more"
+msgstr "{0} heeft geen draaiende agent meer"
+
 #. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "{0} rustige sessies verborgen"
@@ -3392,6 +3396,9 @@ msgstr "Vraag de AI iets over deze regels…"
 msgid "Ask the AI…"
 msgstr "Vraag het de AI…"
 
+msgid "Ask the voorman"
+msgstr "Vraag de voorman"
+
 msgid "Ask to make changes"
 msgstr "Vraag om wijzigingen"
 
@@ -4775,6 +4782,9 @@ msgstr "Claude draait nu in werkruimte component-showcase."
 
 msgid "clean"
 msgstr "schoon"
+
+msgid "Clean up"
+msgstr "Opruimen"
 
 msgid "Clean up stale TODOs…"
 msgstr "Ruim verouderde TODO's op…"
@@ -9337,6 +9347,9 @@ msgstr "Feedback"
 msgid "Feedback rate limiting is not configured"
 msgstr "Rate limiting voor feedback is niet geconfigureerd"
 
+msgid "Fetch result"
+msgstr "Uitkomst ophalen"
+
 msgid "Fetching latest changes"
 msgstr "Laatste wijzigingen ophalen"
 
@@ -10143,6 +10156,12 @@ msgstr "Vooruit naar de volgende pagina in de geschiedenis"
 
 msgid "Go home"
 msgstr "Naar home"
+
+msgid "Go on"
+msgstr "Ga verder"
+
+msgid "Go on with the next step of your plan."
+msgstr "Ga verder met de volgende stap van je plan."
 
 msgid "Go through the first-run steps again. Your projects and settings stay as they are."
 msgstr "Doorloop de stappen van de eerste start opnieuw. Je projecten en instellingen blijven zoals ze zijn."
@@ -12273,6 +12292,17 @@ msgstr "Tooltip met alleen de sneltoets bij lang hoveren; de chipstijl is nu de 
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Langlopende commando's, zoals een devserver. Elke werkruimte opent bij het starten de standaardterminal."
 
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+#. placeholder {2}: activity.needs
+msgid "Look at session {0} on branch {1}. It says it needs: {2}. Can you take care of it?"
+msgstr "Kijk naar sessie {0} op tak {1}. Ze zegt nodig te hebben: {2}. Kun jij dat regelen?"
+
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+msgid "Look at session {0} on branch {1}. What does it need to go on, and can you take care of it?"
+msgstr "Kijk naar sessie {0} op tak {1}. Wat heeft ze nodig om verder te gaan, en kun jij dat regelen?"
+
 msgid "Looking at {what}"
 msgstr "{what} bekijken"
 
@@ -12676,6 +12706,10 @@ msgstr "Bericht in kanaal"
 
 msgid "Message not found"
 msgstr "Bericht niet gevonden"
+
+#. placeholder {0}: row.name
+msgid "Message to {0}"
+msgstr "Bericht aan {0}"
 
 msgid "Message..."
 msgstr "Bericht..."
@@ -19237,6 +19271,10 @@ msgstr "Verstuurd"
 msgid "Sent the invite to {0} again"
 msgstr "Uitnodiging opnieuw verstuurd naar {0}"
 
+#. placeholder {0}: target.name
+msgid "Sent to {0}"
+msgstr "Verstuurd naar {0}"
+
 #. placeholder {0}: entry.answers.length
 msgid "Sent to {sessionName}: {0} answers. The session continues."
 msgstr "Verstuurd naar {sessionName}: {0} antwoorden. De sessie gaat verder."
@@ -20479,6 +20517,9 @@ msgstr "Startscript"
 msgid "Start voice mode"
 msgstr "Spraakmodus starten"
 
+msgid "Start voorman"
+msgstr "Start voorman"
+
 msgid "Start with the work."
 msgstr "Begin bij het werk."
 
@@ -21417,6 +21458,10 @@ msgstr "De chat krijgt dan een herinnering"
 msgid "The chat stays as it is. Files edited since this turn, by anyone, are left alone and listed."
 msgstr "De chat blijft zoals hij is. Bestanden die sinds deze beurt door wie dan ook zijn bewerkt, blijven ongemoeid en worden vermeld."
 
+#. placeholder {0}: check.name
+msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
+msgstr "De controle {0} staat al {quietFor} op loopt zonder bericht. Haal de uitkomst op en schrijf de nieuwe stand weg."
+
 msgid "The checks file is not readable."
 msgstr "Het bestand met controles is niet leesbaar."
 
@@ -21576,6 +21621,9 @@ msgstr "De host is online. Kies hem wanneer je een werkruimte aanmaakt."
 
 msgid "The host reported a failed update."
 msgstr "De host meldde een mislukte update."
+
+msgid "The host service does not answer"
+msgstr "De host-service antwoordt niet"
 
 msgid "The host service does not answer, so plan, checks and worktree are missing. Agent status and ports stay live."
 msgstr "De host-service antwoordt niet, dus plan, controles en werkmap ontbreken. De status van de agent en de poorten blijven live."
@@ -21827,6 +21875,9 @@ msgstr "De gebruiker wil dat de tooltip alleen de sneltoets toont.\n"
 "1. Zoek waar de tooltip wordt aangeroepen.\n"
 "2. Verwijder het label, behoud de `HotkeyLabel`-toetsen.\n"
 "3. Controleer dat de Kbd-stijl zichtbaar blijft op de achtergrond van de chip."
+
+msgid "The voorman is starting"
+msgstr "De voorman start"
 
 msgid "The workspace could not be created."
 msgstr "De werkruimte kon niet worden gemaakt."

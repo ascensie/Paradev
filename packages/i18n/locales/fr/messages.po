@@ -491,6 +491,10 @@ msgstr "{0} se terminant par {1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "{0} fichiers existent déjà dans {where}. Voulez-vous les remplacer ?"
 
+#. placeholder {0}: target.name
+msgid "{0} has no running agent any more"
+msgstr "{0} n'a plus d'agent en cours"
+
 #. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "{0} sessions inactives masquées"
@@ -3392,6 +3396,9 @@ msgstr "Interroger l'IA sur ces lignes…"
 msgid "Ask the AI…"
 msgstr "Demandez à l'IA…"
 
+msgid "Ask the voorman"
+msgstr "Demander au voorman"
+
 msgid "Ask to make changes"
 msgstr "Demandez une modification"
 
@@ -4775,6 +4782,9 @@ msgstr "Claude s'exécute désormais dans l'espace de travail component-showcase
 
 msgid "clean"
 msgstr "propre"
+
+msgid "Clean up"
+msgstr "Nettoyer"
 
 msgid "Clean up stale TODOs…"
 msgstr "Nettoie les TODO obsolètes…"
@@ -9337,6 +9347,9 @@ msgstr "Retours"
 msgid "Feedback rate limiting is not configured"
 msgstr "La limitation de débit des retours n'est pas configurée"
 
+msgid "Fetch result"
+msgstr "Récupérer le résultat"
+
 msgid "Fetching latest changes"
 msgstr "Récupération des dernières modifications"
 
@@ -10143,6 +10156,12 @@ msgstr "Aller à la page suivante de l'historique"
 
 msgid "Go home"
 msgstr "Aller à l'accueil"
+
+msgid "Go on"
+msgstr "Continuer"
+
+msgid "Go on with the next step of your plan."
+msgstr "Passe à l'étape suivante de ton plan."
 
 msgid "Go through the first-run steps again. Your projects and settings stay as they are."
 msgstr "Refaites les étapes du premier lancement. Vos projets et réglages restent inchangés."
@@ -12273,6 +12292,17 @@ msgstr "Infobulle de raccourci seul au survol prolongé ; son style de puce est 
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Commandes de longue durée, comme un serveur de dev. Chaque espace de travail ouvre le terminal par défaut au démarrage."
 
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+#. placeholder {2}: activity.needs
+msgid "Look at session {0} on branch {1}. It says it needs: {2}. Can you take care of it?"
+msgstr "Regarde la session {0} sur la branche {1}. Elle dit avoir besoin de : {2}. Peux-tu t'en occuper ?"
+
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+msgid "Look at session {0} on branch {1}. What does it need to go on, and can you take care of it?"
+msgstr "Regarde la session {0} sur la branche {1}. De quoi a-t-elle besoin pour continuer, et peux-tu t'en occuper ?"
+
 msgid "Looking at {what}"
 msgstr "Consultation de {what}"
 
@@ -12676,6 +12706,10 @@ msgstr "Message dans un canal"
 
 msgid "Message not found"
 msgstr "Message introuvable"
+
+#. placeholder {0}: row.name
+msgid "Message to {0}"
+msgstr "Message pour {0}"
 
 msgid "Message..."
 msgstr "Message..."
@@ -19237,6 +19271,10 @@ msgstr "Envoyée"
 msgid "Sent the invite to {0} again"
 msgstr "Invitation renvoyée à {0}"
 
+#. placeholder {0}: target.name
+msgid "Sent to {0}"
+msgstr "Envoyé à {0}"
+
 #. placeholder {0}: entry.answers.length
 msgid "Sent to {sessionName}: {0} answers. The session continues."
 msgstr "Envoyé à {sessionName} : {0} réponses. La session continue."
@@ -20479,6 +20517,9 @@ msgstr "Script de démarrage"
 msgid "Start voice mode"
 msgstr "Démarrer le mode vocal"
 
+msgid "Start voorman"
+msgstr "Démarrer le voorman"
+
 msgid "Start with the work."
 msgstr "Commencez par le travail."
 
@@ -21417,6 +21458,10 @@ msgstr "Le chat reçoit un rappel à ce moment-là"
 msgid "The chat stays as it is. Files edited since this turn, by anyone, are left alone and listed."
 msgstr "Le chat reste tel quel. Les fichiers modifiés depuis ce tour, par qui que ce soit, ne sont pas touchés et sont listés."
 
+#. placeholder {0}: check.name
+msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
+msgstr "La vérification {0} est indiquée en cours depuis {quietFor} sans nouvelles. Récupère son résultat et écris le nouvel état."
+
 msgid "The checks file is not readable."
 msgstr "Le fichier des vérifications est illisible."
 
@@ -21576,6 +21621,9 @@ msgstr "L'hôte est en ligne. Choisissez-le lorsque vous créez un espace de tra
 
 msgid "The host reported a failed update."
 msgstr "L'hôte a signalé un échec de la mise à jour."
+
+msgid "The host service does not answer"
+msgstr "Le service hôte ne répond pas"
 
 msgid "The host service does not answer, so plan, checks and worktree are missing. Agent status and ports stay live."
 msgstr "Le service hôte ne répond pas : le plan, les vérifications et le worktree sont absents. L'état de l'agent et les ports restent à jour."
@@ -21827,6 +21875,9 @@ msgstr "L’utilisateur veut que l’info-bulle n’affiche que le raccourci.\n"
 "1. Trouver les appels de l’info-bulle.\n"
 "2. Retirer le libellé, garder les touches `HotkeyLabel`.\n"
 "3. Vérifier que le style Kbd reste visible sur le fond de la puce."
+
+msgid "The voorman is starting"
+msgstr "Le voorman démarre"
 
 msgid "The workspace could not be created."
 msgstr "Impossible de créer l'espace de travail."

@@ -485,6 +485,10 @@ msgstr "{0}, закінчується на {1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "У {where} уже є такі файли ({0}). Замінити їх?"
 
+#. placeholder {0}: target.name
+msgid "{0} has no running agent any more"
+msgstr "У {0} більше немає запущеного агента"
+
 #. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "Приховано неактивних сеансів: {0}"
@@ -3386,6 +3390,9 @@ msgstr "Запитайте ШІ про ці рядки…"
 msgid "Ask the AI…"
 msgstr "Запитайте ШІ…"
 
+msgid "Ask the voorman"
+msgstr "Запитати voorman"
+
 msgid "Ask to make changes"
 msgstr "Попросіть внести зміни"
 
@@ -4769,6 +4776,9 @@ msgstr "Claude тепер працює в робочому просторі comp
 
 msgid "clean"
 msgstr "чисто"
+
+msgid "Clean up"
+msgstr "Прибрати"
 
 msgid "Clean up stale TODOs…"
 msgstr "Прибери застарілі TODO…"
@@ -9331,6 +9341,9 @@ msgstr "Відгуки"
 msgid "Feedback rate limiting is not configured"
 msgstr "Обмеження частоти відгуків не налаштовано"
 
+msgid "Fetch result"
+msgstr "Отримати результат"
+
 msgid "Fetching latest changes"
 msgstr "Отримання останніх змін"
 
@@ -10137,6 +10150,12 @@ msgstr "Перейти на наступну сторінку в історії"
 
 msgid "Go home"
 msgstr "На головну"
+
+msgid "Go on"
+msgstr "Продовжити"
+
+msgid "Go on with the next step of your plan."
+msgstr "Переходь до наступного кроку свого плану."
 
 msgid "Go through the first-run steps again. Your projects and settings stay as they are."
 msgstr "Пройдіть кроки першого запуску ще раз. Проєкти й налаштування залишаться без змін."
@@ -12267,6 +12286,17 @@ msgstr "Підказка лише з комбінацією клавіш піс�
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Довготривалі команди, як-от dev-сервер. Кожен робочий простір під час запуску відкриває термінал за замовчуванням."
 
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+#. placeholder {2}: activity.needs
+msgid "Look at session {0} on branch {1}. It says it needs: {2}. Can you take care of it?"
+msgstr "Подивись на сесію {0} у гілці {1}. Вона повідомляє, що їй потрібно: {2}. Можеш цим зайнятися?"
+
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+msgid "Look at session {0} on branch {1}. What does it need to go on, and can you take care of it?"
+msgstr "Подивись на сесію {0} у гілці {1}. Що їй потрібно, щоб продовжити, і чи можеш ти цим зайнятися?"
+
 msgid "Looking at {what}"
 msgstr "Переглядаємо {what}"
 
@@ -12670,6 +12700,10 @@ msgstr "Повідомлення в каналі"
 
 msgid "Message not found"
 msgstr "Повідомлення не знайдено"
+
+#. placeholder {0}: row.name
+msgid "Message to {0}"
+msgstr "Повідомлення для {0}"
 
 msgid "Message..."
 msgstr "Повідомлення..."
@@ -19231,6 +19265,10 @@ msgstr "Надіслано"
 msgid "Sent the invite to {0} again"
 msgstr "Запрошення повторно надіслано на {0}"
 
+#. placeholder {0}: target.name
+msgid "Sent to {0}"
+msgstr "Надіслано до {0}"
+
 #. placeholder {0}: entry.answers.length
 msgid "Sent to {sessionName}: {0} answers. The session continues."
 msgstr "Надіслано в {sessionName}: {0} відповідей. Сеанс продовжується."
@@ -20473,6 +20511,9 @@ msgstr "Скрипт запуску"
 msgid "Start voice mode"
 msgstr "Увімкнути голосовий режим"
 
+msgid "Start voorman"
+msgstr "Запустити voorman"
+
 msgid "Start with the work."
 msgstr "Почніть із роботи."
 
@@ -21411,6 +21452,10 @@ msgstr "Чат отримає нагадування в цей час"
 msgid "The chat stays as it is. Files edited since this turn, by anyone, are left alone and listed."
 msgstr "Чат залишиться без змін. Файли, які будь-хто змінив після цього ходу, не зачіпаються й показуються в списку."
 
+#. placeholder {0}: check.name
+msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
+msgstr "Перевірка {0} уже {quietFor} значиться запущеною без вістей. Отримай її результат і запиши новий стан."
+
 msgid "The checks file is not readable."
 msgstr "Файл перевірок не читається."
 
@@ -21570,6 +21615,9 @@ msgstr "Хост онлайн. Виберіть його, коли створю�
 
 msgid "The host reported a failed update."
 msgstr "Хост повідомив про невдале оновлення."
+
+msgid "The host service does not answer"
+msgstr "Служба хоста не відповідає"
 
 msgid "The host service does not answer, so plan, checks and worktree are missing. Agent status and ports stay live."
 msgstr "Хост-сервіс не відповідає, тож план, перевірки та worktree недоступні. Статус агента і порти залишаються актуальними."
@@ -21821,6 +21869,9 @@ msgstr "Користувач хоче, щоб підказка показува�
 "1. Знайти місця виклику підказки.\n"
 "2. Прибрати підпис, залишити клавіші `HotkeyLabel`.\n"
 "3. Перевірити, що стиль Kbd лишається видимим на тлі чипа."
+
+msgid "The voorman is starting"
+msgstr "Voorman запускається"
 
 msgid "The workspace could not be created."
 msgstr "Не вдалося створити робочий простір."

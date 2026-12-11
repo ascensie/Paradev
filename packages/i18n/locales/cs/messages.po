@@ -491,6 +491,10 @@ msgstr "{0} končící na {1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "V {where} už existuje {0} souborů. Chcete je nahradit?"
 
+#. placeholder {0}: target.name
+msgid "{0} has no running agent any more"
+msgstr "{0} už nemá spuštěného agenta"
+
 #. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "{0} nečinných relací skryto"
@@ -3392,6 +3396,9 @@ msgstr "Zeptejte se AI na tyto řádky…"
 msgid "Ask the AI…"
 msgstr "Zeptejte se AI…"
 
+msgid "Ask the voorman"
+msgstr "Zeptat se voormana"
+
 msgid "Ask to make changes"
 msgstr "Napište, co změnit"
 
@@ -4775,6 +4782,9 @@ msgstr "Claude teď běží v pracovním prostoru component-showcase."
 
 msgid "clean"
 msgstr "čisté"
+
+msgid "Clean up"
+msgstr "Uklidit"
 
 msgid "Clean up stale TODOs…"
 msgstr "Ukliď zastaralé TODO…"
@@ -9337,6 +9347,9 @@ msgstr "Zpětná vazba"
 msgid "Feedback rate limiting is not configured"
 msgstr "Omezení počtu zpětných vazeb není nastavené"
 
+msgid "Fetch result"
+msgstr "Zjistit výsledek"
+
 msgid "Fetching latest changes"
 msgstr "Stahuji nejnovější změny"
 
@@ -10143,6 +10156,12 @@ msgstr "Přejít vpřed na další stránku v historii"
 
 msgid "Go home"
 msgstr "Přejít domů"
+
+msgid "Go on"
+msgstr "Pokračovat"
+
+msgid "Go on with the next step of your plan."
+msgstr "Pokračuj dalším krokem svého plánu."
 
 msgid "Go through the first-run steps again. Your projects and settings stay as they are."
 msgstr "Projděte znovu kroky prvního spuštění. Vaše projekty a nastavení zůstanou beze změny."
@@ -12273,6 +12292,17 @@ msgstr "Tooltip jen se zkratkou při dlouhém najetí; jeho styl čipu je nyní 
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Dlouho běžící příkazy, například vývojový server. Každý pracovní prostor při spuštění otevře výchozí terminál."
 
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+#. placeholder {2}: activity.needs
+msgid "Look at session {0} on branch {1}. It says it needs: {2}. Can you take care of it?"
+msgstr "Podívej se na relaci {0} na větvi {1}. Uvádí, že potřebuje: {2}. Můžeš to zařídit?"
+
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+msgid "Look at session {0} on branch {1}. What does it need to go on, and can you take care of it?"
+msgstr "Podívej se na relaci {0} na větvi {1}. Co potřebuje, aby mohla pokračovat, a můžeš to zařídit?"
+
 msgid "Looking at {what}"
 msgstr "Prohlížím {what}"
 
@@ -12676,6 +12706,10 @@ msgstr "Zpráva v kanálu"
 
 msgid "Message not found"
 msgstr "Zpráva nebyla nalezena"
+
+#. placeholder {0}: row.name
+msgid "Message to {0}"
+msgstr "Zpráva pro {0}"
 
 msgid "Message..."
 msgstr "Zpráva..."
@@ -19237,6 +19271,10 @@ msgstr "Odesláno"
 msgid "Sent the invite to {0} again"
 msgstr "Pozvánka byla znovu odeslána na {0}"
 
+#. placeholder {0}: target.name
+msgid "Sent to {0}"
+msgstr "Odesláno do {0}"
+
 #. placeholder {0}: entry.answers.length
 msgid "Sent to {sessionName}: {0} answers. The session continues."
 msgstr "Odesláno do {sessionName}: {0} odpovědí. Relace pokračuje."
@@ -20479,6 +20517,9 @@ msgstr "Spouštěcí skript"
 msgid "Start voice mode"
 msgstr "Spustit hlasový režim"
 
+msgid "Start voorman"
+msgstr "Spustit voormana"
+
 msgid "Start with the work."
 msgstr "Začněte prací."
 
@@ -21417,6 +21458,10 @@ msgstr "Chat v ten čas dostane připomenutí"
 msgid "The chat stays as it is. Files edited since this turn, by anyone, are left alone and listed."
 msgstr "Chat zůstane, jak je. Soubory, které kdokoli upravil od tohoto tahu, zůstanou beze změny a budou vypsány."
 
+#. placeholder {0}: check.name
+msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
+msgstr "Kontrola {0} už {quietFor} hlásí, že běží, ale bez zprávy. Zjisti její výsledek a zapiš nový stav."
+
 msgid "The checks file is not readable."
 msgstr "Soubor s kontrolami nelze přečíst."
 
@@ -21576,6 +21621,9 @@ msgstr "Host je online. Vyberte ho při vytváření pracovního prostoru."
 
 msgid "The host reported a failed update."
 msgstr "Hostitel nahlásil neúspěšnou aktualizaci."
+
+msgid "The host service does not answer"
+msgstr "Hostitelská služba neodpovídá"
 
 msgid "The host service does not answer, so plan, checks and worktree are missing. Agent status and ports stay live."
 msgstr "Hostitelská služba neodpovídá, proto chybí plán, kontroly a worktree. Stav agenta a porty zůstávají aktuální."
@@ -21827,6 +21875,9 @@ msgstr "Uživatel chce, aby nápověda zobrazovala jen zkratku.\n"
 "1. Najít místa, kde se nápověda volá.\n"
 "2. Odebrat popisek, ponechat klávesy `HotkeyLabel`.\n"
 "3. Ověřit, že styl Kbd zůstává viditelný na pozadí čipu."
+
+msgid "The voorman is starting"
+msgstr "Voorman se spouští"
 
 msgid "The workspace could not be created."
 msgstr "Pracovní prostor se nepodařilo vytvořit."

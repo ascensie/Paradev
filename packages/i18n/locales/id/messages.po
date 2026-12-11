@@ -491,6 +491,10 @@ msgstr "{0} berakhiran {1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "{0} file sudah ada di {where}. Ingin menggantinya?"
 
+#. placeholder {0}: target.name
+msgid "{0} has no running agent any more"
+msgstr "{0} tidak lagi memiliki agen yang berjalan"
+
 #. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "{0} sesi idle disembunyikan"
@@ -3392,6 +3396,9 @@ msgstr "Tanya AI tentang baris-baris ini…"
 msgid "Ask the AI…"
 msgstr "Tanya AI…"
 
+msgid "Ask the voorman"
+msgstr "Tanya voorman"
+
 msgid "Ask to make changes"
 msgstr "Minta perubahan"
 
@@ -4775,6 +4782,9 @@ msgstr "Claude kini berjalan di workspace component-showcase."
 
 msgid "clean"
 msgstr "bersih"
+
+msgid "Clean up"
+msgstr "Bersihkan"
 
 msgid "Clean up stale TODOs…"
 msgstr "Bereskan TODO yang basi…"
@@ -9337,6 +9347,9 @@ msgstr "Masukan"
 msgid "Feedback rate limiting is not configured"
 msgstr "Pembatasan laju masukan belum dikonfigurasi"
 
+msgid "Fetch result"
+msgstr "Ambil hasil"
+
 msgid "Fetching latest changes"
 msgstr "Mengambil perubahan terbaru"
 
@@ -10143,6 +10156,12 @@ msgstr "Maju ke halaman berikutnya di riwayat"
 
 msgid "Go home"
 msgstr "Ke beranda"
+
+msgid "Go on"
+msgstr "Lanjutkan"
+
+msgid "Go on with the next step of your plan."
+msgstr "Lanjutkan ke langkah berikutnya dari rencanamu."
 
 msgid "Go through the first-run steps again. Your projects and settings stay as they are."
 msgstr "Ulangi langkah-langkah penggunaan pertama. Proyek dan pengaturan Anda tetap seperti semula."
@@ -12273,6 +12292,17 @@ msgstr "Tooltip khusus pintasan saat hover lama; gaya chip-nya kini menjadi bawa
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Perintah yang berjalan lama, seperti dev server. Setiap workspace membuka terminal bawaan saat dimulai."
 
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+#. placeholder {2}: activity.needs
+msgid "Look at session {0} on branch {1}. It says it needs: {2}. Can you take care of it?"
+msgstr "Lihat sesi {0} di branch {1}. Sesi itu bilang butuh: {2}. Bisakah kamu menanganinya?"
+
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+msgid "Look at session {0} on branch {1}. What does it need to go on, and can you take care of it?"
+msgstr "Lihat sesi {0} di branch {1}. Apa yang dibutuhkan agar bisa lanjut, dan bisakah kamu menanganinya?"
+
 msgid "Looking at {what}"
 msgstr "Melihat {what}"
 
@@ -12676,6 +12706,10 @@ msgstr "Pesan di channel"
 
 msgid "Message not found"
 msgstr "Pesan tidak ditemukan"
+
+#. placeholder {0}: row.name
+msgid "Message to {0}"
+msgstr "Pesan untuk {0}"
 
 msgid "Message..."
 msgstr "Pesan..."
@@ -19237,6 +19271,10 @@ msgstr "Dikirim"
 msgid "Sent the invite to {0} again"
 msgstr "Undangan dikirim ulang ke {0}"
 
+#. placeholder {0}: target.name
+msgid "Sent to {0}"
+msgstr "Terkirim ke {0}"
+
 #. placeholder {0}: entry.answers.length
 msgid "Sent to {sessionName}: {0} answers. The session continues."
 msgstr "Terkirim ke {sessionName}: {0} jawaban. Sesi berlanjut."
@@ -20479,6 +20517,9 @@ msgstr "Skrip mulai"
 msgid "Start voice mode"
 msgstr "Mulai mode suara"
 
+msgid "Start voorman"
+msgstr "Mulai voorman"
+
 msgid "Start with the work."
 msgstr "Mulai dari pekerjaannya."
 
@@ -21417,6 +21458,10 @@ msgstr "Chat mendapat pengingat saat itu"
 msgid "The chat stays as it is. Files edited since this turn, by anyone, are left alone and listed."
 msgstr "Chat tetap seperti adanya. File yang diedit sejak giliran ini, oleh siapa pun, dibiarkan dan dicantumkan."
 
+#. placeholder {0}: check.name
+msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
+msgstr "Pemeriksaan {0} sudah {quietFor} tercatat berjalan tanpa kabar. Ambil hasilnya dan tulis status barunya."
+
 msgid "The checks file is not readable."
 msgstr "File check tidak dapat dibaca."
 
@@ -21576,6 +21621,9 @@ msgstr "Host sudah online. Pilih host ini saat membuat workspace."
 
 msgid "The host reported a failed update."
 msgstr "Host melaporkan pembaruan yang gagal."
+
+msgid "The host service does not answer"
+msgstr "Layanan host tidak merespons"
 
 msgid "The host service does not answer, so plan, checks and worktree are missing. Agent status and ports stay live."
 msgstr "Layanan host tidak merespons, jadi rencana, check, dan worktree tidak tersedia. Status agen dan port tetap live."
@@ -21827,6 +21875,9 @@ msgstr "Pengguna ingin tooltip hanya menampilkan pintasan.\n"
 "1. Temukan tempat tooltip dipanggil.\n"
 "2. Hapus label, pertahankan tombol `HotkeyLabel`.\n"
 "3. Pastikan gaya Kbd tetap terlihat di latar belakang chip."
+
+msgid "The voorman is starting"
+msgstr "Voorman sedang dimulai"
 
 msgid "The workspace could not be created."
 msgstr "Workspace tidak dapat dibuat."

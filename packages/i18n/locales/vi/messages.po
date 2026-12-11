@@ -491,6 +491,10 @@ msgstr "{0} kết thúc bằng {1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "{0} tệp đã tồn tại trong {where}. Bạn có muốn thay thế chúng không?"
 
+#. placeholder {0}: target.name
+msgid "{0} has no running agent any more"
+msgstr "{0} không còn agent nào đang chạy"
+
 #. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "Đã ẩn {0} phiên rảnh"
@@ -3392,6 +3396,9 @@ msgstr "Hỏi AI về những dòng này…"
 msgid "Ask the AI…"
 msgstr "Hỏi AI…"
 
+msgid "Ask the voorman"
+msgstr "Hỏi voorman"
+
 msgid "Ask to make changes"
 msgstr "Yêu cầu thay đổi"
 
@@ -4775,6 +4782,9 @@ msgstr "Claude hiện đang chạy trong workspace component-showcase."
 
 msgid "clean"
 msgstr "sạch"
+
+msgid "Clean up"
+msgstr "Dọn dẹp"
 
 msgid "Clean up stale TODOs…"
 msgstr "Dọn các TODO cũ…"
@@ -9337,6 +9347,9 @@ msgstr "Phản hồi"
 msgid "Feedback rate limiting is not configured"
 msgstr "Chưa cấu hình giới hạn tần suất góp ý"
 
+msgid "Fetch result"
+msgstr "Lấy kết quả"
+
 msgid "Fetching latest changes"
 msgstr "Đang lấy thay đổi mới nhất"
 
@@ -10143,6 +10156,12 @@ msgstr "Đi tới trang kế tiếp trong lịch sử"
 
 msgid "Go home"
 msgstr "Về trang chủ"
+
+msgid "Go on"
+msgstr "Tiếp tục"
+
+msgid "Go on with the next step of your plan."
+msgstr "Tiếp tục với bước tiếp theo trong kế hoạch của bạn."
 
 msgid "Go through the first-run steps again. Your projects and settings stay as they are."
 msgstr "Đi lại các bước khi mở lần đầu. Dự án và cài đặt của bạn vẫn giữ nguyên."
@@ -12273,6 +12292,17 @@ msgstr "Tooltip chỉ hiện phím tắt khi di chuột lâu; kiểu chip của 
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Các lệnh chạy lâu dài, như dev server. Mỗi workspace mở terminal mặc định khi khởi động."
 
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+#. placeholder {2}: activity.needs
+msgid "Look at session {0} on branch {1}. It says it needs: {2}. Can you take care of it?"
+msgstr "Hãy xem phiên {0} trên nhánh {1}. Phiên cho biết cần: {2}. Bạn xử lý được không?"
+
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+msgid "Look at session {0} on branch {1}. What does it need to go on, and can you take care of it?"
+msgstr "Hãy xem phiên {0} trên nhánh {1}. Phiên cần gì để tiếp tục, và bạn xử lý được không?"
+
 msgid "Looking at {what}"
 msgstr "Đang xem {what}"
 
@@ -12676,6 +12706,10 @@ msgstr "Tin nhắn trong kênh"
 
 msgid "Message not found"
 msgstr "Không tìm thấy tin nhắn"
+
+#. placeholder {0}: row.name
+msgid "Message to {0}"
+msgstr "Tin nhắn cho {0}"
 
 msgid "Message..."
 msgstr "Tin nhắn..."
@@ -19237,6 +19271,10 @@ msgstr "Đã gửi"
 msgid "Sent the invite to {0} again"
 msgstr "Đã gửi lại lời mời đến {0}"
 
+#. placeholder {0}: target.name
+msgid "Sent to {0}"
+msgstr "Đã gửi tới {0}"
+
 #. placeholder {0}: entry.answers.length
 msgid "Sent to {sessionName}: {0} answers. The session continues."
 msgstr "Đã gửi tới {sessionName}: {0} câu trả lời. Phiên tiếp tục."
@@ -20479,6 +20517,9 @@ msgstr "Script khởi động"
 msgid "Start voice mode"
 msgstr "Bắt đầu chế độ giọng nói"
 
+msgid "Start voorman"
+msgstr "Khởi động voorman"
+
 msgid "Start with the work."
 msgstr "Bắt đầu từ công việc."
 
@@ -21417,6 +21458,10 @@ msgstr "Cuộc trò chuyện nhận lời nhắc vào lúc đó"
 msgid "The chat stays as it is. Files edited since this turn, by anyone, are left alone and listed."
 msgstr "Chat vẫn giữ nguyên. Các tệp đã được bất kỳ ai sửa kể từ lượt này sẽ được giữ nguyên và liệt kê."
 
+#. placeholder {0}: check.name
+msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
+msgstr "Kiểm tra {0} đã báo đang chạy {quietFor} mà không có tin. Hãy lấy kết quả và ghi trạng thái mới."
+
 msgid "The checks file is not readable."
 msgstr "Không đọc được tệp check."
 
@@ -21576,6 +21621,9 @@ msgstr "Host đã trực tuyến. Hãy chọn nó khi tạo workspace."
 
 msgid "The host reported a failed update."
 msgstr "Máy chủ báo cáo cập nhật thất bại."
+
+msgid "The host service does not answer"
+msgstr "Dịch vụ máy chủ không phản hồi"
 
 msgid "The host service does not answer, so plan, checks and worktree are missing. Agent status and ports stay live."
 msgstr "Dịch vụ máy chủ không phản hồi nên thiếu kế hoạch, check và worktree. Trạng thái agent và cổng vẫn cập nhật trực tiếp."
@@ -21827,6 +21875,9 @@ msgstr "Người dùng muốn chú giải chỉ hiển thị phím tắt.\n"
 "1. Tìm các chỗ gọi chú giải.\n"
 "2. Bỏ nhãn, giữ các phím `HotkeyLabel`.\n"
 "3. Kiểm tra kiểu Kbd vẫn hiện rõ trên nền chip."
+
+msgid "The voorman is starting"
+msgstr "Voorman đang khởi động"
 
 msgid "The workspace could not be created."
 msgstr "Không thể tạo workspace."

@@ -491,6 +491,10 @@ msgstr "{0}，尾号{1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "{where}中已存在{0}个文件。是否要替换它们？"
 
+#. placeholder {0}: target.name
+msgid "{0} has no running agent any more"
+msgstr "{0} 已没有正在运行的代理"
+
 #. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "已隐藏 {0} 个空闲会话"
@@ -3392,6 +3396,9 @@ msgstr "就这几行向AI提问…"
 msgid "Ask the AI…"
 msgstr "问问AI…"
 
+msgid "Ask the voorman"
+msgstr "询问 voorman"
+
 msgid "Ask to make changes"
 msgstr "请求进行修改"
 
@@ -4775,6 +4782,9 @@ msgstr "Claude已在工作区component-showcase中运行。"
 
 msgid "clean"
 msgstr "干净"
+
+msgid "Clean up"
+msgstr "清理"
 
 msgid "Clean up stale TODOs…"
 msgstr "清理过期的TODO…"
@@ -9337,6 +9347,9 @@ msgstr "反馈"
 msgid "Feedback rate limiting is not configured"
 msgstr "未配置反馈速率限制"
 
+msgid "Fetch result"
+msgstr "获取结果"
+
 msgid "Fetching latest changes"
 msgstr "正在获取最新更改"
 
@@ -10143,6 +10156,12 @@ msgstr "前进到历史记录中的下一页"
 
 msgid "Go home"
 msgstr "回到首页"
+
+msgid "Go on"
+msgstr "继续"
+
+msgid "Go on with the next step of your plan."
+msgstr "继续执行你计划的下一步。"
 
 msgid "Go through the first-run steps again. Your projects and settings stay as they are."
 msgstr "重新完成首次使用的步骤。你的项目和设置保持不变。"
@@ -12273,6 +12292,17 @@ msgstr "长时间悬停才出现、只显示快捷键的tooltip；它的chip样�
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "长时间运行的命令，例如开发服务器。每个工作区启动时会打开默认终端。"
 
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+#. placeholder {2}: activity.needs
+msgid "Look at session {0} on branch {1}. It says it needs: {2}. Can you take care of it?"
+msgstr "请查看分支 {1} 上的会话 {0}。它说需要：{2}。你能处理吗？"
+
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+msgid "Look at session {0} on branch {1}. What does it need to go on, and can you take care of it?"
+msgstr "请查看分支 {1} 上的会话 {0}。它需要什么才能继续，你能处理吗？"
+
 msgid "Looking at {what}"
 msgstr "正在查看 {what}"
 
@@ -12676,6 +12706,10 @@ msgstr "频道中的消息"
 
 msgid "Message not found"
 msgstr "未找到消息"
+
+#. placeholder {0}: row.name
+msgid "Message to {0}"
+msgstr "发给 {0} 的消息"
 
 msgid "Message..."
 msgstr "消息..."
@@ -19237,6 +19271,10 @@ msgstr "发送时间"
 msgid "Sent the invite to {0} again"
 msgstr "已再次向 {0} 发送邀请"
 
+#. placeholder {0}: target.name
+msgid "Sent to {0}"
+msgstr "已发送给 {0}"
+
 #. placeholder {0}: entry.answers.length
 msgid "Sent to {sessionName}: {0} answers. The session continues."
 msgstr "已发送到 {sessionName}：{0} 个回答。会话继续。"
@@ -20479,6 +20517,9 @@ msgstr "启动脚本"
 msgid "Start voice mode"
 msgstr "开始语音模式"
 
+msgid "Start voorman"
+msgstr "启动 voorman"
+
 msgid "Start with the work."
 msgstr "从工作本身开始。"
 
@@ -21417,6 +21458,10 @@ msgstr "聊天会在那时收到提醒"
 msgid "The chat stays as it is. Files edited since this turn, by anyone, are left alone and listed."
 msgstr "聊天保持不变。自本轮以来被任何人编辑过的文件将保持不动并列出。"
 
+#. placeholder {0}: check.name
+msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
+msgstr "检查 {0} 已显示运行中 {quietFor} 且无消息。请获取结果并写入新状态。"
+
 msgid "The checks file is not readable."
 msgstr "无法读取检查文件。"
 
@@ -21576,6 +21621,9 @@ msgstr "主机已在线。创建工作区时选择它。"
 
 msgid "The host reported a failed update."
 msgstr "主机报告更新失败。"
+
+msgid "The host service does not answer"
+msgstr "主机服务没有响应"
 
 msgid "The host service does not answer, so plan, checks and worktree are missing. Agent status and ports stay live."
 msgstr "主机服务没有响应，因此缺少计划、检查和 worktree。智能体状态和端口仍保持实时。"
@@ -21827,6 +21875,9 @@ msgstr "用户希望提示框只显示快捷键。\n"
 "1. 找到提示框的调用位置。\n"
 "2. 去掉标签，保留 `HotkeyLabel` 键帽。\n"
 "3. 确认 Kbd 样式在标签背景上仍然可见。"
+
+msgid "The voorman is starting"
+msgstr "voorman 正在启动"
 
 msgid "The workspace could not be created."
 msgstr "无法创建工作区。"

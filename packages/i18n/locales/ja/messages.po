@@ -491,6 +491,10 @@ msgstr "{0}(末尾{1})"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "{where}には{0}件のファイルがすでに存在します。置き換えますか?"
 
+#. placeholder {0}: target.name
+msgid "{0} has no running agent any more"
+msgstr "{0} で実行中のエージェントはもうありません"
+
 #. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "アイドル中のセッション{0}件を非表示"
@@ -3392,6 +3396,9 @@ msgstr "これらの行についてAIに質問…"
 msgid "Ask the AI…"
 msgstr "AIに質問…"
 
+msgid "Ask the voorman"
+msgstr "Voorman に聞く"
+
 msgid "Ask to make changes"
 msgstr "変更を依頼"
 
@@ -4775,6 +4782,9 @@ msgstr "ワークスペースcomponent-showcaseでClaudeが実行中です。"
 
 msgid "clean"
 msgstr "クリーン"
+
+msgid "Clean up"
+msgstr "片付ける"
 
 msgid "Clean up stale TODOs…"
 msgstr "古いTODOを整理…"
@@ -9337,6 +9347,9 @@ msgstr "フィードバック"
 msgid "Feedback rate limiting is not configured"
 msgstr "フィードバックのレート制限が設定されていません"
 
+msgid "Fetch result"
+msgstr "結果を取得"
+
 msgid "Fetching latest changes"
 msgstr "最新の変更を取得中"
 
@@ -10143,6 +10156,12 @@ msgstr "履歴の次のページに進む"
 
 msgid "Go home"
 msgstr "ホームへ"
+
+msgid "Go on"
+msgstr "続ける"
+
+msgid "Go on with the next step of your plan."
+msgstr "計画の次のステップに進んでください。"
 
 msgid "Go through the first-run steps again. Your projects and settings stay as they are."
 msgstr "初回セットアップの手順をもう一度行います。プロジェクトと設定はそのまま残ります。"
@@ -12273,6 +12292,17 @@ msgstr "長めのホバーでショートカットだけを出すtooltip。そ�
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "開発サーバーなど、実行し続けるコマンドです。各ワークスペースは起動時にデフォルトのターミナルを開きます。"
 
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+#. placeholder {2}: activity.needs
+msgid "Look at session {0} on branch {1}. It says it needs: {2}. Can you take care of it?"
+msgstr "ブランチ {1} のセッション {0} を確認してください。必要なもの：{2}。対応できますか？"
+
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+msgid "Look at session {0} on branch {1}. What does it need to go on, and can you take care of it?"
+msgstr "ブランチ {1} のセッション {0} を確認してください。続けるために何が必要で、対応できますか？"
+
 msgid "Looking at {what}"
 msgstr "{what} を確認中"
 
@@ -12676,6 +12706,10 @@ msgstr "チャンネルのメッセージ"
 
 msgid "Message not found"
 msgstr "メッセージが見つかりません"
+
+#. placeholder {0}: row.name
+msgid "Message to {0}"
+msgstr "{0} へのメッセージ"
 
 msgid "Message..."
 msgstr "メッセージ..."
@@ -19237,6 +19271,10 @@ msgstr "送信日"
 msgid "Sent the invite to {0} again"
 msgstr "{0}に招待を再送信しました"
 
+#. placeholder {0}: target.name
+msgid "Sent to {0}"
+msgstr "{0} に送信しました"
+
 #. placeholder {0}: entry.answers.length
 msgid "Sent to {sessionName}: {0} answers. The session continues."
 msgstr "{sessionName}に送信しました: {0}件の回答。セッションは続行します。"
@@ -20479,6 +20517,9 @@ msgstr "起動スクリプト"
 msgid "Start voice mode"
 msgstr "音声モードを開始"
 
+msgid "Start voorman"
+msgstr "Voorman を起動"
+
 msgid "Start with the work."
 msgstr "仕事から始める。"
 
@@ -21417,6 +21458,10 @@ msgstr "その時刻にチャットへリマインドが届きます"
 msgid "The chat stays as it is. Files edited since this turn, by anyone, are left alone and listed."
 msgstr "チャットはそのまま残ります。このターンの後に誰かが編集したファイルはそのままにし、一覧に表示します。"
 
+#. placeholder {0}: check.name
+msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
+msgstr "チェック {0} は {quietFor} 前から実行中のまま応答がありません。結果を取得して新しい状態を書き込んでください。"
+
 msgid "The checks file is not readable."
 msgstr "チェックファイルを読み取れません。"
 
@@ -21576,6 +21621,9 @@ msgstr "ホストはオンラインです。ワークスペースを作成する
 
 msgid "The host reported a failed update."
 msgstr "ホストが更新の失敗を報告しました。"
+
+msgid "The host service does not answer"
+msgstr "ホストサービスが応答しません"
 
 msgid "The host service does not answer, so plan, checks and worktree are missing. Agent status and ports stay live."
 msgstr "ホストサービスが応答しないため、計画、チェック、ワークツリーを表示できません。エージェントのステータスとポートはリアルタイムのままです。"
@@ -21827,6 +21875,9 @@ msgstr "ユーザーはツールチップにショートカットだけを表示
 "1. ツールチップの呼び出し箇所を探す。\n"
 "2. ラベルを削除し、`HotkeyLabel` のキーキャップは残す。\n"
 "3. Kbd のスタイルがチップの背景上でも見えることを確認する。"
+
+msgid "The voorman is starting"
+msgstr "Voorman を起動しています"
 
 msgid "The workspace could not be created."
 msgstr "ワークスペースを作成できませんでした。"

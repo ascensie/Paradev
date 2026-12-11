@@ -491,6 +491,10 @@ msgstr "{1} ile biten {0}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "{where} konumunda {0} dosya zaten var. Bunları değiştirmek istiyor musunuz?"
 
+#. placeholder {0}: target.name
+msgid "{0} has no running agent any more"
+msgstr "{0} için çalışan bir ajan artık yok"
+
 #. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "{0} boşta oturum gizlendi"
@@ -3392,6 +3396,9 @@ msgstr "AI'a bu satırlar hakkında sorun…"
 msgid "Ask the AI…"
 msgstr "AI'a sorun…"
 
+msgid "Ask the voorman"
+msgstr "Voorman'a sor"
+
 msgid "Ask to make changes"
 msgstr "Değişiklik isteyin"
 
@@ -4775,6 +4782,9 @@ msgstr "Claude artık component-showcase çalışma alanında çalışıyor."
 
 msgid "clean"
 msgstr "temiz"
+
+msgid "Clean up"
+msgstr "Temizle"
 
 msgid "Clean up stale TODOs…"
 msgstr "Eskimiş TODO'ları temizle…"
@@ -9337,6 +9347,9 @@ msgstr "Geri bildirim"
 msgid "Feedback rate limiting is not configured"
 msgstr "Geri bildirim hız sınırlaması yapılandırılmamış"
 
+msgid "Fetch result"
+msgstr "Sonucu al"
+
 msgid "Fetching latest changes"
 msgstr "Son değişiklikler alınıyor"
 
@@ -10143,6 +10156,12 @@ msgstr "Geçmişte sonraki sayfaya git"
 
 msgid "Go home"
 msgstr "Ana sayfaya git"
+
+msgid "Go on"
+msgstr "Devam et"
+
+msgid "Go on with the next step of your plan."
+msgstr "Planındaki bir sonraki adımla devam et."
 
 msgid "Go through the first-run steps again. Your projects and settings stay as they are."
 msgstr "İlk kullanım adımlarından yeniden geçin. Projeleriniz ve ayarlarınız olduğu gibi kalır."
@@ -12273,6 +12292,17 @@ msgstr "Uzun bekletmede yalnızca kısayol gösteren tooltip; çip stili artık 
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Geliştirme sunucusu gibi uzun süre çalışan komutlar. Her çalışma alanı başlarken varsayılan terminali açar."
 
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+#. placeholder {2}: activity.needs
+msgid "Look at session {0} on branch {1}. It says it needs: {2}. Can you take care of it?"
+msgstr "{1} dalındaki {0} oturumuna bak. İhtiyacı olduğunu söylediği şey: {2}. Bununla ilgilenebilir misin?"
+
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+msgid "Look at session {0} on branch {1}. What does it need to go on, and can you take care of it?"
+msgstr "{1} dalındaki {0} oturumuna bak. Devam etmek için neye ihtiyacı var ve bununla ilgilenebilir misin?"
+
 msgid "Looking at {what}"
 msgstr "{what} inceleniyor"
 
@@ -12676,6 +12706,10 @@ msgstr "Kanalda mesaj"
 
 msgid "Message not found"
 msgstr "Mesaj bulunamadı"
+
+#. placeholder {0}: row.name
+msgid "Message to {0}"
+msgstr "{0} için mesaj"
 
 msgid "Message..."
 msgstr "Mesaj..."
@@ -19237,6 +19271,10 @@ msgstr "Gönderildi"
 msgid "Sent the invite to {0} again"
 msgstr "Davet {0} adresine yeniden gönderildi"
 
+#. placeholder {0}: target.name
+msgid "Sent to {0}"
+msgstr "{0} adresine gönderildi"
+
 #. placeholder {0}: entry.answers.length
 msgid "Sent to {sessionName}: {0} answers. The session continues."
 msgstr "{sessionName} oturumuna gönderildi: {0} yanıt. Oturum devam ediyor."
@@ -20479,6 +20517,9 @@ msgstr "Başlangıç betiği"
 msgid "Start voice mode"
 msgstr "Sesli modu başlat"
 
+msgid "Start voorman"
+msgstr "Voorman'ı başlat"
+
 msgid "Start with the work."
 msgstr "İşle başlayın."
 
@@ -21417,6 +21458,10 @@ msgstr "Sohbet o zaman bir hatırlatma alır"
 msgid "The chat stays as it is. Files edited since this turn, by anyone, are left alone and listed."
 msgstr "Sohbet olduğu gibi kalır. Bu turdan sonra herhangi biri tarafından düzenlenen dosyalara dokunulmaz ve listelenir."
 
+#. placeholder {0}: check.name
+msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
+msgstr "{0} denetimi {quietFor} süredir haber vermeden çalışıyor görünüyor. Sonucunu al ve yeni durumu yaz."
+
 msgid "The checks file is not readable."
 msgstr "Kontroller dosyası okunamıyor."
 
@@ -21576,6 +21621,9 @@ msgstr "Host çevrimiçi. Bir çalışma alanı oluştururken onu seç."
 
 msgid "The host reported a failed update."
 msgstr "Ana makine başarısız bir güncelleme bildirdi."
+
+msgid "The host service does not answer"
+msgstr "Ana makine hizmeti yanıt vermiyor"
 
 msgid "The host service does not answer, so plan, checks and worktree are missing. Agent status and ports stay live."
 msgstr "Ana makine hizmeti yanıt vermiyor, bu yüzden plan, kontroller ve worktree eksik. Ajan durumu ve portlar canlı kalır."
@@ -21827,6 +21875,9 @@ msgstr "Kullanıcı ipucunun yalnızca kısayolu göstermesini istiyor.\n"
 "1. İpucunun çağrıldığı yerleri bul.\n"
 "2. Etiketi kaldır, `HotkeyLabel` tuşlarını koru.\n"
 "3. Kbd stilinin çip arka planında görünür kaldığını doğrula."
+
+msgid "The voorman is starting"
+msgstr "Voorman başlatılıyor"
 
 msgid "The workspace could not be created."
 msgstr "Çalışma alanı oluşturulamadı."

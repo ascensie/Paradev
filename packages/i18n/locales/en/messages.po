@@ -491,6 +491,10 @@ msgstr "{0} ending in {1}"
 msgid "{0} files already exist in {where}. Do you want to replace them?"
 msgstr "{0} files already exist in {where}. Do you want to replace them?"
 
+#. placeholder {0}: target.name
+msgid "{0} has no running agent any more"
+msgstr "{0} has no running agent any more"
+
 #. placeholder {0}: sessionCount - visibleCount
 msgid "{0} idle sessions hidden"
 msgstr "{0} idle sessions hidden"
@@ -3392,6 +3396,9 @@ msgstr "Ask the AI about these lines…"
 msgid "Ask the AI…"
 msgstr "Ask the AI…"
 
+msgid "Ask the voorman"
+msgstr "Ask the voorman"
+
 msgid "Ask to make changes"
 msgstr "Ask to make changes"
 
@@ -4775,6 +4782,9 @@ msgstr "Claude is now running in workspace component-showcase."
 
 msgid "clean"
 msgstr "clean"
+
+msgid "Clean up"
+msgstr "Clean up"
 
 msgid "Clean up stale TODOs…"
 msgstr "Clean up stale TODOs…"
@@ -9337,6 +9347,9 @@ msgstr "Feedback"
 msgid "Feedback rate limiting is not configured"
 msgstr "Feedback rate limiting is not configured"
 
+msgid "Fetch result"
+msgstr "Fetch result"
+
 msgid "Fetching latest changes"
 msgstr "Fetching latest changes"
 
@@ -10143,6 +10156,12 @@ msgstr "Go forward to the next page in history"
 
 msgid "Go home"
 msgstr "Go home"
+
+msgid "Go on"
+msgstr "Go on"
+
+msgid "Go on with the next step of your plan."
+msgstr "Go on with the next step of your plan."
 
 msgid "Go through the first-run steps again. Your projects and settings stay as they are."
 msgstr "Go through the first-run steps again. Your projects and settings stay as they are."
@@ -12273,6 +12292,17 @@ msgstr "Long-hover shortcut-only tooltip; its chip style is now the TooltipConte
 msgid "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 msgstr "Long-running commands, such as a dev server. Each workspace opens the default one when it starts."
 
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+#. placeholder {2}: activity.needs
+msgid "Look at session {0} on branch {1}. It says it needs: {2}. Can you take care of it?"
+msgstr "Look at session {0} on branch {1}. It says it needs: {2}. Can you take care of it?"
+
+#. placeholder {0}: row.name
+#. placeholder {1}: row.branch
+msgid "Look at session {0} on branch {1}. What does it need to go on, and can you take care of it?"
+msgstr "Look at session {0} on branch {1}. What does it need to go on, and can you take care of it?"
+
 msgid "Looking at {what}"
 msgstr "Looking at {what}"
 
@@ -12676,6 +12706,10 @@ msgstr "Message in channel"
 
 msgid "Message not found"
 msgstr "Message not found"
+
+#. placeholder {0}: row.name
+msgid "Message to {0}"
+msgstr "Message to {0}"
 
 msgid "Message..."
 msgstr "Message..."
@@ -19237,6 +19271,10 @@ msgstr "Sent"
 msgid "Sent the invite to {0} again"
 msgstr "Sent the invite to {0} again"
 
+#. placeholder {0}: target.name
+msgid "Sent to {0}"
+msgstr "Sent to {0}"
+
 #. placeholder {0}: entry.answers.length
 msgid "Sent to {sessionName}: {0} answers. The session continues."
 msgstr "Sent to {sessionName}: {0} answers. The session continues."
@@ -20479,6 +20517,9 @@ msgstr "Start script"
 msgid "Start voice mode"
 msgstr "Start voice mode"
 
+msgid "Start voorman"
+msgstr "Start voorman"
+
 msgid "Start with the work."
 msgstr "Start with the work."
 
@@ -21417,6 +21458,10 @@ msgstr "The chat gets a reminder then"
 msgid "The chat stays as it is. Files edited since this turn, by anyone, are left alone and listed."
 msgstr "The chat stays as it is. Files edited since this turn, by anyone, are left alone and listed."
 
+#. placeholder {0}: check.name
+msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
+msgstr "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
+
 msgid "The checks file is not readable."
 msgstr "The checks file is not readable."
 
@@ -21576,6 +21621,9 @@ msgstr "The host is online. Pick it when you create a workspace."
 
 msgid "The host reported a failed update."
 msgstr "The host reported a failed update."
+
+msgid "The host service does not answer"
+msgstr "The host service does not answer"
 
 msgid "The host service does not answer, so plan, checks and worktree are missing. Agent status and ports stay live."
 msgstr "The host service does not answer, so plan, checks and worktree are missing. Agent status and ports stay live."
@@ -21827,6 +21875,9 @@ msgstr "The user wants the tooltip to show only the shortcut.\n"
 "1. Find the tooltip call sites.\n"
 "2. Drop the label, keep the `HotkeyLabel` keycaps.\n"
 "3. Verify the Kbd styling stays visible on the chip background."
+
+msgid "The voorman is starting"
+msgstr "The voorman is starting"
 
 msgid "The workspace could not be created."
 msgstr "The workspace could not be created."
