@@ -530,10 +530,6 @@ msgstr "У {0} більше немає запущеного агента"
 msgid "{0} idle sessions hidden"
 msgstr "Приховано неактивних сеансів: {0}"
 
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} in the queue"
-msgstr "у черзі: {0}"
-
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} installed"
 msgstr "{0} встановлено"
@@ -574,10 +570,6 @@ msgstr "{0} на тарифі Free. {appName} Mobile доступний орга
 #. placeholder {0}: BRAND.NAME
 msgid "{0} is open source, so you're never locked in. Run parallel agents the way you're used to, with chat, cloud and mobile built in."
 msgstr "{0} має відкритий код, тож ви ні до чого не прив'язані. Запускайте агентів паралельно, як звикли, з вбудованими чатом, хмарою та мобільним застосунком."
-
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} is running"
-msgstr "{0} працює"
 
 #. placeholder {0}: host?.name ?? t({ message: "This host" })
 #. placeholder {1}: hostCompatibility.hostVersion
@@ -705,16 +697,6 @@ msgstr "{0} працює над цим"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}, {outcome}{1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
-msgid "{0}, no word for {1}"
-msgstr "{0}, немає вістей {1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: waitingOn.check.position
-msgid "{0}, place {1} in the queue"
-msgstr "{0}, місце {1} у черзі"
 
 #. placeholder {0}: workspace.hostName
 msgid "{0}: device offline"
@@ -1386,12 +1368,6 @@ msgstr "{name} запитує більше доступу"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} сам пише ці нотатки з того, що йому кажуть. Щоб змінити нотатку, скажіть йому про це в чаті."
-
-msgid "{name}, place {position}, queued for {waited}"
-msgstr "{name}, місце {position}, у черзі {waited}"
-
-msgid "{name}, queued for {waited}"
-msgstr "{name}, у черзі {waited}"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}: {hours} год ({gbHours} ГБ-год) на місце"
@@ -5420,11 +5396,18 @@ msgstr "Команди"
 msgid "Commands for {0}"
 msgstr "Команди для {0}"
 
+msgid "Commands go to the voorman."
+msgstr "Команди йдуть до voorman."
+
 msgid "Commands only"
 msgstr "Лише команди"
 
 msgid "Commands run for workspace setup, teardown, and the Run button."
 msgstr "Команди для налаштування та очищення робочого простору і для кнопки «Запустити»."
+
+#. placeholder {0}: target.name
+msgid "Commands start a session in {0}."
+msgstr "Команди запускають сесію в {0}."
 
 msgid "Comment"
 msgstr "Коментувати"
@@ -16106,6 +16089,10 @@ msgid "Phase"
 msgstr "Фаза"
 
 #. placeholder {0}: phase.n
+msgid "Phase {0}"
+msgstr "Фаза {0}"
+
+#. placeholder {0}: phase.n
 #. placeholder {0}: step.phase.n
 #. placeholder {1}: phase.title
 #. placeholder {1}: step.phase.title
@@ -20916,6 +20903,9 @@ msgstr "Зупинено через ліміт використання"
 msgid "Stopped moving {name}"
 msgstr "Перенесення {name} зупинено"
 
+msgid "stopped with an error"
+msgstr "зупинилася з помилкою"
+
 #. placeholder {0}: runResult.exitCode
 msgid "Stopped with error {0}"
 msgstr "Зупинено з помилкою {0}"
@@ -21660,6 +21650,7 @@ msgid "The chat stays as it is. Files edited since this turn, by anyone, are lef
 msgstr "Чат залишиться без змін. Файли, які будь-хто змінив після цього ходу, не зачіпаються й показуються в списку."
 
 #. placeholder {0}: check.name
+#. placeholder {0}: stale.name
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "Перевірка {0} уже {quietFor} значиться запущеною без вістей. Отримай її результат і запиши новий стан."
 

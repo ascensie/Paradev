@@ -536,10 +536,6 @@ msgstr "{0}에서 실행 중인 에이전트가 더 이상 없습니다"
 msgid "{0} idle sessions hidden"
 msgstr "유휴 세션 {0}개 숨김"
 
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} in the queue"
-msgstr "대기열에 {0}개"
-
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} installed"
 msgstr "{0} 설치됨"
@@ -580,10 +576,6 @@ msgstr "{0}은(는) Free 플랜을 사용 중입니다. {appName} Mobile은 Pro 
 #. placeholder {0}: BRAND.NAME
 msgid "{0} is open source, so you're never locked in. Run parallel agents the way you're used to, with chat, cloud and mobile built in."
 msgstr "{0}는 오픈 소스라서 종속될 일이 없습니다. 익숙한 방식대로 에이전트를 병렬로 실행하세요. 채팅, 클라우드, 모바일이 기본으로 포함됩니다."
-
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} is running"
-msgstr "{0} 실행 중"
 
 #. placeholder {0}: host?.name ?? t({ message: "This host" })
 #. placeholder {1}: hostCompatibility.hostVersion
@@ -711,16 +703,6 @@ msgstr "{0}이(가) 작업 중입니다"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}, {outcome}{1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
-msgid "{0}, no word for {1}"
-msgstr "{0}, {1} 동안 소식 없음"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: waitingOn.check.position
-msgid "{0}, place {1} in the queue"
-msgstr "{0}, 대기열 {1}번째"
 
 #. placeholder {0}: workspace.hostName
 msgid "{0}: device offline"
@@ -1392,12 +1374,6 @@ msgstr "{name}에서 더 많은 접근 권한을 요청합니다"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name}이(가) 들은 내용을 바탕으로 이 메모를 직접 작성합니다. 바꾸려면 채팅에서 알려 주세요."
-
-msgid "{name}, place {position}, queued for {waited}"
-msgstr "{name}, {position}번째, {waited} 대기 중"
-
-msgid "{name}, queued for {waited}"
-msgstr "{name}, {waited} 대기 중"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}: 좌석당 {hours}시간({gbHours} GB 시간)"
@@ -5426,11 +5402,18 @@ msgstr "명령"
 msgid "Commands for {0}"
 msgstr "{0} 명령"
 
+msgid "Commands go to the voorman."
+msgstr "명령은 voorman에게 갑니다."
+
 msgid "Commands only"
 msgstr "명령만"
 
 msgid "Commands run for workspace setup, teardown, and the Run button."
 msgstr "워크스페이스 설정, 정리, 실행 버튼에 사용되는 명령입니다."
+
+#. placeholder {0}: target.name
+msgid "Commands start a session in {0}."
+msgstr "명령은 {0}에서 세션을 시작합니다."
 
 msgid "Comment"
 msgstr "코멘트"
@@ -16112,6 +16095,10 @@ msgid "Phase"
 msgstr "단계"
 
 #. placeholder {0}: phase.n
+msgid "Phase {0}"
+msgstr "{0}단계"
+
+#. placeholder {0}: phase.n
 #. placeholder {0}: step.phase.n
 #. placeholder {1}: phase.title
 #. placeholder {1}: step.phase.title
@@ -20922,6 +20909,9 @@ msgstr "사용량 한도로 중단됨"
 msgid "Stopped moving {name}"
 msgstr "{name} 옮기기를 중지했습니다"
 
+msgid "stopped with an error"
+msgstr "오류로 중지됨"
+
 #. placeholder {0}: runResult.exitCode
 msgid "Stopped with error {0}"
 msgstr "오류 {0}로 중지됨"
@@ -21666,6 +21656,7 @@ msgid "The chat stays as it is. Files edited since this turn, by anyone, are lef
 msgstr "채팅은 그대로 유지됩니다. 이 턴 이후 누군가 편집한 파일은 그대로 두고 목록에 표시합니다."
 
 #. placeholder {0}: check.name
+#. placeholder {0}: stale.name
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "검사 {0}이(가) {quietFor} 동안 소식 없이 실행 중으로 표시되어 있습니다. 결과를 가져와 새 상태를 기록하세요."
 

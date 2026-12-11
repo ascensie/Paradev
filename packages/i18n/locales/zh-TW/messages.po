@@ -536,10 +536,6 @@ msgstr "{0} 已沒有正在執行的代理"
 msgid "{0} idle sessions hidden"
 msgstr "已隱藏 {0} 個閒置會話"
 
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} in the queue"
-msgstr "佇列中有 {0} 項"
-
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} installed"
 msgstr "{0}已安裝"
@@ -580,10 +576,6 @@ msgstr "{0}使用的是免費版。{appName} Mobile面向使用專業版的組�
 #. placeholder {0}: BRAND.NAME
 msgid "{0} is open source, so you're never locked in. Run parallel agents the way you're used to, with chat, cloud and mobile built in."
 msgstr "{0} 是開源的，不會被鎖定。按你習慣的方式並行執行代理程式，並內建聊天、雲端和行動裝置支援。"
-
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} is running"
-msgstr "{0} 正在執行"
 
 #. placeholder {0}: host?.name ?? t({ message: "This host" })
 #. placeholder {1}: hostCompatibility.hostVersion
@@ -711,16 +703,6 @@ msgstr "{0} 正在處理"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}，{outcome}{1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
-msgid "{0}, no word for {1}"
-msgstr "{0}，{1} 無消息"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: waitingOn.check.position
-msgid "{0}, place {1} in the queue"
-msgstr "{0}，排在佇列第 {1} 位"
 
 #. placeholder {0}: workspace.hostName
 msgid "{0}: device offline"
@@ -1392,12 +1374,6 @@ msgstr "{name} 要求更多存取權限"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} 會根據別人告訴它的內容自行寫下這些筆記。若要修改某一則,請在聊天中告訴它。"
-
-msgid "{name}, place {position}, queued for {waited}"
-msgstr "{name}，第 {position} 位，已排隊 {waited}"
-
-msgid "{name}, queued for {waited}"
-msgstr "{name}，已排隊 {waited}"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}：每席位 {hours} 小時（{gbHours} GB 小時）"
@@ -5426,11 +5402,18 @@ msgstr "命令"
 msgid "Commands for {0}"
 msgstr "{0} 的命令"
 
+msgid "Commands go to the voorman."
+msgstr "命令傳送給 voorman。"
+
 msgid "Commands only"
 msgstr "僅指令"
 
 msgid "Commands run for workspace setup, teardown, and the Run button."
 msgstr "用於工作區初始化、清理和「執行」按鈕的命令。"
+
+#. placeholder {0}: target.name
+msgid "Commands start a session in {0}."
+msgstr "命令會在 {0} 中啟動工作階段。"
 
 msgid "Comment"
 msgstr "評論"
@@ -16112,6 +16095,10 @@ msgid "Phase"
 msgstr "階段"
 
 #. placeholder {0}: phase.n
+msgid "Phase {0}"
+msgstr "階段 {0}"
+
+#. placeholder {0}: phase.n
 #. placeholder {0}: step.phase.n
 #. placeholder {1}: phase.title
 #. placeholder {1}: step.phase.title
@@ -20922,6 +20909,9 @@ msgstr "因使用上限而停止"
 msgid "Stopped moving {name}"
 msgstr "已停止移動 {name}"
 
+msgid "stopped with an error"
+msgstr "因錯誤而停止"
+
 #. placeholder {0}: runResult.exitCode
 msgid "Stopped with error {0}"
 msgstr "已停止，錯誤 {0}"
@@ -21666,6 +21656,7 @@ msgid "The chat stays as it is. Files edited since this turn, by anyone, are lef
 msgstr "聊天保持不變。自本輪以來被任何人編輯過的檔案將保持不動並列出。"
 
 #. placeholder {0}: check.name
+#. placeholder {0}: stale.name
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "檢查 {0} 已顯示執行中 {quietFor} 且無消息。請取得結果並寫入新狀態。"
 

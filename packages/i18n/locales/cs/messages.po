@@ -536,10 +536,6 @@ msgstr "{0} už nemá spuštěného agenta"
 msgid "{0} idle sessions hidden"
 msgstr "{0} nečinných relací skryto"
 
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} in the queue"
-msgstr "{0} ve frontě"
-
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} installed"
 msgstr "{0} nainstalováno"
@@ -580,10 +576,6 @@ msgstr "{0} má tarif Free. {appName} Mobile je dostupný pro organizace s tarif
 #. placeholder {0}: BRAND.NAME
 msgid "{0} is open source, so you're never locked in. Run parallel agents the way you're used to, with chat, cloud and mobile built in."
 msgstr "{0} je open source, takže nikdy nejste závislí na dodavateli. Spouštějte paralelní agenty tak, jak jste zvyklí, s vestavěným chatem, cloudem a mobilní aplikací."
-
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} is running"
-msgstr "{0} běží"
 
 #. placeholder {0}: host?.name ?? t({ message: "This host" })
 #. placeholder {1}: hostCompatibility.hostVersion
@@ -711,16 +703,6 @@ msgstr "{0} na tom pracuje"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}, {outcome}{1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
-msgid "{0}, no word for {1}"
-msgstr "{0}, bez zprávy {1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: waitingOn.check.position
-msgid "{0}, place {1} in the queue"
-msgstr "{0}, pozice {1} ve frontě"
 
 #. placeholder {0}: workspace.hostName
 msgid "{0}: device offline"
@@ -1392,12 +1374,6 @@ msgstr "{name} chce rozšířený přístup"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} si tyto poznámky píše samo podle toho, co se dozví. Chcete-li některou změnit, řekněte mu to v chatu."
-
-msgid "{name}, place {position}, queued for {waited}"
-msgstr "{name}, místo {position}, ve frontě {waited}"
-
-msgid "{name}, queued for {waited}"
-msgstr "{name}, ve frontě {waited}"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}: {hours} hodin ({gbHours} GB-hodin) na místo"
@@ -5426,11 +5402,18 @@ msgstr "Příkazy"
 msgid "Commands for {0}"
 msgstr "Příkazy pro {0}"
 
+msgid "Commands go to the voorman."
+msgstr "Příkazy jdou k voormanovi."
+
 msgid "Commands only"
 msgstr "Pouze příkazy"
 
 msgid "Commands run for workspace setup, teardown, and the Run button."
 msgstr "Příkazy spouštěné při setupu a teardownu pracovního prostoru a tlačítkem Spustit."
+
+#. placeholder {0}: target.name
+msgid "Commands start a session in {0}."
+msgstr "Příkazy spustí relaci v {0}."
 
 msgid "Comment"
 msgstr "Okomentovat"
@@ -16112,6 +16095,10 @@ msgid "Phase"
 msgstr "Fáze"
 
 #. placeholder {0}: phase.n
+msgid "Phase {0}"
+msgstr "Fáze {0}"
+
+#. placeholder {0}: phase.n
 #. placeholder {0}: step.phase.n
 #. placeholder {1}: phase.title
 #. placeholder {1}: step.phase.title
@@ -20922,6 +20909,9 @@ msgstr "Zastaveno limitem využití"
 msgid "Stopped moving {name}"
 msgstr "Přesun {name} byl zastaven"
 
+msgid "stopped with an error"
+msgstr "skončila chybou"
+
 #. placeholder {0}: runResult.exitCode
 msgid "Stopped with error {0}"
 msgstr "Zastaveno s chybou {0}"
@@ -21666,6 +21656,7 @@ msgid "The chat stays as it is. Files edited since this turn, by anyone, are lef
 msgstr "Chat zůstane, jak je. Soubory, které kdokoli upravil od tohoto tahu, zůstanou beze změny a budou vypsány."
 
 #. placeholder {0}: check.name
+#. placeholder {0}: stale.name
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "Kontrola {0} už {quietFor} hlásí, že běží, ale bez zprávy. Zjisti její výsledek a zapiš nový stav."
 

@@ -536,10 +536,6 @@ msgstr "{0} tidak lagi memiliki agen yang berjalan"
 msgid "{0} idle sessions hidden"
 msgstr "{0} sesi idle disembunyikan"
 
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} in the queue"
-msgstr "{0} dalam antrean"
-
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} installed"
 msgstr "{0} terpasang"
@@ -580,10 +576,6 @@ msgstr "{0} memakai paket Gratis. {appName} Mobile tersedia untuk organisasi den
 #. placeholder {0}: BRAND.NAME
 msgid "{0} is open source, so you're never locked in. Run parallel agents the way you're used to, with chat, cloud and mobile built in."
 msgstr "{0} bersifat open source, jadi Anda tidak pernah terkunci. Jalankan agen paralel seperti biasa, dengan chat, cloud, dan mobile bawaan."
-
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} is running"
-msgstr "{0} sedang berjalan"
 
 #. placeholder {0}: host?.name ?? t({ message: "This host" })
 #. placeholder {1}: hostCompatibility.hostVersion
@@ -711,16 +703,6 @@ msgstr "{0} sedang mengerjakannya"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}, {outcome}{1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
-msgid "{0}, no word for {1}"
-msgstr "{0}, tanpa kabar selama {1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: waitingOn.check.position
-msgid "{0}, place {1} in the queue"
-msgstr "{0}, urutan {1} dalam antrean"
 
 #. placeholder {0}: workspace.hostName
 msgid "{0}: device offline"
@@ -1392,12 +1374,6 @@ msgstr "{name} meminta akses lebih"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} menulis catatan ini sendiri, dari apa yang diberitahukan kepadanya. Untuk mengubahnya, beri tahu di chat."
-
-msgid "{name}, place {position}, queued for {waited}"
-msgstr "{name}, posisi {position}, mengantre selama {waited}"
-
-msgid "{name}, queued for {waited}"
-msgstr "{name}, mengantre selama {waited}"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}: {hours} jam ({gbHours} GB-jam) per kursi"
@@ -5426,11 +5402,18 @@ msgstr "Perintah"
 msgid "Commands for {0}"
 msgstr "Perintah untuk {0}"
 
+msgid "Commands go to the voorman."
+msgstr "Perintah dikirim ke voorman."
+
 msgid "Commands only"
 msgstr "Hanya perintah"
 
 msgid "Commands run for workspace setup, teardown, and the Run button."
 msgstr "Perintah yang dijalankan untuk setup workspace, teardown, dan tombol Run."
+
+#. placeholder {0}: target.name
+msgid "Commands start a session in {0}."
+msgstr "Perintah memulai sesi di {0}."
 
 msgid "Comment"
 msgstr "Komentar"
@@ -16112,6 +16095,10 @@ msgid "Phase"
 msgstr "Fase"
 
 #. placeholder {0}: phase.n
+msgid "Phase {0}"
+msgstr "Fase {0}"
+
+#. placeholder {0}: phase.n
 #. placeholder {0}: step.phase.n
 #. placeholder {1}: phase.title
 #. placeholder {1}: step.phase.title
@@ -20922,6 +20909,9 @@ msgstr "Dihentikan oleh batas penggunaan"
 msgid "Stopped moving {name}"
 msgstr "Pemindahan {name} dihentikan"
 
+msgid "stopped with an error"
+msgstr "berhenti karena galat"
+
 #. placeholder {0}: runResult.exitCode
 msgid "Stopped with error {0}"
 msgstr "Berhenti dengan error {0}"
@@ -21666,6 +21656,7 @@ msgid "The chat stays as it is. Files edited since this turn, by anyone, are lef
 msgstr "Chat tetap seperti adanya. File yang diedit sejak giliran ini, oleh siapa pun, dibiarkan dan dicantumkan."
 
 #. placeholder {0}: check.name
+#. placeholder {0}: stale.name
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "Pemeriksaan {0} sudah {quietFor} tercatat berjalan tanpa kabar. Ambil hasilnya dan tulis status barunya."
 

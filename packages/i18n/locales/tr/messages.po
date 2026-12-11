@@ -536,10 +536,6 @@ msgstr "{0} için çalışan bir ajan artık yok"
 msgid "{0} idle sessions hidden"
 msgstr "{0} boşta oturum gizlendi"
 
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} in the queue"
-msgstr "{0} sırada"
-
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} installed"
 msgstr "{0} kuruldu"
@@ -580,10 +576,6 @@ msgstr "{0} Ücretsiz planda. {appName} Mobile, Pro planındaki kuruluşlar içi
 #. placeholder {0}: BRAND.NAME
 msgid "{0} is open source, so you're never locked in. Run parallel agents the way you're used to, with chat, cloud and mobile built in."
 msgstr "{0} açık kaynaktır, bu yüzden hiçbir zaman bağımlı kalmazsınız. Paralel ajanları alıştığınız gibi çalıştırın; sohbet, bulut ve mobil yerleşik olarak gelir."
-
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} is running"
-msgstr "{0} çalışıyor"
 
 #. placeholder {0}: host?.name ?? t({ message: "This host" })
 #. placeholder {1}: hostCompatibility.hostVersion
@@ -711,16 +703,6 @@ msgstr "{0} bunun üzerinde çalışıyor"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}, {outcome}{1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
-msgid "{0}, no word for {1}"
-msgstr "{0}, {1} süredir haber yok"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: waitingOn.check.position
-msgid "{0}, place {1} in the queue"
-msgstr "{0}, sırada {1}. sıra"
 
 #. placeholder {0}: workspace.hostName
 msgid "{0}: device offline"
@@ -1392,12 +1374,6 @@ msgstr "{name} daha fazla erişim istiyor"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} bu notları kendisine söylenenlerden kendisi yazar. Birini değiştirmek için sohbette söyleyin."
-
-msgid "{name}, place {position}, queued for {waited}"
-msgstr "{name}, {position}. sıra, {waited} süredir kuyrukta"
-
-msgid "{name}, queued for {waited}"
-msgstr "{name}, {waited} süredir kuyrukta"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}: koltuk başına {hours} saat ({gbHours} GB-saat)"
@@ -5426,11 +5402,18 @@ msgstr "Komutlar"
 msgid "Commands for {0}"
 msgstr "{0} için komutlar"
 
+msgid "Commands go to the voorman."
+msgstr "Komutlar voorman'a gider."
+
 msgid "Commands only"
 msgstr "Yalnızca komutlar"
 
 msgid "Commands run for workspace setup, teardown, and the Run button."
 msgstr "Çalışma alanı kurulumu, kapatması ve Çalıştır düğmesi için çalıştırılan komutlar."
+
+#. placeholder {0}: target.name
+msgid "Commands start a session in {0}."
+msgstr "Komutlar {0} içinde bir oturum başlatır."
 
 msgid "Comment"
 msgstr "Yorum yap"
@@ -16112,6 +16095,10 @@ msgid "Phase"
 msgstr "Aşama"
 
 #. placeholder {0}: phase.n
+msgid "Phase {0}"
+msgstr "Aşama {0}"
+
+#. placeholder {0}: phase.n
 #. placeholder {0}: step.phase.n
 #. placeholder {1}: phase.title
 #. placeholder {1}: step.phase.title
@@ -20922,6 +20909,9 @@ msgstr "Kullanım sınırı nedeniyle durduruldu"
 msgid "Stopped moving {name}"
 msgstr "{name} taşınması durduruldu"
 
+msgid "stopped with an error"
+msgstr "bir hatayla durdu"
+
 #. placeholder {0}: runResult.exitCode
 msgid "Stopped with error {0}"
 msgstr "{0} hatasıyla durdu"
@@ -21666,6 +21656,7 @@ msgid "The chat stays as it is. Files edited since this turn, by anyone, are lef
 msgstr "Sohbet olduğu gibi kalır. Bu turdan sonra herhangi biri tarafından düzenlenen dosyalara dokunulmaz ve listelenir."
 
 #. placeholder {0}: check.name
+#. placeholder {0}: stale.name
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "{0} denetimi {quietFor} süredir haber vermeden çalışıyor görünüyor. Sonucunu al ve yeni durumu yaz."
 

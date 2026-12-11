@@ -536,10 +536,6 @@ msgstr "{0} n'a plus d'agent en cours"
 msgid "{0} idle sessions hidden"
 msgstr "{0} sessions inactives masquées"
 
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} in the queue"
-msgstr "{0} dans la file d'attente"
-
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} installed"
 msgstr "{0} installé"
@@ -580,10 +576,6 @@ msgstr "{0} utilise le forfait Free. {appName} Mobile est disponible pour les or
 #. placeholder {0}: BRAND.NAME
 msgid "{0} is open source, so you're never locked in. Run parallel agents the way you're used to, with chat, cloud and mobile built in."
 msgstr "{0} est open source, vous n'êtes donc jamais enfermé. Lancez des agents en parallèle comme d'habitude, avec le chat, le cloud et le mobile intégrés."
-
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} is running"
-msgstr "{0} est en cours d'exécution"
 
 #. placeholder {0}: host?.name ?? t({ message: "This host" })
 #. placeholder {1}: hostCompatibility.hostVersion
@@ -711,16 +703,6 @@ msgstr "{0} y travaille"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}, {outcome}{1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
-msgid "{0}, no word for {1}"
-msgstr "{0}, sans nouvelles depuis {1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: waitingOn.check.position
-msgid "{0}, place {1} in the queue"
-msgstr "{0}, place {1} dans la file d'attente"
 
 #. placeholder {0}: workspace.hostName
 msgid "{0}: device offline"
@@ -1392,12 +1374,6 @@ msgstr "{name} demande plus d'accès"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} écrit ces notes lui-même, à partir de ce qu'on lui dit. Pour en changer une, dites-le-lui dans le chat."
-
-msgid "{name}, place {position}, queued for {waited}"
-msgstr "{name}, place {position}, en file depuis {waited}"
-
-msgid "{name}, queued for {waited}"
-msgstr "{name}, en file depuis {waited}"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name} : {hours} heures ({gbHours} GB-heures) par siège"
@@ -5426,11 +5402,18 @@ msgstr "Commandes"
 msgid "Commands for {0}"
 msgstr "Commandes pour {0}"
 
+msgid "Commands go to the voorman."
+msgstr "Les commandes vont au voorman."
+
 msgid "Commands only"
 msgstr "Commandes seulement"
 
 msgid "Commands run for workspace setup, teardown, and the Run button."
 msgstr "Commandes exécutées pour la configuration et le nettoyage de l'espace de travail, ainsi que pour le bouton Exécuter."
+
+#. placeholder {0}: target.name
+msgid "Commands start a session in {0}."
+msgstr "Les commandes démarrent une session dans {0}."
 
 msgid "Comment"
 msgstr "Commenter"
@@ -16112,6 +16095,10 @@ msgid "Phase"
 msgstr "Phase"
 
 #. placeholder {0}: phase.n
+msgid "Phase {0}"
+msgstr "Phase {0}"
+
+#. placeholder {0}: phase.n
 #. placeholder {0}: step.phase.n
 #. placeholder {1}: phase.title
 #. placeholder {1}: step.phase.title
@@ -20922,6 +20909,9 @@ msgstr "Arrêté par la limite d'utilisation"
 msgid "Stopped moving {name}"
 msgstr "Déplacement de {name} arrêté"
 
+msgid "stopped with an error"
+msgstr "arrêtée sur une erreur"
+
 #. placeholder {0}: runResult.exitCode
 msgid "Stopped with error {0}"
 msgstr "Arrêté avec l'erreur {0}"
@@ -21666,6 +21656,7 @@ msgid "The chat stays as it is. Files edited since this turn, by anyone, are lef
 msgstr "Le chat reste tel quel. Les fichiers modifiés depuis ce tour, par qui que ce soit, ne sont pas touchés et sont listés."
 
 #. placeholder {0}: check.name
+#. placeholder {0}: stale.name
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "La vérification {0} est indiquée en cours depuis {quietFor} sans nouvelles. Récupère son résultat et écris le nouvel état."
 

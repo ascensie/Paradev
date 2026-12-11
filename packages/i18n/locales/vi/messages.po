@@ -536,10 +536,6 @@ msgstr "{0} không còn agent nào đang chạy"
 msgid "{0} idle sessions hidden"
 msgstr "Đã ẩn {0} phiên rảnh"
 
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} in the queue"
-msgstr "{0} trong hàng đợi"
-
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} installed"
 msgstr "Đã cài {0}"
@@ -580,10 +576,6 @@ msgstr "{0} đang dùng gói Free. {appName} Mobile chỉ dành cho tổ chức 
 #. placeholder {0}: BRAND.NAME
 msgid "{0} is open source, so you're never locked in. Run parallel agents the way you're used to, with chat, cloud and mobile built in."
 msgstr "{0} là mã nguồn mở, nên bạn không bao giờ bị khóa chặt. Chạy agent song song theo cách bạn đã quen, với chat, cloud và di động có sẵn."
-
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} is running"
-msgstr "{0} đang chạy"
 
 #. placeholder {0}: host?.name ?? t({ message: "This host" })
 #. placeholder {1}: hostCompatibility.hostVersion
@@ -711,16 +703,6 @@ msgstr "{0} đang làm việc này"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}, {outcome}{1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
-msgid "{0}, no word for {1}"
-msgstr "{0}, không có tin trong {1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: waitingOn.check.position
-msgid "{0}, place {1} in the queue"
-msgstr "{0}, vị trí {1} trong hàng đợi"
 
 #. placeholder {0}: workspace.hostName
 msgid "{0}: device offline"
@@ -1392,12 +1374,6 @@ msgstr "{name} muốn có thêm quyền truy cập"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} tự viết các ghi chú này từ những gì được cho biết. Để thay đổi, hãy nói với nó trong cuộc trò chuyện."
-
-msgid "{name}, place {position}, queued for {waited}"
-msgstr "{name}, vị trí {position}, đã chờ {waited}"
-
-msgid "{name}, queued for {waited}"
-msgstr "{name}, đã chờ {waited}"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}: {hours} giờ ({gbHours} GB-giờ) mỗi người dùng"
@@ -5426,11 +5402,18 @@ msgstr "Lệnh"
 msgid "Commands for {0}"
 msgstr "Lệnh cho {0}"
 
+msgid "Commands go to the voorman."
+msgstr "Lệnh được gửi tới voorman."
+
 msgid "Commands only"
 msgstr "Chỉ lệnh"
 
 msgid "Commands run for workspace setup, teardown, and the Run button."
 msgstr "Các lệnh chạy khi thiết lập, dọn dẹp workspace và khi nhấn nút Chạy."
+
+#. placeholder {0}: target.name
+msgid "Commands start a session in {0}."
+msgstr "Lệnh sẽ bắt đầu một phiên trong {0}."
 
 msgid "Comment"
 msgstr "Bình luận"
@@ -16112,6 +16095,10 @@ msgid "Phase"
 msgstr "Giai đoạn"
 
 #. placeholder {0}: phase.n
+msgid "Phase {0}"
+msgstr "Giai đoạn {0}"
+
+#. placeholder {0}: phase.n
 #. placeholder {0}: step.phase.n
 #. placeholder {1}: phase.title
 #. placeholder {1}: step.phase.title
@@ -20922,6 +20909,9 @@ msgstr "Đã dừng do giới hạn sử dụng"
 msgid "Stopped moving {name}"
 msgstr "Đã dừng chuyển {name}"
 
+msgid "stopped with an error"
+msgstr "đã dừng do lỗi"
+
 #. placeholder {0}: runResult.exitCode
 msgid "Stopped with error {0}"
 msgstr "Đã dừng với lỗi {0}"
@@ -21666,6 +21656,7 @@ msgid "The chat stays as it is. Files edited since this turn, by anyone, are lef
 msgstr "Chat vẫn giữ nguyên. Các tệp đã được bất kỳ ai sửa kể từ lượt này sẽ được giữ nguyên và liệt kê."
 
 #. placeholder {0}: check.name
+#. placeholder {0}: stale.name
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "Kiểm tra {0} đã báo đang chạy {quietFor} mà không có tin. Hãy lấy kết quả và ghi trạng thái mới."
 

@@ -536,10 +536,6 @@ msgstr "{0} で実行中のエージェントはもうありません"
 msgid "{0} idle sessions hidden"
 msgstr "アイドル中のセッション{0}件を非表示"
 
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} in the queue"
-msgstr "キュー内に{0}件"
-
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} installed"
 msgstr "{0}をインストールしました"
@@ -580,10 +576,6 @@ msgstr "{0}はFreeプランです。{appName} MobileはProプランの組織で�
 #. placeholder {0}: BRAND.NAME
 msgid "{0} is open source, so you're never locked in. Run parallel agents the way you're used to, with chat, cloud and mobile built in."
 msgstr "{0} はオープンソースなので、ロックインされることはありません。使い慣れた方法でエージェントを並列実行でき、チャット、クラウド、モバイルも組み込まれています。"
-
-#. placeholder {0}: waitingOn.check.name
-msgid "{0} is running"
-msgstr "{0}は実行中"
 
 #. placeholder {0}: host?.name ?? t({ message: "This host" })
 #. placeholder {1}: hostCompatibility.hostVersion
@@ -711,16 +703,6 @@ msgstr "{0} が作業中です"
 #. placeholder {1}: took ? `, ${took}` : ""
 msgid "{0}, {outcome}{1}"
 msgstr "{0}、{outcome}{1}"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: formatElapsed(Date.parse(waitingOn.check.since), now)
-msgid "{0}, no word for {1}"
-msgstr "{0}、{1} 応答なし"
-
-#. placeholder {0}: waitingOn.check.name
-#. placeholder {1}: waitingOn.check.position
-msgid "{0}, place {1} in the queue"
-msgstr "{0}、キューの{1}番目"
 
 #. placeholder {0}: workspace.hostName
 msgid "{0}: device offline"
@@ -1392,12 +1374,6 @@ msgstr "{name} がより多くのアクセスを求めています"
 
 msgid "{name} writes these notes itself, from what it is told. To change one, tell it in the chat."
 msgstr "{name} は伝えられた内容からこれらのメモを自分で書きます。変更するには、チャットで伝えてください。"
-
-msgid "{name}, place {position}, queued for {waited}"
-msgstr "{name}、{position} 番目、{waited} 待機中"
-
-msgid "{name}, queued for {waited}"
-msgstr "{name}、{waited} 待機中"
 
 msgid "{name}: {hours} hours ({gbHours} GB-hours) per seat"
 msgstr "{name}: 1席あたり {hours} 時間（{gbHours} GB 時間）"
@@ -5426,11 +5402,18 @@ msgstr "コマンド"
 msgid "Commands for {0}"
 msgstr "{0} のコマンド"
 
+msgid "Commands go to the voorman."
+msgstr "コマンドは voorman に送られます。"
+
 msgid "Commands only"
 msgstr "コマンドのみ"
 
 msgid "Commands run for workspace setup, teardown, and the Run button."
 msgstr "ワークスペースのセットアップ、ティアダウン、実行ボタンで実行されるコマンド。"
+
+#. placeholder {0}: target.name
+msgid "Commands start a session in {0}."
+msgstr "コマンドは {0} でセッションを開始します。"
 
 msgid "Comment"
 msgstr "コメント"
@@ -16112,6 +16095,10 @@ msgid "Phase"
 msgstr "フェーズ"
 
 #. placeholder {0}: phase.n
+msgid "Phase {0}"
+msgstr "フェーズ {0}"
+
+#. placeholder {0}: phase.n
 #. placeholder {0}: step.phase.n
 #. placeholder {1}: phase.title
 #. placeholder {1}: step.phase.title
@@ -20922,6 +20909,9 @@ msgstr "使用量の上限により停止"
 msgid "Stopped moving {name}"
 msgstr "{name} の移動を停止しました"
 
+msgid "stopped with an error"
+msgstr "エラーで停止"
+
 #. placeholder {0}: runResult.exitCode
 msgid "Stopped with error {0}"
 msgstr "エラー {0} で停止しました"
@@ -21666,6 +21656,7 @@ msgid "The chat stays as it is. Files edited since this turn, by anyone, are lef
 msgstr "チャットはそのまま残ります。このターンの後に誰かが編集したファイルはそのままにし、一覧に表示します。"
 
 #. placeholder {0}: check.name
+#. placeholder {0}: stale.name
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "チェック {0} は {quietFor} 前から実行中のまま応答がありません。結果を取得して新しい状態を書き込んでください。"
 
