@@ -287,9 +287,17 @@ msgstr "{0, plural, one {작업 #개} other {작업 #개}}"
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, other {터미널 #개 실행 중}}"
 
+#. placeholder {0}: row.worktree.uncommitted
+msgid "{0, plural, one {# uncommitted file} other {# uncommitted files}}"
+msgstr "{0, plural, one {커밋 안 된 파일 #개} other {커밋 안 된 파일 #개}}"
+
 #. placeholder {0}: row.lines
 msgid "{0, plural, one {# unmodified line} other {# unmodified lines}}"
 msgstr "{0, plural, other {변경 없는 줄 #개}}"
+
+#. placeholder {0}: row.worktree.unpushed
+msgid "{0, plural, one {# unpushed commit} other {# unpushed commits}}"
+msgstr "{0, plural, one {푸시 안 된 커밋 #개} other {푸시 안 된 커밋 #개}}"
 
 #. placeholder {0}: counts.working
 msgid "{0, plural, one {# working} other {# working}}"
@@ -630,11 +638,6 @@ msgstr "{1}에 {0} 토큰"
 #. placeholder {1}: String(calendar.activeDays)
 msgid "{0} tokens over {1} active days"
 msgstr "활동 {1}일 동안 토큰 {0}개"
-
-#. placeholder {0}: row.worktree.uncommitted
-#. placeholder {1}: row.worktree.unpushed
-msgid "{0} uncommitted, {1} unpushed"
-msgstr "커밋 안 됨 {0}, 푸시 안 됨 {1}"
 
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} uninstalled"

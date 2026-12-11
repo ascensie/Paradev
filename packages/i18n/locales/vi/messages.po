@@ -287,9 +287,17 @@ msgstr "{0, plural, one {# tác vụ} other {# tác vụ}}"
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, other {# terminal đang chạy}}"
 
+#. placeholder {0}: row.worktree.uncommitted
+msgid "{0, plural, one {# uncommitted file} other {# uncommitted files}}"
+msgstr "{0, plural, one {# tệp chưa commit} other {# tệp chưa commit}}"
+
 #. placeholder {0}: row.lines
 msgid "{0, plural, one {# unmodified line} other {# unmodified lines}}"
 msgstr "{0, plural, other {# dòng không thay đổi}}"
+
+#. placeholder {0}: row.worktree.unpushed
+msgid "{0, plural, one {# unpushed commit} other {# unpushed commits}}"
+msgstr "{0, plural, one {# commit chưa push} other {# commit chưa push}}"
 
 #. placeholder {0}: counts.working
 msgid "{0, plural, one {# working} other {# working}}"
@@ -630,11 +638,6 @@ msgstr "{0} token vào {1}"
 #. placeholder {1}: String(calendar.activeDays)
 msgid "{0} tokens over {1} active days"
 msgstr "{0} token trong {1} ngày hoạt động"
-
-#. placeholder {0}: row.worktree.uncommitted
-#. placeholder {1}: row.worktree.unpushed
-msgid "{0} uncommitted, {1} unpushed"
-msgstr "{0} chưa commit, {1} chưa push"
 
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} uninstalled"

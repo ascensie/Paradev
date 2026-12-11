@@ -281,9 +281,17 @@ msgstr "{0, plural, one {# завдання} few {# завдання} many {# з
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, one {Запущено # термінал} few {Запущено # термінали} many {Запущено # терміналів} other {Запущено # термінала}}"
 
+#. placeholder {0}: row.worktree.uncommitted
+msgid "{0, plural, one {# uncommitted file} other {# uncommitted files}}"
+msgstr "{0, plural, one {# незакомічений файл} few {# незакомічені файли} many {# незакомічених файлів} other {# незакоміченого файлу}}"
+
 #. placeholder {0}: row.lines
 msgid "{0, plural, one {# unmodified line} other {# unmodified lines}}"
 msgstr "{0, plural, one {# рядок без змін} few {# рядки без змін} many {# рядків без змін} other {# рядка без змін}}"
+
+#. placeholder {0}: row.worktree.unpushed
+msgid "{0, plural, one {# unpushed commit} other {# unpushed commits}}"
+msgstr "{0, plural, one {# ненадісланий коміт} few {# ненадіслані коміти} many {# ненадісланих комітів} other {# ненадісланого коміту}}"
 
 #. placeholder {0}: counts.working
 msgid "{0, plural, one {# working} other {# working}}"
@@ -624,11 +632,6 @@ msgstr "{0} токенів за {1}"
 #. placeholder {1}: String(calendar.activeDays)
 msgid "{0} tokens over {1} active days"
 msgstr "{0} токенів · активних днів: {1}"
-
-#. placeholder {0}: row.worktree.uncommitted
-#. placeholder {1}: row.worktree.unpushed
-msgid "{0} uncommitted, {1} unpushed"
-msgstr "{0} не закомічено, {1} не надіслано"
 
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} uninstalled"

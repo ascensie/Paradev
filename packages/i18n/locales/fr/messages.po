@@ -287,9 +287,17 @@ msgstr "{0, plural, one {# tâche} other {# tâches}}"
 msgid "{0, plural, one {# terminal running} other {# terminals running}}"
 msgstr "{0, plural, one {# terminal en cours} other {# terminaux en cours}}"
 
+#. placeholder {0}: row.worktree.uncommitted
+msgid "{0, plural, one {# uncommitted file} other {# uncommitted files}}"
+msgstr "{0, plural, one {# fichier non commité} other {# fichiers non commités}}"
+
 #. placeholder {0}: row.lines
 msgid "{0, plural, one {# unmodified line} other {# unmodified lines}}"
 msgstr "{0, plural, one {# ligne non modifiée} other {# lignes non modifiées}}"
+
+#. placeholder {0}: row.worktree.unpushed
+msgid "{0, plural, one {# unpushed commit} other {# unpushed commits}}"
+msgstr "{0, plural, one {# commit non poussé} other {# commits non poussés}}"
 
 #. placeholder {0}: counts.working
 msgid "{0, plural, one {# working} other {# working}}"
@@ -630,11 +638,6 @@ msgstr "{0} tokens le {1}"
 #. placeholder {1}: String(calendar.activeDays)
 msgid "{0} tokens over {1} active days"
 msgstr "{0} tokens sur {1} jours actifs"
-
-#. placeholder {0}: row.worktree.uncommitted
-#. placeholder {1}: row.worktree.unpushed
-msgid "{0} uncommitted, {1} unpushed"
-msgstr "{0} non commités, {1} non poussés"
 
 #. placeholder {0}: displayName(variables.name)
 msgid "{0} uninstalled"
