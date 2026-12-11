@@ -73,6 +73,7 @@ import {
 	disposeLocalMobileDevices,
 	startLocalMobileDeviceCleanup,
 } from "./trpc/router/mobile";
+import { startStatusFileWatcher } from "./trpc/router/session-status/start-status-file-watcher";
 import {
 	resumeCrashedAgentSessions,
 	resumeSessionDepsFor,
@@ -254,6 +255,7 @@ export function createApp(options: CreateAppOptions): CreateAppResult {
 	// EventBus): newly created workspaces get their first branch/upstream sync
 	// + PR link immediately instead of waiting for the 5-min safety net.
 	pullRequestRuntime.subscribeToWorkspaceEvents(eventBus);
+	const statusFiles = startStatusFileWatcher(db, eventBus);
 
 	const terminalAgentPersistence = new SqliteTerminalAgentBindingPersistence(
 		db,
@@ -597,6 +599,7 @@ export function createApp(options: CreateAppOptions): CreateAppResult {
 					browserBridge: config.browserBridge,
 					apiAuth: providers.auth,
 					isLocalCaller: c.req.header(SUPERSET_RELAYED_HEADER) === undefined,
+					statusFileWatcher: statusFiles.watcher,
 				} as Record<string, unknown>;
 			},
 		}),
@@ -616,6 +619,11 @@ export function createApp(options: CreateAppOptions): CreateAppResult {
 			pullRequestRuntime.stop();
 		} catch (err) {
 			console.warn("[host-service] pullRequestRuntime.stop failed:", err);
+		}
+		try {
+			statusFiles.stop();
+		} catch (err) {
+			console.warn("[host-service] statusFiles.stop failed:", err);
 		}
 		try {
 			pageWatch.stop();

@@ -278,6 +278,20 @@ export interface PlanMarksChangedMessage {
 	occurredAt: number;
 }
 
+/** A session wrote its status or checks file in a workspace of the project; refetch `sessionStatus.getAll`. */
+export interface SessionStatusChangedMessage {
+	type: "session-status:changed";
+	projectId: string;
+	occurredAt: number;
+}
+
+/** A plan file changed in a workspace of the project; refetch `planProgress.list`. */
+export interface PlanProgressChangedMessage {
+	type: "plan-progress:changed";
+	projectId: string;
+	occurredAt: number;
+}
+
 export type ServerMessage =
 	| FsEventsMessage
 	| GitChangedMessage
@@ -295,6 +309,8 @@ export type ServerMessage =
 	| QuestionsChangedMessage
 	| ActionsChangedMessage
 	| PlanMarksChangedMessage
+	| SessionStatusChangedMessage
+	| PlanProgressChangedMessage
 	| EventBusErrorMessage
 	| EventBusPongMessage;
 
