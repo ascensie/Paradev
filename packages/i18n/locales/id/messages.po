@@ -1583,6 +1583,9 @@ msgstr "{start} – {end}"
 msgid "{started, plural, one {Started # automation} other {Started # automations}}"
 msgstr "{started, plural, one {# otomatisasi dimulai} other {# otomatisasi dimulai}}"
 
+msgid "{step} · quiet for {elapsed}"
+msgstr "{step} · diam selama {elapsed}"
+
 msgid "{subagentCount, plural, one {# subagent running} other {# subagents running}}"
 msgstr "{subagentCount, plural, other {# subagen berjalan}}"
 
@@ -1597,6 +1600,9 @@ msgstr "{teardownFailureCount, plural, one {Tetap hapus} other {Tetap hapus #}}"
 
 msgid "{threshold, plural, one {# agent PR merged} other {# agent PRs merged}}"
 msgstr "{threshold, plural, other {# PR agen digabungkan}}"
+
+msgid "{title} · works on it now"
+msgstr "{title} · sedang dikerjakan"
 
 msgid "{title} (copy)"
 msgstr "{title} (salinan)"
@@ -2101,8 +2107,8 @@ msgstr "Sebuah sesi menanyakan sesuatu kepada Anda, atau sebuah tindakan dari re
 msgid "A session starts in {0}"
 msgstr "Sesi dimulai di {0}"
 
-msgid "A session works on this plan, or the plan or its sessions had word in the last two days."
-msgstr "Sebuah sesi mengerjakan rencana ini, atau rencana atau sesinya memberi kabar dalam dua hari terakhir."
+msgid "A session works on this plan right now."
+msgstr "Sebuah sesi sedang mengerjakan rencana ini sekarang."
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Kunci tugas terdiri dari 1 hingga 5 huruf atau angka dan diawali huruf."
@@ -14351,6 +14357,9 @@ msgstr "Belum ada anggota tim Anda yang membagikan otomatisasi."
 msgid "Nobody reviews differently because of it."
 msgstr "Tidak ada yang mereview secara berbeda karenanya."
 
+msgid "Nobody works on it right now, but the plan or its sessions had word in the last two days."
+msgstr "Tidak ada yang mengerjakannya sekarang, tetapi rencana atau sesinya memberi kabar dalam dua hari terakhir."
+
 msgid "none"
 msgstr "tidak ada"
 
@@ -16088,6 +16097,10 @@ msgstr "Jeda animasi"
 msgid "Pause the nightly cleanup automation"
 msgstr "Jeda otomatisasi pembersihan malam"
 
+msgid "Paused"
+msgstr "Dijeda"
+
+msgctxt "plan status"
 msgid "Paused"
 msgstr "Dijeda"
 
@@ -23227,8 +23240,8 @@ msgctxt "compare page type"
 msgid "Tutorial"
 msgstr "Tutorial"
 
-msgid "Two days without word from a session or the plan files, and nobody works on it."
-msgstr "Dua hari tanpa kabar dari sesi atau file rencana, dan tidak ada yang mengerjakannya."
+msgid "Two days without word from a session or the plan files, and nobody works on it now."
+msgstr "Dua hari tanpa kabar dari sesi atau file rencana, dan tidak ada yang mengerjakannya sekarang."
 
 msgid "Two Hands"
 msgstr "Dua tangan"

@@ -1583,6 +1583,9 @@ msgstr "{start} – {end}"
 msgid "{started, plural, one {Started # automation} other {Started # automations}}"
 msgstr "{started, plural, one {# automatisering gestart} other {# automatiseringen gestart}}"
 
+msgid "{step} · quiet for {elapsed}"
+msgstr "{step} · stil sinds {elapsed}"
+
 msgid "{subagentCount, plural, one {# subagent running} other {# subagents running}}"
 msgstr "{subagentCount, plural, one {# subagent actief} other {# subagents actief}}"
 
@@ -1597,6 +1600,9 @@ msgstr "{teardownFailureCount, plural, one {Toch verwijderen} other {Toch # verw
 
 msgid "{threshold, plural, one {# agent PR merged} other {# agent PRs merged}}"
 msgstr "{threshold, plural, one {# agent-PR gemerged} other {# agent-PR's gemerged}}"
+
+msgid "{title} · works on it now"
+msgstr "{title} · wordt nu aan gewerkt"
 
 msgid "{title} (copy)"
 msgstr "{title} (kopie)"
@@ -2101,8 +2107,8 @@ msgstr "Een sessie vraagt je iets, of een actie van dit plan wacht op jou."
 msgid "A session starts in {0}"
 msgstr "Er start een sessie in {0}"
 
-msgid "A session works on this plan, or the plan or its sessions had word in the last two days."
-msgstr "Een sessie werkt aan dit plan, of het plan of zijn sessies lieten de laatste twee dagen iets horen."
+msgid "A session works on this plan right now."
+msgstr "Er werkt nu een sessie aan dit plan."
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Een taaksleutel bestaat uit 1 tot 5 letters of cijfers en begint met een letter."
@@ -14351,6 +14357,9 @@ msgstr "Nog niemand in je team heeft automatiseringen gedeeld."
 msgid "Nobody reviews differently because of it."
 msgstr "Niemand reviewt er anders door."
 
+msgid "Nobody works on it right now, but the plan or its sessions had word in the last two days."
+msgstr "Er werkt nu niemand aan, maar het plan of zijn sessies lieten de laatste twee dagen nog van zich horen."
+
 msgid "none"
 msgstr "geen"
 
@@ -16088,6 +16097,10 @@ msgstr "Animatie pauzeren"
 msgid "Pause the nightly cleanup automation"
 msgstr "Pauzeer de nachtelijke opschoonautomatisering"
 
+msgid "Paused"
+msgstr "Gepauzeerd"
+
+msgctxt "plan status"
 msgid "Paused"
 msgstr "Gepauzeerd"
 
@@ -23227,8 +23240,8 @@ msgctxt "compare page type"
 msgid "Tutorial"
 msgstr "Tutorial"
 
-msgid "Two days without word from a session or the plan files, and nobody works on it."
-msgstr "Twee dagen niets van een sessie of de planbestanden, en niemand werkt eraan."
+msgid "Two days without word from a session or the plan files, and nobody works on it now."
+msgstr "Twee dagen niets van een sessie of de planbestanden, en niemand werkt er nu aan."
 
 msgid "Two Hands"
 msgstr "Twee handen"

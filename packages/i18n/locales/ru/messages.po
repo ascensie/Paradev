@@ -1583,6 +1583,9 @@ msgstr "{start} – {end}"
 msgid "{started, plural, one {Started # automation} other {Started # automations}}"
 msgstr "{started, plural, one {Запущена # автоматизация} few {Запущено # автоматизации} many {Запущено # автоматизаций} other {Запущено # автоматизаций}}"
 
+msgid "{step} · quiet for {elapsed}"
+msgstr "{step} · тишина уже {elapsed}"
+
 msgid "{subagentCount, plural, one {# subagent running} other {# subagents running}}"
 msgstr "{subagentCount, plural, one {# субагент выполняется} few {# субагента выполняются} many {# субагентов выполняются} other {# субагента выполняются}}"
 
@@ -1597,6 +1600,9 @@ msgstr "{teardownFailureCount, plural, one {Всё равно удалить} fe
 
 msgid "{threshold, plural, one {# agent PR merged} other {# agent PRs merged}}"
 msgstr "{threshold, plural, one {влит # PR агента} few {влито # PR агента} many {влито # PR агента} other {влито # PR агента}}"
+
+msgid "{title} · works on it now"
+msgstr "{title} · сейчас в работе"
 
 msgid "{title} (copy)"
 msgstr "{title} (копия)"
@@ -2101,8 +2107,8 @@ msgstr "Сессия что-то спрашивает у вас, или дейс
 msgid "A session starts in {0}"
 msgstr "В {0} запускается сессия"
 
-msgid "A session works on this plan, or the plan or its sessions had word in the last two days."
-msgstr "Над этим планом работает сессия, или план или его сессии подавали признаки жизни за последние два дня."
+msgid "A session works on this plan right now."
+msgstr "Сейчас над этим планом работает сессия."
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Ключ задач — от 1 до 5 букв или цифр, первая — буква."
@@ -14351,6 +14357,9 @@ msgstr "Никто в команде пока не поделился автом
 msgid "Nobody reviews differently because of it."
 msgstr "Из-за этого никто не проверяет код иначе."
 
+msgid "Nobody works on it right now, but the plan or its sessions had word in the last two days."
+msgstr "Сейчас над ним никто не работает, но план или его сессии давали о себе знать за последние два дня."
+
 msgid "none"
 msgstr "нет"
 
@@ -16090,6 +16099,10 @@ msgstr "Приостанови ночную автоматизацию очис�
 
 msgid "Paused"
 msgstr "Приостановлена"
+
+msgctxt "plan status"
+msgid "Paused"
+msgstr "Приостановлен"
 
 msgctxt "project state"
 msgid "Paused"
@@ -23227,8 +23240,8 @@ msgctxt "compare page type"
 msgid "Tutorial"
 msgstr "Руководство"
 
-msgid "Two days without word from a session or the plan files, and nobody works on it."
-msgstr "Два дня без вестей от сессии или из файлов плана, и никто над ним не работает."
+msgid "Two days without word from a session or the plan files, and nobody works on it now."
+msgstr "Два дня без вестей от сессии или из файлов плана, и сейчас над ним никто не работает."
 
 msgid "Two Hands"
 msgstr "Две руки"

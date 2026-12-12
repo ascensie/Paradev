@@ -1583,6 +1583,9 @@ msgstr "{start} – {end}"
 msgid "{started, plural, one {Started # automation} other {Started # automations}}"
 msgstr "{started, plural, one {已啟動 # 個自動化} other {已啟動 # 個自動化}}"
 
+msgid "{step} · quiet for {elapsed}"
+msgstr "{step} · 已沉默 {elapsed}"
+
 msgid "{subagentCount, plural, one {# subagent running} other {# subagents running}}"
 msgstr "{subagentCount, plural, other {# 個子代理程式執行中}}"
 
@@ -1597,6 +1600,9 @@ msgstr "{teardownFailureCount, plural, one {仍然刪除} other {仍然刪除#�
 
 msgid "{threshold, plural, one {# agent PR merged} other {# agent PRs merged}}"
 msgstr "{threshold, plural, other {已合併 # 個智慧代理 PR}}"
+
+msgid "{title} · works on it now"
+msgstr "{title} · 正在處理"
 
 msgid "{title} (copy)"
 msgstr "{title}（副本）"
@@ -2101,8 +2107,8 @@ msgstr "有會話在問你問題，或此計畫的某項操作在等你。"
 msgid "A session starts in {0}"
 msgstr "正在 {0} 中啟動工作階段"
 
-msgid "A session works on this plan, or the plan or its sessions had word in the last two days."
-msgstr "有會話在處理此計畫，或計畫及其會話在過去兩天內有動靜。"
+msgid "A session works on this plan right now."
+msgstr "現在有工作階段正在處理這個計畫。"
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "任務鍵為 1 到 5 個字母或數字，且以字母開頭。"
@@ -14351,6 +14357,9 @@ msgstr "團隊裡還沒有人共享自動化。"
 msgid "Nobody reviews differently because of it."
 msgstr "沒有人因此改變審查方式。"
 
+msgid "Nobody works on it right now, but the plan or its sessions had word in the last two days."
+msgstr "現在沒有人在處理，但計畫或其工作階段在最近兩天內有動靜。"
+
 msgid "none"
 msgstr "無"
 
@@ -16088,6 +16097,10 @@ msgstr "暫停動畫"
 msgid "Pause the nightly cleanup automation"
 msgstr "暫停每晚的清理自動化"
 
+msgid "Paused"
+msgstr "已暫停"
+
+msgctxt "plan status"
 msgid "Paused"
 msgstr "已暫停"
 
@@ -23227,8 +23240,8 @@ msgctxt "compare page type"
 msgid "Tutorial"
 msgstr "教學"
 
-msgid "Two days without word from a session or the plan files, and nobody works on it."
-msgstr "兩天沒有來自會話或計畫檔案的動靜，也沒有人在處理。"
+msgid "Two days without word from a session or the plan files, and nobody works on it now."
+msgstr "兩天沒有來自工作階段或計畫檔案的動靜，現在也沒有人在處理。"
 
 msgid "Two Hands"
 msgstr "雙手齊開"

@@ -1583,6 +1583,9 @@ msgstr "{start}～{end}"
 msgid "{started, plural, one {Started # automation} other {Started # automations}}"
 msgstr "{started, plural, one {#件のオートメーションを開始しました} other {#件のオートメーションを開始しました}}"
 
+msgid "{step} · quiet for {elapsed}"
+msgstr "{step} · {elapsed} 静か"
+
 msgid "{subagentCount, plural, one {# subagent running} other {# subagents running}}"
 msgstr "{subagentCount, plural, other {# 件のサブエージェントが実行中}}"
 
@@ -1597,6 +1600,9 @@ msgstr "{teardownFailureCount, plural, one {それでも削除} other {それで
 
 msgid "{threshold, plural, one {# agent PR merged} other {# agent PRs merged}}"
 msgstr "{threshold, plural, other {#件のエージェントPRをマージ}}"
+
+msgid "{title} · works on it now"
+msgstr "{title} · 現在作業中"
 
 msgid "{title} (copy)"
 msgstr "{title}（コピー）"
@@ -2101,8 +2107,8 @@ msgstr "セッションがあなたに質問しているか、この計画のア
 msgid "A session starts in {0}"
 msgstr "{0} でセッションを開始します"
 
-msgid "A session works on this plan, or the plan or its sessions had word in the last two days."
-msgstr "この計画でセッションが作業中か、計画またはそのセッションが直近 2 日以内に更新されました。"
+msgid "A session works on this plan right now."
+msgstr "セッションが今この計画で作業しています。"
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "タスクキーは英字で始まる 1〜5 文字の英数字です。"
@@ -14351,6 +14357,9 @@ msgstr "チームで共有されたオートメーションはまだありませ
 msgid "Nobody reviews differently because of it."
 msgstr "それによってレビューのやり方が変わることはない。"
 
+msgid "Nobody works on it right now, but the plan or its sessions had word in the last two days."
+msgstr "今は誰も作業していませんが、計画またはそのセッションから過去 2 日以内に動きがありました。"
+
 msgid "none"
 msgstr "なし"
 
@@ -16088,6 +16097,10 @@ msgstr "アニメーションを一時停止"
 msgid "Pause the nightly cleanup automation"
 msgstr "夜間クリーンアップのオートメーションを一時停止して"
 
+msgid "Paused"
+msgstr "一時停止中"
+
+msgctxt "plan status"
 msgid "Paused"
 msgstr "一時停止中"
 
@@ -23227,8 +23240,8 @@ msgctxt "compare page type"
 msgid "Tutorial"
 msgstr "チュートリアル"
 
-msgid "Two days without word from a session or the plan files, and nobody works on it."
-msgstr "2 日間セッションからも計画ファイルからも音沙汰がなく、誰も作業していません。"
+msgid "Two days without word from a session or the plan files, and nobody works on it now."
+msgstr "2 日間セッションからも計画ファイルからも音沙汰がなく、今は誰も作業していません。"
 
 msgid "Two Hands"
 msgstr "両手"

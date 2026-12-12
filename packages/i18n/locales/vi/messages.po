@@ -1583,6 +1583,9 @@ msgstr "{start} – {end}"
 msgid "{started, plural, one {Started # automation} other {Started # automations}}"
 msgstr "{started, plural, one {Đã khởi chạy # tự động hóa} other {Đã khởi chạy # tự động hóa}}"
 
+msgid "{step} · quiet for {elapsed}"
+msgstr "{step} · im lặng {elapsed}"
+
 msgid "{subagentCount, plural, one {# subagent running} other {# subagents running}}"
 msgstr "{subagentCount, plural, other {# agent con đang chạy}}"
 
@@ -1597,6 +1600,9 @@ msgstr "{teardownFailureCount, plural, one {Vẫn xóa} other {Vẫn xóa #}}"
 
 msgid "{threshold, plural, one {# agent PR merged} other {# agent PRs merged}}"
 msgstr "{threshold, plural, other {đã hợp nhất # PR của tác nhân}}"
+
+msgid "{title} · works on it now"
+msgstr "{title} · đang được làm"
 
 msgid "{title} (copy)"
 msgstr "{title} (bản sao)"
@@ -2101,8 +2107,8 @@ msgstr "Một phiên đang hỏi bạn điều gì đó, hoặc một hành đ�
 msgid "A session starts in {0}"
 msgstr "Một phiên đang bắt đầu trong {0}"
 
-msgid "A session works on this plan, or the plan or its sessions had word in the last two days."
-msgstr "Một phiên đang làm kế hoạch này, hoặc kế hoạch hay các phiên của nó có tin tức trong hai ngày qua."
+msgid "A session works on this plan right now."
+msgstr "Một phiên đang làm kế hoạch này ngay lúc này."
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Khóa nhiệm vụ gồm 1 đến 5 chữ cái hoặc chữ số và bắt đầu bằng chữ cái."
@@ -14351,6 +14357,9 @@ msgstr "Chưa ai trong nhóm chia sẻ tự động hóa nào."
 msgid "Nobody reviews differently because of it."
 msgstr "Không ai review khác đi vì điều đó."
 
+msgid "Nobody works on it right now, but the plan or its sessions had word in the last two days."
+msgstr "Hiện không ai làm, nhưng kế hoạch hoặc các phiên của nó có tin tức trong hai ngày qua."
+
 msgid "none"
 msgstr "không có"
 
@@ -16090,6 +16099,10 @@ msgstr "Tạm dừng tự động hóa dọn dẹp hằng đêm"
 
 msgid "Paused"
 msgstr "Đã tạm dừng"
+
+msgctxt "plan status"
+msgid "Paused"
+msgstr "Tạm dừng"
 
 msgctxt "project state"
 msgid "Paused"
@@ -23227,8 +23240,8 @@ msgctxt "compare page type"
 msgid "Tutorial"
 msgstr "Hướng dẫn"
 
-msgid "Two days without word from a session or the plan files, and nobody works on it."
-msgstr "Hai ngày không có tin tức từ phiên hay các tệp kế hoạch, và không ai làm."
+msgid "Two days without word from a session or the plan files, and nobody works on it now."
+msgstr "Hai ngày không có tin tức từ phiên hay các tệp kế hoạch, và hiện không ai làm."
 
 msgid "Two Hands"
 msgstr "Hai tay"

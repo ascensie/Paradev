@@ -1583,6 +1583,9 @@ msgstr "{start} – {end}"
 msgid "{started, plural, one {Started # automation} other {Started # automations}}"
 msgstr "{started, plural, one {# automatización iniciada} other {# automatizaciones iniciadas}}"
 
+msgid "{step} · quiet for {elapsed}"
+msgstr "{step} · en silencio desde hace {elapsed}"
+
 msgid "{subagentCount, plural, one {# subagent running} other {# subagents running}}"
 msgstr "{subagentCount, plural, one {# subagente en ejecución} other {# subagentes en ejecución}}"
 
@@ -1597,6 +1600,9 @@ msgstr "{teardownFailureCount, plural, one {Eliminar de todos modos} other {Elim
 
 msgid "{threshold, plural, one {# agent PR merged} other {# agent PRs merged}}"
 msgstr "{threshold, plural, one {# PR de agente fusionada} other {# PR de agente fusionadas}}"
+
+msgid "{title} · works on it now"
+msgstr "{title} · se trabaja en ella ahora"
 
 msgid "{title} (copy)"
 msgstr "{title} (copia)"
@@ -2101,8 +2107,8 @@ msgstr "Una sesión te pregunta algo, o una acción de este plan te espera."
 msgid "A session starts in {0}"
 msgstr "Se inicia una sesión en {0}"
 
-msgid "A session works on this plan, or the plan or its sessions had word in the last two days."
-msgstr "Una sesión trabaja en este plan, o el plan o sus sesiones dieron señales en los últimos dos días."
+msgid "A session works on this plan right now."
+msgstr "Una sesión trabaja en este plan ahora mismo."
 
 msgid "A task key is 1 to 5 letters or numbers and starts with a letter."
 msgstr "Una clave de tarea tiene de 1 a 5 letras o números y empieza por una letra."
@@ -14351,6 +14357,9 @@ msgstr "Nadie de tu equipo ha compartido automatizaciones todavía."
 msgid "Nobody reviews differently because of it."
 msgstr "Nadie revisa de forma distinta por ello."
 
+msgid "Nobody works on it right now, but the plan or its sessions had word in the last two days."
+msgstr "Nadie trabaja en él ahora mismo, pero el plan o sus sesiones dieron noticias en los últimos dos días."
+
 msgid "none"
 msgstr "ninguno"
 
@@ -16088,6 +16097,10 @@ msgstr "Pausar la animación"
 msgid "Pause the nightly cleanup automation"
 msgstr "Pausa la automatización de limpieza nocturna"
 
+msgid "Paused"
+msgstr "En pausa"
+
+msgctxt "plan status"
 msgid "Paused"
 msgstr "En pausa"
 
@@ -23227,8 +23240,8 @@ msgctxt "compare page type"
 msgid "Tutorial"
 msgstr "Tutorial"
 
-msgid "Two days without word from a session or the plan files, and nobody works on it."
-msgstr "Dos días sin noticias de una sesión ni de los archivos del plan, y nadie trabaja en él."
+msgid "Two days without word from a session or the plan files, and nobody works on it now."
+msgstr "Dos días sin noticias de una sesión ni de los archivos del plan, y nadie trabaja en él ahora."
 
 msgid "Two Hands"
 msgstr "Dos manos"
