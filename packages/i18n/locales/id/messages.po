@@ -288,6 +288,10 @@ msgstr "{0, plural, one {# agen berjalan: tampilkan detail} other {# agen berjal
 msgid "{0, plural, one {# session running} other {# sessions running}}"
 msgstr "{0, plural, one {# sesi berjalan} other {# sesi berjalan}}"
 
+#. placeholder {0}: load.workingSessions
+msgid "{0, plural, one {# session working} other {# sessions working}}"
+msgstr "{0, plural, other {# sesi bekerja}}"
+
 #. placeholder {0}: summary.skipped
 msgid "{0, plural, one {# skipped} other {# skipped}}"
 msgstr "{0, plural, one {# dilewati} other {# dilewati}}"
@@ -595,6 +599,12 @@ msgstr "{0} sudah disiapkan di mesin ini, tetapi tidak di akun Anda"
 #. placeholder {0}: dev.name
 msgid "{0} is working on it"
 msgstr "{0} sedang mengerjakannya"
+
+#. placeholder {0}: formatPercent(load.machine.freeMemoryPercent / 100, { maximumFractionDigits: 0 })
+#. placeholder {1}: formatNumber(load.machine.loadAverage15m, { maximumFractionDigits: 1 })
+#. placeholder {2}: formatNumber(load.machine.cpuCoreCount)
+msgid "{0} memory free, load {1} on {2} cores"
+msgstr "{0} memori kosong, beban {1} pada {2} inti"
 
 #. placeholder {0}: matches.length - VISIBLE_LIMIT
 msgid "{0} more. Refine your search"
@@ -2157,6 +2167,9 @@ msgstr "Sekitar tiga minggu dari panggilan pertama hingga penawaran, diakhiri de
 
 msgid "About you"
 msgstr "Tentang Anda"
+
+msgid "Above the voorman's limit: {text}"
+msgstr "Di atas batas voorman: {text}"
 
 msgid "Absolutely. Paradev doesn't proxy any API calls. You use your own API keys directly with whatever AI providers you choose. This means you have full control over costs and usage."
 msgstr "Tentu. Paradev tidak mem-proxy panggilan API apa pun. Anda memakai kunci API Anda sendiri langsung dengan penyedia AI mana pun yang Anda pilih. Artinya Anda punya kendali penuh atas biaya dan penggunaan."
@@ -22435,6 +22448,9 @@ msgstr "Pengguna ingin tooltip hanya menampilkan pintasan.\n"
 
 msgid "The voorman is starting"
 msgstr "Voorman sedang dimulai"
+
+msgid "The voorman starts no session of his own from 5 working sessions, 15% free memory or a load of 1.5 per core. Starting it yourself still works."
+msgstr "Voorman tidak memulai sesi sendiri mulai dari 5 sesi yang bekerja, 15% memori kosong, atau beban 1,5 per inti. Memulainya sendiri tetap berfungsi."
 
 msgid "The work is on branch {name} and not in dev yet."
 msgstr "Pekerjaan ada di branch {name} dan belum di dev."

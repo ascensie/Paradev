@@ -288,6 +288,10 @@ msgstr "{0, plural, one {# agent đang chạy: hiện chi tiết} other {# agent
 msgid "{0, plural, one {# session running} other {# sessions running}}"
 msgstr "{0, plural, one {# phiên đang chạy} other {# phiên đang chạy}}"
 
+#. placeholder {0}: load.workingSessions
+msgid "{0, plural, one {# session working} other {# sessions working}}"
+msgstr "{0, plural, other {# phiên đang làm việc}}"
+
 #. placeholder {0}: summary.skipped
 msgid "{0, plural, one {# skipped} other {# skipped}}"
 msgstr "{0, plural, one {# bỏ qua} other {# bỏ qua}}"
@@ -595,6 +599,12 @@ msgstr "{0} đã được thiết lập trên máy này, nhưng chưa có trên 
 #. placeholder {0}: dev.name
 msgid "{0} is working on it"
 msgstr "{0} đang làm việc này"
+
+#. placeholder {0}: formatPercent(load.machine.freeMemoryPercent / 100, { maximumFractionDigits: 0 })
+#. placeholder {1}: formatNumber(load.machine.loadAverage15m, { maximumFractionDigits: 1 })
+#. placeholder {2}: formatNumber(load.machine.cpuCoreCount)
+msgid "{0} memory free, load {1} on {2} cores"
+msgstr "{0} bộ nhớ trống, tải {1} trên {2} lõi"
 
 #. placeholder {0}: matches.length - VISIBLE_LIMIT
 msgid "{0} more. Refine your search"
@@ -2157,6 +2167,9 @@ msgstr "Khoảng ba tuần từ cuộc gọi đầu tiên đến khi nhận offe
 
 msgid "About you"
 msgstr "Về bạn"
+
+msgid "Above the voorman's limit: {text}"
+msgstr "Vượt quá giới hạn của voorman: {text}"
 
 msgid "Absolutely. Paradev doesn't proxy any API calls. You use your own API keys directly with whatever AI providers you choose. This means you have full control over costs and usage."
 msgstr "Hoàn toàn được. Paradev không proxy bất kỳ lệnh gọi API nào. Bạn dùng khóa API của chính mình trực tiếp với nhà cung cấp AI bạn chọn. Nghĩa là bạn hoàn toàn kiểm soát chi phí và mức sử dụng."
@@ -22435,6 +22448,9 @@ msgstr "Người dùng muốn chú giải chỉ hiển thị phím tắt.\n"
 
 msgid "The voorman is starting"
 msgstr "Voorman đang khởi động"
+
+msgid "The voorman starts no session of his own from 5 working sessions, 15% free memory or a load of 1.5 per core. Starting it yourself still works."
+msgstr "Voorman không tự khởi động phiên nào khi có 5 phiên đang làm việc, còn 15% bộ nhớ trống hoặc tải 1,5 mỗi lõi. Bạn vẫn có thể tự khởi động."
 
 msgid "The work is on branch {name} and not in dev yet."
 msgstr "Công việc nằm trên nhánh {name} và chưa ở dev."

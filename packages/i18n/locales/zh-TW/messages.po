@@ -288,6 +288,10 @@ msgstr "{0, plural, one {#個執行中的代理程式，顯示詳情} other {#�
 msgid "{0, plural, one {# session running} other {# sessions running}}"
 msgstr "{0, plural, one {#個會話執行中} other {#個會話執行中}}"
 
+#. placeholder {0}: load.workingSessions
+msgid "{0, plural, one {# session working} other {# sessions working}}"
+msgstr "{0, plural, other {# 個工作階段正在工作}}"
+
 #. placeholder {0}: summary.skipped
 msgid "{0, plural, one {# skipped} other {# skipped}}"
 msgstr "{0, plural, one {#項已跳過} other {#項已跳過}}"
@@ -595,6 +599,12 @@ msgstr "{0} 已在本機設定，但未在你的帳戶中設定"
 #. placeholder {0}: dev.name
 msgid "{0} is working on it"
 msgstr "{0} 正在處理"
+
+#. placeholder {0}: formatPercent(load.machine.freeMemoryPercent / 100, { maximumFractionDigits: 0 })
+#. placeholder {1}: formatNumber(load.machine.loadAverage15m, { maximumFractionDigits: 1 })
+#. placeholder {2}: formatNumber(load.machine.cpuCoreCount)
+msgid "{0} memory free, load {1} on {2} cores"
+msgstr "可用記憶體 {0}，{2} 個核心上的負載為 {1}"
 
 #. placeholder {0}: matches.length - VISIBLE_LIMIT
 msgid "{0} more. Refine your search"
@@ -2157,6 +2167,9 @@ msgstr "從第一次通話到發出 offer 大約三週，最後是一次有薪�
 
 msgid "About you"
 msgstr "關於你"
+
+msgid "Above the voorman's limit: {text}"
+msgstr "超過 voorman 的上限：{text}"
 
 msgid "Absolutely. Paradev doesn't proxy any API calls. You use your own API keys directly with whatever AI providers you choose. This means you have full control over costs and usage."
 msgstr "當然可以。Paradev不代理任何API呼叫。你直接用自己的API金鑰對接所選的AI提供商，成本和用量完全由你掌控。"
@@ -22435,6 +22448,9 @@ msgstr "使用者希望提示框只顯示快捷鍵。\n"
 
 msgid "The voorman is starting"
 msgstr "voorman 正在啟動"
+
+msgid "The voorman starts no session of his own from 5 working sessions, 15% free memory or a load of 1.5 per core. Starting it yourself still works."
+msgstr "當有 5 個工作階段正在工作、可用記憶體為 15% 或每核負載達到 1.5 時，voorman 不會再自行啟動工作階段。你自己啟動仍然可以。"
 
 msgid "The work is on branch {name} and not in dev yet."
 msgstr "工作在分支 {name} 上，尚未進入 dev。"

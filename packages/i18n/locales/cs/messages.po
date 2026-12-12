@@ -288,6 +288,10 @@ msgstr "{0, plural, one {# běžící agent: zobrazit podrobnosti} few {# běž�
 msgid "{0, plural, one {# session running} other {# sessions running}}"
 msgstr "{0, plural, one {běží # relace} few {běží # relace} many {běží # relace} other {běží # relací}}"
 
+#. placeholder {0}: load.workingSessions
+msgid "{0, plural, one {# session working} other {# sessions working}}"
+msgstr "{0, plural, one {# relace pracuje} few {# relace pracují} many {# relace pracuje} other {# relací pracuje}}"
+
 #. placeholder {0}: summary.skipped
 msgid "{0, plural, one {# skipped} other {# skipped}}"
 msgstr "{0, plural, one {# přeskočeno} few {# přeskočeno} many {# přeskočeno} other {# přeskočeno}}"
@@ -595,6 +599,12 @@ msgstr "{0} je nastaven na tomto počítači, ale ne ve vašem účtu"
 #. placeholder {0}: dev.name
 msgid "{0} is working on it"
 msgstr "{0} na tom pracuje"
+
+#. placeholder {0}: formatPercent(load.machine.freeMemoryPercent / 100, { maximumFractionDigits: 0 })
+#. placeholder {1}: formatNumber(load.machine.loadAverage15m, { maximumFractionDigits: 1 })
+#. placeholder {2}: formatNumber(load.machine.cpuCoreCount)
+msgid "{0} memory free, load {1} on {2} cores"
+msgstr "{0} volné paměti, zátěž {1} na {2} jádrech"
 
 #. placeholder {0}: matches.length - VISIBLE_LIMIT
 msgid "{0} more. Refine your search"
@@ -2157,6 +2167,9 @@ msgstr "Zhruba tři týdny od prvního hovoru po nabídku, na konci placená zku
 
 msgid "About you"
 msgstr "O vás"
+
+msgid "Above the voorman's limit: {text}"
+msgstr "Nad limitem voormana: {text}"
 
 msgid "Absolutely. Paradev doesn't proxy any API calls. You use your own API keys directly with whatever AI providers you choose. This means you have full control over costs and usage."
 msgstr "Rozhodně. Paradev nepřeposílá žádná API volání. Vlastní API klíče používáte přímo u poskytovatelů AI, které si zvolíte. Máte tak plnou kontrolu nad náklady i využitím."
@@ -22435,6 +22448,9 @@ msgstr "Uživatel chce, aby nápověda zobrazovala jen zkratku.\n"
 
 msgid "The voorman is starting"
 msgstr "Voorman se spouští"
+
+msgid "The voorman starts no session of his own from 5 working sessions, 15% free memory or a load of 1.5 per core. Starting it yourself still works."
+msgstr "Voorman od 5 pracujících relací, 15 % volné paměti nebo zátěže 1,5 na jádro nespouští žádnou vlastní relaci. Spuštění vlastními silami funguje dál."
 
 msgid "The work is on branch {name} and not in dev yet."
 msgstr "Práce je ve větvi {name} a ještě není v dev."

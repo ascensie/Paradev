@@ -288,6 +288,10 @@ msgstr "{0, plural, one {実行中のエージェント#件：詳細を表示} o
 msgid "{0, plural, one {# session running} other {# sessions running}}"
 msgstr "{0, plural, one {#件のセッションが実行中} other {#件のセッションが実行中}}"
 
+#. placeholder {0}: load.workingSessions
+msgid "{0, plural, one {# session working} other {# sessions working}}"
+msgstr "{0, plural, other {# 個のセッションが作業中}}"
+
 #. placeholder {0}: summary.skipped
 msgid "{0, plural, one {# skipped} other {# skipped}}"
 msgstr "{0, plural, one {#件スキップ} other {#件スキップ}}"
@@ -595,6 +599,12 @@ msgstr "{0} はこのマシンには設定されていますが、アカウン�
 #. placeholder {0}: dev.name
 msgid "{0} is working on it"
 msgstr "{0} が作業中です"
+
+#. placeholder {0}: formatPercent(load.machine.freeMemoryPercent / 100, { maximumFractionDigits: 0 })
+#. placeholder {1}: formatNumber(load.machine.loadAverage15m, { maximumFractionDigits: 1 })
+#. placeholder {2}: formatNumber(load.machine.cpuCoreCount)
+msgid "{0} memory free, load {1} on {2} cores"
+msgstr "空きメモリ {0}、{2} コアで負荷 {1}"
 
 #. placeholder {0}: matches.length - VISIBLE_LIMIT
 msgid "{0} more. Refine your search"
@@ -2157,6 +2167,9 @@ msgstr "最初の面談からオファーまで約3週間で、最後は有給�
 
 msgid "About you"
 msgstr "あなたについて"
+
+msgid "Above the voorman's limit: {text}"
+msgstr "voorman の上限を超えています: {text}"
 
 msgid "Absolutely. Paradev doesn't proxy any API calls. You use your own API keys directly with whatever AI providers you choose. This means you have full control over costs and usage."
 msgstr "もちろんです。ParadevはAPI呼び出しを一切中継しません。選んだAIプロバイダーに対して、ご自身のAPIキーを直接使います。つまり、コストと使用量は完全に自分で管理できます。"
@@ -22435,6 +22448,9 @@ msgstr "ユーザーはツールチップにショートカットだけを表示
 
 msgid "The voorman is starting"
 msgstr "Voorman を起動しています"
+
+msgid "The voorman starts no session of his own from 5 working sessions, 15% free memory or a load of 1.5 per core. Starting it yourself still works."
+msgstr "voorman は作業中のセッションが 5 個、空きメモリが 15%、またはコアあたりの負荷が 1.5 に達すると自分ではセッションを開始しません。自分で開始することはできます。"
 
 msgid "The work is on branch {name} and not in dev yet."
 msgstr "作業はブランチ {name} にあり、まだ dev にはありません。"

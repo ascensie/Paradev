@@ -288,6 +288,10 @@ msgstr "{0, plural, one {# çalışan ajan: ayrıntıları göster} other {# ça
 msgid "{0, plural, one {# session running} other {# sessions running}}"
 msgstr "{0, plural, one {# oturum çalışıyor} other {# oturum çalışıyor}}"
 
+#. placeholder {0}: load.workingSessions
+msgid "{0, plural, one {# session working} other {# sessions working}}"
+msgstr "{0, plural, one {# oturum çalışıyor} other {# oturum çalışıyor}}"
+
 #. placeholder {0}: summary.skipped
 msgid "{0, plural, one {# skipped} other {# skipped}}"
 msgstr "{0, plural, one {# atlandı} other {# atlandı}}"
@@ -595,6 +599,12 @@ msgstr "{0} bu makinede kurulu, ancak hesabınızda değil"
 #. placeholder {0}: dev.name
 msgid "{0} is working on it"
 msgstr "{0} bunun üzerinde çalışıyor"
+
+#. placeholder {0}: formatPercent(load.machine.freeMemoryPercent / 100, { maximumFractionDigits: 0 })
+#. placeholder {1}: formatNumber(load.machine.loadAverage15m, { maximumFractionDigits: 1 })
+#. placeholder {2}: formatNumber(load.machine.cpuCoreCount)
+msgid "{0} memory free, load {1} on {2} cores"
+msgstr "{0} boş bellek, {2} çekirdekte yük {1}"
 
 #. placeholder {0}: matches.length - VISIBLE_LIMIT
 msgid "{0} more. Refine your search"
@@ -2157,6 +2167,9 @@ msgstr "İlk görüşmeden teklife yaklaşık üç hafta sürer ve ücretli bir 
 
 msgid "About you"
 msgstr "Hakkınızda"
+
+msgid "Above the voorman's limit: {text}"
+msgstr "Voorman sınırının üstünde: {text}"
 
 msgid "Absolutely. Paradev doesn't proxy any API calls. You use your own API keys directly with whatever AI providers you choose. This means you have full control over costs and usage."
 msgstr "Kesinlikle. Paradev hiçbir API çağrısını vekil olarak iletmez. Seçtiğiniz AI sağlayıcılarıyla doğrudan kendi API anahtarlarınızı kullanırsınız. Böylece maliyet ve kullanım üzerinde tam denetime sahip olursunuz."
@@ -22435,6 +22448,9 @@ msgstr "Kullanıcı ipucunun yalnızca kısayolu göstermesini istiyor.\n"
 
 msgid "The voorman is starting"
 msgstr "Voorman başlatılıyor"
+
+msgid "The voorman starts no session of his own from 5 working sessions, 15% free memory or a load of 1.5 per core. Starting it yourself still works."
+msgstr "Voorman 5 çalışan oturumdan, %15 boş bellekten veya çekirdek başına 1,5 yükten itibaren kendi oturumunu başlatmaz. Kendiniz başlatmak yine de çalışır."
 
 msgid "The work is on branch {name} and not in dev yet."
 msgstr "Çalışma {name} dalında ve henüz dev'de değil."

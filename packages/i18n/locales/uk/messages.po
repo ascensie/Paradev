@@ -282,6 +282,10 @@ msgstr "{0, plural, one {# запущений агент: показати де�
 msgid "{0, plural, one {# session running} other {# sessions running}}"
 msgstr "{0, plural, one {Працює # сеанс} few {Працюють # сеанси} many {Працює # сеансів} other {Працює # сеансу}}"
 
+#. placeholder {0}: load.workingSessions
+msgid "{0, plural, one {# session working} other {# sessions working}}"
+msgstr "{0, plural, one {# сесія працює} few {# сесії працюють} many {# сесій працюють} other {# сесії працюють}}"
+
 #. placeholder {0}: summary.skipped
 msgid "{0, plural, one {# skipped} other {# skipped}}"
 msgstr "{0, plural, one {# пропущено} few {# пропущено} many {# пропущено} other {# пропущено}}"
@@ -589,6 +593,12 @@ msgstr "{0} налаштовано на цьому комп'ютері, але �
 #. placeholder {0}: dev.name
 msgid "{0} is working on it"
 msgstr "{0} працює над цим"
+
+#. placeholder {0}: formatPercent(load.machine.freeMemoryPercent / 100, { maximumFractionDigits: 0 })
+#. placeholder {1}: formatNumber(load.machine.loadAverage15m, { maximumFractionDigits: 1 })
+#. placeholder {2}: formatNumber(load.machine.cpuCoreCount)
+msgid "{0} memory free, load {1} on {2} cores"
+msgstr "{0} пам’яті вільно, навантаження {1} на {2} ядрах"
 
 #. placeholder {0}: matches.length - VISIBLE_LIMIT
 msgid "{0} more. Refine your search"
@@ -2151,6 +2161,9 @@ msgstr "Близько трьох тижнів від першого дзвін�
 
 msgid "About you"
 msgstr "Про вас"
+
+msgid "Above the voorman's limit: {text}"
+msgstr "Понад ліміт voorman: {text}"
 
 msgid "Absolutely. Paradev doesn't proxy any API calls. You use your own API keys directly with whatever AI providers you choose. This means you have full control over costs and usage."
 msgstr "Звісно. Paradev не проксіює жодних викликів API. Ви використовуєте власні ключі API напряму з будь-якими провайдерами ШІ на ваш вибір. Тож ви повністю контролюєте витрати й використання."
@@ -22429,6 +22442,9 @@ msgstr "Користувач хоче, щоб підказка показува�
 
 msgid "The voorman is starting"
 msgstr "Voorman запускається"
+
+msgid "The voorman starts no session of his own from 5 working sessions, 15% free memory or a load of 1.5 per core. Starting it yourself still works."
+msgstr "Voorman не запускає власних сесій починаючи з 5 робочих сесій, 15% вільної пам’яті або навантаження 1,5 на ядро. Запуск вручну все одно працює."
 
 msgid "The work is on branch {name} and not in dev yet."
 msgstr "Робота в гілці {name} і ще не в dev."

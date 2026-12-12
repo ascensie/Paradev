@@ -288,6 +288,10 @@ msgstr "{0, plural, one {# agente em execução: mostrar detalhes} other {# agen
 msgid "{0, plural, one {# session running} other {# sessions running}}"
 msgstr "{0, plural, one {# sessão em execução} other {# sessões em execução}}"
 
+#. placeholder {0}: load.workingSessions
+msgid "{0, plural, one {# session working} other {# sessions working}}"
+msgstr "{0, plural, one {# sessão trabalhando} other {# sessões trabalhando}}"
+
 #. placeholder {0}: summary.skipped
 msgid "{0, plural, one {# skipped} other {# skipped}}"
 msgstr "{0, plural, one {# ignorado} other {# ignorados}}"
@@ -595,6 +599,12 @@ msgstr "{0} está configurado nesta máquina, mas não na sua conta"
 #. placeholder {0}: dev.name
 msgid "{0} is working on it"
 msgstr "{0} está trabalhando nisso"
+
+#. placeholder {0}: formatPercent(load.machine.freeMemoryPercent / 100, { maximumFractionDigits: 0 })
+#. placeholder {1}: formatNumber(load.machine.loadAverage15m, { maximumFractionDigits: 1 })
+#. placeholder {2}: formatNumber(load.machine.cpuCoreCount)
+msgid "{0} memory free, load {1} on {2} cores"
+msgstr "{0} de memória livre, carga {1} em {2} núcleos"
 
 #. placeholder {0}: matches.length - VISIBLE_LIMIT
 msgid "{0} more. Refine your search"
@@ -2157,6 +2167,9 @@ msgstr "Cerca de três semanas da primeira conversa até a oferta, terminando co
 
 msgid "About you"
 msgstr "Sobre você"
+
+msgid "Above the voorman's limit: {text}"
+msgstr "Acima do limite do voorman: {text}"
 
 msgid "Absolutely. Paradev doesn't proxy any API calls. You use your own API keys directly with whatever AI providers you choose. This means you have full control over costs and usage."
 msgstr "Com certeza. O Paradev não faz proxy de nenhuma chamada de API. Você usa suas próprias chaves de API direto com os provedores de IA que escolher. Ou seja, você tem controle total sobre custo e uso."
@@ -22435,6 +22448,9 @@ msgstr "O usuário quer que o tooltip mostre só o atalho.\n"
 
 msgid "The voorman is starting"
 msgstr "O voorman está iniciando"
+
+msgid "The voorman starts no session of his own from 5 working sessions, 15% free memory or a load of 1.5 per core. Starting it yourself still works."
+msgstr "O voorman não inicia nenhuma sessão própria a partir de 5 sessões ativas, 15% de memória livre ou uma carga de 1,5 por núcleo. Iniciar você mesmo continua funcionando."
 
 msgid "The work is on branch {name} and not in dev yet."
 msgstr "O trabalho está no branch {name} e ainda não em dev."

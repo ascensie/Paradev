@@ -288,6 +288,10 @@ msgstr "{0, plural, one {실행 중인 에이전트 #개: 세부 정보 표시} 
 msgid "{0, plural, one {# session running} other {# sessions running}}"
 msgstr "{0, plural, one {세션 #개 실행 중} other {세션 #개 실행 중}}"
 
+#. placeholder {0}: load.workingSessions
+msgid "{0, plural, one {# session working} other {# sessions working}}"
+msgstr "{0, plural, other {세션 #개 작업 중}}"
+
 #. placeholder {0}: summary.skipped
 msgid "{0, plural, one {# skipped} other {# skipped}}"
 msgstr "{0, plural, one {#개 건너뜀} other {#개 건너뜀}}"
@@ -595,6 +599,12 @@ msgstr "{0}이(가) 이 컴퓨터에는 설정되어 있지만 계정에는 없�
 #. placeholder {0}: dev.name
 msgid "{0} is working on it"
 msgstr "{0}이(가) 작업 중입니다"
+
+#. placeholder {0}: formatPercent(load.machine.freeMemoryPercent / 100, { maximumFractionDigits: 0 })
+#. placeholder {1}: formatNumber(load.machine.loadAverage15m, { maximumFractionDigits: 1 })
+#. placeholder {2}: formatNumber(load.machine.cpuCoreCount)
+msgid "{0} memory free, load {1} on {2} cores"
+msgstr "여유 메모리 {0}, 코어 {2}개에 부하 {1}"
 
 #. placeholder {0}: matches.length - VISIBLE_LIMIT
 msgid "{0} more. Refine your search"
@@ -2157,6 +2167,9 @@ msgstr "첫 통화부터 오퍼까지 약 3주가 걸리며, 마지막 단계는
 
 msgid "About you"
 msgstr "나에 대해"
+
+msgid "Above the voorman's limit: {text}"
+msgstr "voorman 한도 초과: {text}"
 
 msgid "Absolutely. Paradev doesn't proxy any API calls. You use your own API keys directly with whatever AI providers you choose. This means you have full control over costs and usage."
 msgstr "물론입니다. Paradev는 어떤 API 호출도 중계하지 않습니다. 선택한 AI 제공사에 직접 본인의 API 키를 사용합니다. 따라서 비용과 사용량을 온전히 통제할 수 있습니다."
@@ -22435,6 +22448,9 @@ msgstr "사용자는 툴팁에 단축키만 표시하기를 원합니다.\n"
 
 msgid "The voorman is starting"
 msgstr "Voorman을 시작하는 중입니다"
+
+msgid "The voorman starts no session of his own from 5 working sessions, 15% free memory or a load of 1.5 per core. Starting it yourself still works."
+msgstr "voorman은 작업 중인 세션 5개, 여유 메모리 15% 또는 코어당 부하 1.5부터는 직접 세션을 시작하지 않습니다. 직접 시작하는 것은 계속 가능합니다."
 
 msgid "The work is on branch {name} and not in dev yet."
 msgstr "작업은 브랜치 {name}에 있고 아직 dev에는 없습니다."
