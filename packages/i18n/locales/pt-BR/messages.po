@@ -14303,6 +14303,12 @@ msgstr "Sem notícias há {elapsed} e sem área de trabalho"
 msgid "No word for {elapsed}; the workspace has no session"
 msgstr "Sem notícias há {elapsed}; a área de trabalho não tem sessão"
 
+msgid "No word yet and no workspace"
+msgstr "Ainda sem notícias e sem área de trabalho"
+
+msgid "No word yet; the workspace has no session"
+msgstr "Ainda sem notícias; a área de trabalho não tem sessão"
+
 msgid "No workspace of this project is open to run it in."
 msgstr "Nenhum workspace deste projeto está aberto para executá-lo."
 
@@ -22184,6 +22190,9 @@ msgstr "A fábrica de software autônoma"
 
 msgid "The server could not be found"
 msgstr "Não foi possível encontrar o servidor"
+
+msgid "The session is quiet"
+msgstr "A sessão está em silêncio"
 
 msgid "The session is quiet for {elapsed}"
 msgstr "A sessão está em silêncio há {elapsed}"

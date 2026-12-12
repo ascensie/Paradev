@@ -14303,6 +14303,12 @@ msgstr "{elapsed} boyunca ses yok ve çalışma alanı yok"
 msgid "No word for {elapsed}; the workspace has no session"
 msgstr "{elapsed} boyunca ses yok; çalışma alanında oturum yok"
 
+msgid "No word yet and no workspace"
+msgstr "Henüz ses yok ve çalışma alanı yok"
+
+msgid "No word yet; the workspace has no session"
+msgstr "Henüz ses yok; çalışma alanında oturum yok"
+
 msgid "No workspace of this project is open to run it in."
 msgstr "Bu projenin çalışır durumda bir çalışma alanı yok, bu yüzden çalıştırılamıyor."
 
@@ -22184,6 +22190,9 @@ msgstr "Kendi kendini süren yazılım fabrikası"
 
 msgid "The server could not be found"
 msgstr "Sunucu bulunamadı"
+
+msgid "The session is quiet"
+msgstr "Oturum sessiz"
 
 msgid "The session is quiet for {elapsed}"
 msgstr "Oturum {elapsed} süredir sessiz"

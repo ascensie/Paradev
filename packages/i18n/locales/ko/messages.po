@@ -14303,6 +14303,12 @@ msgstr "{elapsed} 동안 소식이 없고 워크스페이스도 없음"
 msgid "No word for {elapsed}; the workspace has no session"
 msgstr "{elapsed} 동안 소식이 없음. 워크스페이스에 세션이 없음"
 
+msgid "No word yet and no workspace"
+msgstr "아직 소식이 없고 워크스페이스도 없습니다"
+
+msgid "No word yet; the workspace has no session"
+msgstr "아직 소식이 없습니다. 워크스페이스에 세션이 없습니다"
+
 msgid "No workspace of this project is open to run it in."
 msgstr "이 프로젝트의 워크스페이스가 열려 있지 않아 실행할 수 없습니다."
 
@@ -22184,6 +22190,9 @@ msgstr "자율 주행 소프트웨어 공장"
 
 msgid "The server could not be found"
 msgstr "서버를 찾을 수 없습니다"
+
+msgid "The session is quiet"
+msgstr "세션이 조용합니다"
 
 msgid "The session is quiet for {elapsed}"
 msgstr "세션이 {elapsed} 동안 조용합니다"

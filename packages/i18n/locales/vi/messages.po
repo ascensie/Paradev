@@ -14303,6 +14303,12 @@ msgstr "Không có tin tức trong {elapsed} và không có workspace"
 msgid "No word for {elapsed}; the workspace has no session"
 msgstr "Không có tin tức trong {elapsed}; workspace không có phiên"
 
+msgid "No word yet and no workspace"
+msgstr "Chưa có tin tức và không có workspace"
+
+msgid "No word yet; the workspace has no session"
+msgstr "Chưa có tin tức; workspace không có phiên"
+
 msgid "No workspace of this project is open to run it in."
 msgstr "Không có workspace nào của dự án này đang mở để chạy việc này."
 
@@ -22184,6 +22190,9 @@ msgstr "Nhà máy phần mềm tự vận hành"
 
 msgid "The server could not be found"
 msgstr "Không tìm thấy server"
+
+msgid "The session is quiet"
+msgstr "Phiên đang im lặng"
 
 msgid "The session is quiet for {elapsed}"
 msgstr "Phiên im lặng đã {elapsed}"

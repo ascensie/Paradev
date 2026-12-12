@@ -14303,6 +14303,12 @@ msgstr "Tidak ada kabar selama {elapsed} dan tidak ada workspace"
 msgid "No word for {elapsed}; the workspace has no session"
 msgstr "Tidak ada kabar selama {elapsed}; workspace tidak punya sesi"
 
+msgid "No word yet and no workspace"
+msgstr "Belum ada kabar dan tidak ada workspace"
+
+msgid "No word yet; the workspace has no session"
+msgstr "Belum ada kabar; workspace tidak punya sesi"
+
 msgid "No workspace of this project is open to run it in."
 msgstr "Tidak ada workspace proyek ini yang terbuka untuk menjalankannya."
 
@@ -22184,6 +22190,9 @@ msgstr "Pabrik perangkat lunak yang menyetir sendiri"
 
 msgid "The server could not be found"
 msgstr "Servernya tidak ditemukan"
+
+msgid "The session is quiet"
+msgstr "Sesi sedang diam"
 
 msgid "The session is quiet for {elapsed}"
 msgstr "Sesi diam selama {elapsed}"

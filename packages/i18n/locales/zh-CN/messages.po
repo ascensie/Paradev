@@ -14303,6 +14303,12 @@ msgstr "{elapsed} 没有动静，也没有工作区"
 msgid "No word for {elapsed}; the workspace has no session"
 msgstr "{elapsed} 没有动静；工作区没有会话"
 
+msgid "No word yet and no workspace"
+msgstr "尚无动静，也没有工作区"
+
+msgid "No word yet; the workspace has no session"
+msgstr "尚无动静；工作区没有会话"
+
 msgid "No workspace of this project is open to run it in."
 msgstr "没有打开此项目的工作区可用于运行它。"
 
@@ -22184,6 +22190,9 @@ msgstr "自动驾驶的软件工厂"
 
 msgid "The server could not be found"
 msgstr "找不到服务器"
+
+msgid "The session is quiet"
+msgstr "会话处于安静状态"
 
 msgid "The session is quiet for {elapsed}"
 msgstr "会话已沉默 {elapsed}"

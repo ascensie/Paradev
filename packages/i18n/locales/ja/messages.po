@@ -14303,6 +14303,12 @@ msgstr "{elapsed} 音沙汰がなく、ワークスペースもありません"
 msgid "No word for {elapsed}; the workspace has no session"
 msgstr "{elapsed} 音沙汰がありません。ワークスペースにセッションがありません"
 
+msgid "No word yet and no workspace"
+msgstr "まだ動きがなく、ワークスペースもありません"
+
+msgid "No word yet; the workspace has no session"
+msgstr "まだ動きがありません。ワークスペースにセッションがありません"
+
 msgid "No workspace of this project is open to run it in."
 msgstr "このプロジェクトで実行できるワークスペースが開いていません。"
 
@@ -22184,6 +22190,9 @@ msgstr "自動運転するソフトウェア工場"
 
 msgid "The server could not be found"
 msgstr "サーバーが見つかりませんでした"
+
+msgid "The session is quiet"
+msgstr "セッションは静かです"
 
 msgid "The session is quiet for {elapsed}"
 msgstr "セッションは {elapsed} 静かです"

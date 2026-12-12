@@ -14297,6 +14297,12 @@ msgstr "Жодних новин {elapsed} і немає робочого про�
 msgid "No word for {elapsed}; the workspace has no session"
 msgstr "Жодних новин {elapsed}; у робочому просторі немає сеансу"
 
+msgid "No word yet and no workspace"
+msgstr "Поки без новин і без робочого простору"
+
+msgid "No word yet; the workspace has no session"
+msgstr "Поки без новин; у робочому просторі немає сеансу"
+
 msgid "No workspace of this project is open to run it in."
 msgstr "Жодного робочого простору цього проєкту не відкрито, щоб запустити це в ньому."
 
@@ -22178,6 +22184,9 @@ msgstr "Самокерована фабрика програмного забе�
 
 msgid "The server could not be found"
 msgstr "Не вдалося знайти сервер"
+
+msgid "The session is quiet"
+msgstr "Сеанс мовчить"
 
 msgid "The session is quiet for {elapsed}"
 msgstr "Сеанс мовчить уже {elapsed}"

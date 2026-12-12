@@ -14303,6 +14303,12 @@ msgstr "No word for {elapsed} and no workspace"
 msgid "No word for {elapsed}; the workspace has no session"
 msgstr "No word for {elapsed}; the workspace has no session"
 
+msgid "No word yet and no workspace"
+msgstr "No word yet and no workspace"
+
+msgid "No word yet; the workspace has no session"
+msgstr "No word yet; the workspace has no session"
+
 msgid "No workspace of this project is open to run it in."
 msgstr "No workspace of this project is open to run it in."
 
@@ -22184,6 +22190,9 @@ msgstr "The self-driving software factory"
 
 msgid "The server could not be found"
 msgstr "The server could not be found"
+
+msgid "The session is quiet"
+msgstr "The session is quiet"
 
 msgid "The session is quiet for {elapsed}"
 msgstr "The session is quiet for {elapsed}"

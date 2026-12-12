@@ -14303,6 +14303,12 @@ msgstr "Нет вестей {elapsed} и нет рабочей области"
 msgid "No word for {elapsed}; the workspace has no session"
 msgstr "Нет вестей {elapsed}; в рабочей области нет сессии"
 
+msgid "No word yet and no workspace"
+msgstr "Пока без вестей и без рабочей области"
+
+msgid "No word yet; the workspace has no session"
+msgstr "Пока без вестей; в рабочей области нет сессии"
+
 msgid "No workspace of this project is open to run it in."
 msgstr "Нет открытой рабочей области этого проекта, чтобы запустить это."
 
@@ -22184,6 +22190,9 @@ msgstr "Самоуправляемая софтверная фабрика"
 
 msgid "The server could not be found"
 msgstr "Не удалось найти сервер"
+
+msgid "The session is quiet"
+msgstr "Сессия молчит"
 
 msgid "The session is quiet for {elapsed}"
 msgstr "Сессия молчит уже {elapsed}"

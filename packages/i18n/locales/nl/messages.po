@@ -14303,6 +14303,12 @@ msgstr "{elapsed} niets gehoord en geen werkruimte"
 msgid "No word for {elapsed}; the workspace has no session"
 msgstr "{elapsed} niets gehoord; de werkruimte heeft geen sessie"
 
+msgid "No word yet and no workspace"
+msgstr "Nog niets gehoord en geen werkruimte"
+
+msgid "No word yet; the workspace has no session"
+msgstr "Nog niets gehoord; de werkruimte heeft geen sessie"
+
 msgid "No workspace of this project is open to run it in."
 msgstr "Er is geen werkruimte van dit project open om het in uit te voeren."
 
@@ -22184,6 +22190,9 @@ msgstr "De zelfrijdende softwarefabriek"
 
 msgid "The server could not be found"
 msgstr "De server is niet gevonden"
+
+msgid "The session is quiet"
+msgstr "De sessie is stil"
 
 msgid "The session is quiet for {elapsed}"
 msgstr "De sessie is stil sinds {elapsed}"

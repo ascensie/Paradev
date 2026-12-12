@@ -14303,6 +14303,12 @@ msgstr "{elapsed} bez zprávy a bez pracovního prostoru"
 msgid "No word for {elapsed}; the workspace has no session"
 msgstr "{elapsed} bez zprávy; pracovní prostor nemá relaci"
 
+msgid "No word yet and no workspace"
+msgstr "Zatím žádná zpráva a žádný pracovní prostor"
+
+msgid "No word yet; the workspace has no session"
+msgstr "Zatím žádná zpráva; pracovní prostor nemá relaci"
+
 msgid "No workspace of this project is open to run it in."
 msgstr "Není otevřený žádný pracovní prostor tohoto projektu, ve kterém by se to dalo spustit."
 
@@ -22184,6 +22190,9 @@ msgstr "Samořídící softwarová továrna"
 
 msgid "The server could not be found"
 msgstr "Server se nepodařilo najít"
+
+msgid "The session is quiet"
+msgstr "Relace je potichu"
 
 msgid "The session is quiet for {elapsed}"
 msgstr "Relace mlčí už {elapsed}"
