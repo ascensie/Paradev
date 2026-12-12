@@ -1316,6 +1316,12 @@ msgstr "{name} đã xong"
 msgid "{name} group, {count, plural, one {# workspace} other {# workspaces}}"
 msgstr "Nhóm {name}, {count, plural, other {# workspace}}"
 
+msgid "{name} has not answered since {since}."
+msgstr "{name} không phản hồi từ {since}."
+
+msgid "{name} has only {free} of {total} disk free."
+msgstr "{name} chỉ còn trống {free} trên {total}."
+
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceBuiltinRemove"
 msgstr "{name} là tích hợp sẵn nên không thể gỡ"
@@ -1357,6 +1363,9 @@ msgstr "{name} đang làm việc"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} chưa được cài đặt"
+
+msgid "{name} leaves the line. The session that asked for it goes on without it and does not queue it again. This cannot be undone."
+msgstr "{name} rời khỏi hàng đợi. Phiên đã yêu cầu sẽ tiếp tục mà không có nó và không xếp lại. Không thể hoàn tác."
 
 msgid "{name} passed"
 msgstr "{name} đạt"
@@ -2926,6 +2935,9 @@ msgstr "Cho phép workspace cloud của tôi truy cập host này"
 msgid "Allow remote access to this device via relay"
 msgstr "Cho phép truy cập từ xa vào thiết bị này qua relay"
 
+msgid "Allow the check queue commands?"
+msgstr "Cho phép các lệnh của hàng đợi kiểm tra?"
+
 msgid "Allow this action?"
 msgstr "Cho phép thao tác này?"
 
@@ -4378,6 +4390,9 @@ msgstr "Không thể hoàn tác: thiếu ảnh chụp của lượt này."
 msgid "Cancel"
 msgstr "Hủy"
 
+msgid "Cancel check"
+msgstr "Hủy kiểm tra"
+
 msgid "Cancel download"
 msgstr "Hủy tải xuống"
 
@@ -4399,6 +4414,9 @@ msgstr "Hủy trả lời"
 msgid "Cancel the automatic resume"
 msgstr "Hủy tự động tiếp tục"
 
+msgid "Cancel this check?"
+msgstr "Hủy kiểm tra này?"
+
 msgid "Canceled"
 msgstr "Đã hủy"
 
@@ -4408,6 +4426,9 @@ msgstr "Đã hủy"
 
 msgid "Canceling..."
 msgstr "Đang hủy..."
+
+msgid "cancelled"
+msgstr "đã hủy"
 
 msgid "Cancelled"
 msgstr "Đã hủy"
@@ -4758,6 +4779,10 @@ msgstr "Đã lưu checkpoint vào {name}"
 
 msgid "Checks"
 msgstr "Check"
+
+msgctxt "the tab with the check queue"
+msgid "Checks"
+msgstr "Kiểm tra"
 
 msgid "Checks completed"
 msgstr "Check hoàn tất"
@@ -5188,6 +5213,9 @@ msgstr "Đã đóng"
 msgctxt "pull request or issue state"
 msgid "Closed"
 msgstr "Đã đóng"
+
+msgid "closed now, opens {range} your time · measured once a minute"
+msgstr "hiện đóng, mở {range} theo giờ của bạn · đo mỗi phút một lần"
 
 msgctxt "Paradev tool"
 msgid "Closed terminal"
@@ -7868,6 +7896,12 @@ msgstr "dev"
 msgid "Dev"
 msgstr "Dev"
 
+msgid "dev is red at {commit}."
+msgstr "dev đang đỏ tại {commit}."
+
+msgid "dev is red."
+msgstr "dev đang đỏ."
+
 msgid "Dev sign in"
 msgstr "Đăng nhập dev"
 
@@ -9969,6 +10003,9 @@ msgstr "Free"
 msgid "Free credits"
 msgstr "Tín dụng miễn phí"
 
+msgid "Free disk"
+msgstr "Ổ trống"
+
 msgid "Free for everyone"
 msgstr "Miễn phí cho tất cả"
 
@@ -11660,6 +11697,9 @@ msgstr "Giữ tài liệu luôn mới"
 msgid "Keep editing"
 msgstr "Tiếp tục chỉnh sửa"
 
+msgid "Keep it"
+msgstr "Giữ lại"
+
 msgid "Keep paused"
 msgstr "Giữ tạm dừng"
 
@@ -12431,6 +12471,9 @@ msgstr "Vị trí"
 msgid "Location & checkout"
 msgstr "Vị trí & checkout"
 
+msgid "Log"
+msgstr "Nhật ký"
+
 msgid "Log levels"
 msgstr "Mức nhật ký"
 
@@ -12504,6 +12547,9 @@ msgstr "Đang tìm các trình duyệt đã cài…"
 
 msgid "Looking for pages"
 msgstr "Đang tìm trang"
+
+msgid "Looking for the check queue…"
+msgstr "Đang tìm hàng đợi kiểm tra…"
 
 msgid "Looking up a workspace"
 msgstr "Đang tìm workspace"
@@ -13154,6 +13200,9 @@ msgstr "Chuyển {name} sang chạy nền"
 msgid "Move cloud work"
 msgstr "Chuyển công việc trên cloud"
 
+msgid "Move down"
+msgstr "Chuyển xuống"
+
 msgid "Move focus between the main tabs and the right sidebar, and open the sidebar if it is closed"
 msgstr "Di chuyển tiêu điểm giữa các tab chính và thanh bên phải, và mở thanh bên nếu đang đóng"
 
@@ -13195,6 +13244,12 @@ msgstr "Chuyển sang bên phải"
 
 msgid "Move to Tab"
 msgstr "Chuyển sang tab"
+
+msgid "Move to the front"
+msgstr "Chuyển lên đầu"
+
+msgid "Move up"
+msgstr "Chuyển lên"
 
 msgid "Move your agents."
 msgstr "Hãy chuyển agent của bạn."
@@ -13654,6 +13709,9 @@ msgstr "Chưa có agent nào"
 
 msgid "No agents yet."
 msgstr "Chưa có agent nào."
+
+msgid "No answer since {lastAnswer}. {reason}"
+msgstr "Không phản hồi từ {lastAnswer}. {reason}"
 
 msgid "No API keys yet."
 msgstr "Chưa có khóa API nào."
@@ -14471,6 +14529,9 @@ msgstr "Không có trong phiên bản này"
 msgid "Not passed to workspaces"
 msgstr "Không được truyền vào workspace"
 
+msgid "not reachable"
+msgstr "không truy cập được"
+
 msgid "not readable"
 msgstr "không đọc được"
 
@@ -14559,6 +14620,9 @@ msgstr "Hiện không có gì cần bạn"
 
 msgid "Nothing published in the last 30 days yet. Your rank appears once usage from this machine syncs, publishing as <0>{handle}</0>."
 msgstr "Chưa có gì được công khai trong 30 ngày qua. Thứ hạng của bạn sẽ xuất hiện khi dữ liệu sử dụng từ máy này đồng bộ, công khai dưới tên <0>{handle}</0>."
+
+msgid "Nothing runs or waits here."
+msgstr "Không có gì đang chạy hoặc chờ ở đây."
 
 msgid "Nothing to connect: it works on its own."
 msgstr "Không cần kết nối gì: nó tự hoạt động."
@@ -14799,6 +14863,9 @@ msgstr "Đang trực tuyến"
 
 msgid "Only {organizationName} admins can invite new people"
 msgstr "Chỉ quản trị viên của {organizationName} mới có thể mời người mới"
+
+msgid "only {range} your time"
+msgstr "chỉ {range} theo giờ của bạn"
 
 msgid "Only an organization owner can change the plan."
 msgstr "Chỉ chủ sở hữu tổ chức mới đổi được gói."
@@ -15055,6 +15122,9 @@ msgstr "Mở cài đặt ChatGPT"
 
 msgid "Open ChatGPT to sign in"
 msgstr "Mở ChatGPT để đăng nhập"
+
+msgid "Open checks"
+msgstr "Mở kiểm tra"
 
 msgid "Open Claude Code, Codex, OpenCode, and Pi sessions as chats"
 msgstr "Mở phiên Claude Code, Codex, OpenCode và Pi dưới dạng trò chuyện"
@@ -15653,6 +15723,9 @@ msgstr "Ngoài phạm vi"
 
 msgid "Outcome in, software out. Humans specify intent, constraints, and budget. The factory schedules itself, ships continuously, monitors what it shipped, and rolls itself back. Most changes merge with no human in the loop, and the incident rate does not rise."
 msgstr "Đưa vào kết quả mong muốn, nhận về phần mềm. Con người nêu ý định, ràng buộc và ngân sách. Nhà máy tự lên lịch, ship liên tục, giám sát thứ nó đã ship và tự rollback. Phần lớn thay đổi được merge mà không có con người trong vòng lặp, và tỷ lệ sự cố không tăng."
+
+msgid "outcome unknown"
+msgstr "không rõ kết quả"
 
 msgid "Outdated"
 msgstr "Lỗi thời"
@@ -17236,6 +17309,9 @@ msgstr "Giới hạn sử dụng"
 msgid "Reach this Mac from anywhere via the Paradev relay, or spin up cloud workspaces. Connect from any client."
 msgstr "Truy cập chiếc Mac này từ bất cứ đâu qua relay của Paradev, hoặc khởi tạo workspace trên cloud. Kết nối từ mọi thiết bị."
 
+msgid "reachable"
+msgstr "truy cập được"
+
 msgid "Reached"
 msgstr "Đã đạt"
 
@@ -17414,6 +17490,9 @@ msgstr "Đang đọc terminal"
 msgid "Reading the page"
 msgstr "Đang đọc trang"
 
+msgid "Reading the queue…"
+msgstr "Đang đọc hàng đợi…"
+
 msgid "Reading usage…"
 msgstr "Đang đọc mức sử dụng…"
 
@@ -17494,6 +17573,9 @@ msgstr "Prompt gần đây"
 
 msgid "Recently deleted"
 msgstr "Đã xóa gần đây"
+
+msgid "Recently finished"
+msgstr "Vừa xong"
 
 msgid "Recently Shipped"
 msgstr "Vừa ra mắt"
@@ -18745,6 +18827,9 @@ msgstr "Đang chạy"
 
 msgid "Running \"{name}\" now"
 msgstr "Đang chạy \"{name}\""
+
+msgid "running {elapsed}"
+msgstr "đang chạy {elapsed}"
 
 msgid "Running agents on this profile lose access."
 msgstr "Các agent đang chạy trên hồ sơ này sẽ mất quyền truy cập."
@@ -20785,6 +20870,9 @@ msgstr "Bắt đầu"
 msgid "Start {0} now"
 msgstr "Bắt đầu {0} ngay"
 
+msgid "start ~{startClock} · done ~{endClock}"
+msgstr "bắt đầu ~{startClock} · xong ~{endClock}"
+
 msgid "Start a conversation to see messages here"
 msgstr "Bắt đầu một cuộc trò chuyện để thấy tin nhắn ở đây"
 
@@ -21818,6 +21906,15 @@ msgstr "Chat vẫn giữ nguyên. Các tệp đã được bất kỳ ai sửa k
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "Kiểm tra {0} đã báo đang chạy {quietFor} mà không có tin. Hãy lấy kết quả và ghi trạng thái mới."
 
+msgid "The check queue of the main checkout cannot be used: {reason}"
+msgstr "Không dùng được hàng đợi kiểm tra của checkout chính: {reason}"
+
+msgid "The check was not cancelled"
+msgstr "Chưa hủy được kiểm tra"
+
+msgid "The check was not moved"
+msgstr "Chưa chuyển được kiểm tra"
+
 msgid "The checks file is not readable."
 msgstr "Không đọc được tệp check."
 
@@ -22141,6 +22238,9 @@ msgstr "Nhóm dung lượng được đặt lại mỗi tháng."
 msgid "The primary repository must be one of the environment's repositories"
 msgstr "Kho lưu trữ chính phải là một trong các kho lưu trữ của môi trường"
 
+msgid "The project lists no check computers."
+msgstr "Dự án không liệt kê máy kiểm tra nào."
+
 msgid "The project's checkout as it is: files and branch are shared"
 msgstr "Checkout của dự án như hiện có: tệp và nhánh được dùng chung"
 
@@ -22150,6 +22250,12 @@ msgstr "Nhà cung cấp trả về {0}."
 
 msgid "The provider refused it."
 msgstr "Nhà cung cấp đã từ chối."
+
+msgid "The queue could not be read: {problem}"
+msgstr "Không đọc được hàng đợi: {problem}"
+
+msgid "The queue could not be read: {problem}. This is how it looked at {lastRead}."
+msgstr "Không đọc được hàng đợi: {problem}. Đây là trạng thái lúc {lastRead}."
 
 msgid "The recovery period has ended. Contact support@paradev.com."
 msgstr "Thời hạn khôi phục đã kết thúc. Hãy liên hệ support@paradev.com."
@@ -22655,6 +22761,9 @@ msgstr "Bản xem trước này quá lớn để hiển thị."
 msgid "This profile is busy right now"
 msgstr "Hồ sơ này hiện đang quá tải"
 
+msgid "This project has no check queue. A project names its read command in check-queue.json in its .paradev or .superset folder."
+msgstr "Dự án này không có hàng đợi kiểm tra. Dự án ghi lệnh đọc trong check-queue.json ở thư mục .paradev hoặc .superset."
+
 msgid "This project is no longer available on your devices."
 msgstr "Dự án này không còn khả dụng trên các thiết bị của bạn."
 
@@ -22896,6 +23005,9 @@ msgstr "Để tiếp tục một cuộc trò chuyện với agent, hãy chạy l
 
 msgid "To resume another agent conversation, run this in its folder:"
 msgstr "Để tiếp tục một cuộc trò chuyện khác với agent, hãy chạy lệnh này trong thư mục của nó:"
+
+msgid "To show its queue, the project runs these commands from its main checkout, with your own keys. They run every few seconds while this tab is open. When a command changes, you are asked again."
+msgstr "Để hiển thị hàng đợi, dự án chạy các lệnh này từ checkout chính, bằng khóa của chính bạn. Chúng chạy vài giây một lần khi tab này mở. Khi một lệnh thay đổi, bạn sẽ được hỏi lại."
 
 msgid "Toast (Sonner)"
 msgstr "Toast (Sonner)"
@@ -23670,6 +23782,9 @@ msgstr "Cập nhật {date}"
 
 msgid "Updated {key}"
 msgstr "Đã cập nhật {key}"
+
+msgid "updated {updated}"
+msgstr "cập nhật {updated}"
 
 msgid "Updated {updatedRelative}"
 msgstr "Cập nhật {updatedRelative}"

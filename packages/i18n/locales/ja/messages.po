@@ -1316,6 +1316,12 @@ msgstr "{name} が完了しました"
 msgid "{name} group, {count, plural, one {# workspace} other {# workspaces}}"
 msgstr "グループ {name}、{count, plural, other {# 件のワークスペース}}"
 
+msgid "{name} has not answered since {since}."
+msgstr "{name} は {since} から応答がありません。"
+
+msgid "{name} has only {free} of {total} disk free."
+msgstr "{name} の空き容量は {total} 中 {free} だけです。"
+
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceBuiltinRemove"
 msgstr "{name} は組み込みのため削除できません"
@@ -1357,6 +1363,9 @@ msgstr "{name} が作業中"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} はまだインストールされていません"
+
+msgid "{name} leaves the line. The session that asked for it goes on without it and does not queue it again. This cannot be undone."
+msgstr "{name} はキューから外れます。依頼したセッションはこのチェックなしで続行し、再びキューに入れません。元に戻せません。"
 
 msgid "{name} passed"
 msgstr "{name} 成功"
@@ -2926,6 +2935,9 @@ msgstr "クラウドワークスペースからこのホストへのアクセス
 msgid "Allow remote access to this device via relay"
 msgstr "リレー経由でこのデバイスへのリモートアクセスを許可"
 
+msgid "Allow the check queue commands?"
+msgstr "チェックキューのコマンドを許可しますか？"
+
 msgid "Allow this action?"
 msgstr "この操作を許可しますか？"
 
@@ -4378,6 +4390,9 @@ msgstr "取り消せません: このターンのスナップショットが見�
 msgid "Cancel"
 msgstr "キャンセル"
 
+msgid "Cancel check"
+msgstr "チェックを取り消す"
+
 msgid "Cancel download"
 msgstr "ダウンロードをキャンセル"
 
@@ -4399,6 +4414,9 @@ msgstr "返信をキャンセル"
 msgid "Cancel the automatic resume"
 msgstr "自動再開をキャンセル"
 
+msgid "Cancel this check?"
+msgstr "このチェックを取り消しますか？"
+
 msgid "Canceled"
 msgstr "キャンセル済み"
 
@@ -4408,6 +4426,9 @@ msgstr "キャンセル"
 
 msgid "Canceling..."
 msgstr "キャンセル中..."
+
+msgid "cancelled"
+msgstr "取り消し"
 
 msgid "Cancelled"
 msgstr "キャンセル済み"
@@ -4756,6 +4777,10 @@ msgstr "チェックポイント · tooltipリファクタリング前"
 msgid "Checkpoint saved to {name}"
 msgstr "{name} にチェックポイントを保存しました"
 
+msgid "Checks"
+msgstr "チェック"
+
+msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "チェック"
 
@@ -5188,6 +5213,9 @@ msgstr "クローズ済み"
 msgctxt "pull request or issue state"
 msgid "Closed"
 msgstr "クローズ済み"
+
+msgid "closed now, opens {range} your time · measured once a minute"
+msgstr "現在は時間外、あなたの時刻で {range} · 1 分に 1 回計測"
 
 msgctxt "Paradev tool"
 msgid "Closed terminal"
@@ -7868,6 +7896,12 @@ msgstr "dev"
 msgid "Dev"
 msgstr "開発"
 
+msgid "dev is red at {commit}."
+msgstr "dev は {commit} で赤です。"
+
+msgid "dev is red."
+msgstr "dev は赤です。"
+
 msgid "Dev sign in"
 msgstr "開発用サインイン"
 
@@ -9969,6 +10003,9 @@ msgstr "Free"
 msgid "Free credits"
 msgstr "無料クレジット"
 
+msgid "Free disk"
+msgstr "空きディスク"
+
 msgid "Free for everyone"
 msgstr "誰でも無料"
 
@@ -11660,6 +11697,9 @@ msgstr "ドキュメントを最新に保つ"
 msgid "Keep editing"
 msgstr "編集を続ける"
 
+msgid "Keep it"
+msgstr "残す"
+
 msgid "Keep paused"
 msgstr "一時停止のままにする"
 
@@ -12431,6 +12471,9 @@ msgstr "場所"
 msgid "Location & checkout"
 msgstr "場所とチェックアウト"
 
+msgid "Log"
+msgstr "ログ"
+
 msgid "Log levels"
 msgstr "ログレベル"
 
@@ -12504,6 +12547,9 @@ msgstr "インストール済みブラウザを検索中…"
 
 msgid "Looking for pages"
 msgstr "ページを検索中"
+
+msgid "Looking for the check queue…"
+msgstr "チェックキューを探しています…"
 
 msgid "Looking up a workspace"
 msgstr "ワークスペースを検索中"
@@ -13154,6 +13200,9 @@ msgstr "{name} をバックグラウンドに移動"
 msgid "Move cloud work"
 msgstr "クラウドの作業を移行"
 
+msgid "Move down"
+msgstr "下へ移動"
+
 msgid "Move focus between the main tabs and the right sidebar, and open the sidebar if it is closed"
 msgstr "メインのタブと右サイドバーの間でフォーカスを移動し、サイドバーが閉じている場合は開きます"
 
@@ -13195,6 +13244,12 @@ msgstr "右側に移動"
 
 msgid "Move to Tab"
 msgstr "タブに移動"
+
+msgid "Move to the front"
+msgstr "先頭へ移動"
+
+msgid "Move up"
+msgstr "上へ移動"
 
 msgid "Move your agents."
 msgstr "エージェントを移行しましょう。"
@@ -13654,6 +13709,9 @@ msgstr "エージェントはまだありません"
 
 msgid "No agents yet."
 msgstr "エージェントはまだありません。"
+
+msgid "No answer since {lastAnswer}. {reason}"
+msgstr "{lastAnswer} から応答なし。{reason}"
 
 msgid "No API keys yet."
 msgstr "APIキーはまだありません。"
@@ -14471,6 +14529,9 @@ msgstr "このバージョンにはありません"
 msgid "Not passed to workspaces"
 msgstr "ワークスペースに渡されません"
 
+msgid "not reachable"
+msgstr "接続不可"
+
 msgid "not readable"
 msgstr "読み取れません"
 
@@ -14559,6 +14620,9 @@ msgstr "今対応が必要なものはありません"
 
 msgid "Nothing published in the last 30 days yet. Your rank appears once usage from this machine syncs, publishing as <0>{handle}</0>."
 msgstr "直近30日に公開された実績はまだありません。このマシンの利用状況が同期されるとランクが表示されます(<0>{handle}</0>として公開)。"
+
+msgid "Nothing runs or waits here."
+msgstr "ここでは何も実行・待機していません。"
 
 msgid "Nothing to connect: it works on its own."
 msgstr "接続するものはありません。単独で動作します。"
@@ -14799,6 +14863,9 @@ msgstr "現在オンライン"
 
 msgid "Only {organizationName} admins can invite new people"
 msgstr "新しいユーザーを招待できるのは{organizationName}の管理者のみです"
+
+msgid "only {range} your time"
+msgstr "あなたの時刻で {range} のみ"
 
 msgid "Only an organization owner can change the plan."
 msgstr "プランを変更できるのは組織のオーナーのみです。"
@@ -15055,6 +15122,9 @@ msgstr "ChatGPT の設定を開く"
 
 msgid "Open ChatGPT to sign in"
 msgstr "ChatGPTを開いてサインイン"
+
+msgid "Open checks"
+msgstr "チェックを開く"
 
 msgid "Open Claude Code, Codex, OpenCode, and Pi sessions as chats"
 msgstr "Claude Code、Codex、OpenCode、Pi のセッションをチャットとして開く"
@@ -15653,6 +15723,9 @@ msgstr "スコープ外"
 
 msgid "Outcome in, software out. Humans specify intent, constraints, and budget. The factory schedules itself, ships continuously, monitors what it shipped, and rolls itself back. Most changes merge with no human in the loop, and the incident rate does not rise."
 msgstr "成果を入力すれば、ソフトウェアが出てきます。人間は意図、制約、予算を指定します。工場は自らスケジュールを組み、継続的に出荷し、出荷したものを監視し、自らロールバックします。ほとんどの変更は人間を介さずマージされ、それでもインシデント率は上がりません。"
+
+msgid "outcome unknown"
+msgstr "結果不明"
 
 msgid "Outdated"
 msgstr "古いコメント"
@@ -17236,6 +17309,9 @@ msgstr "使用量の上限"
 msgid "Reach this Mac from anywhere via the Paradev relay, or spin up cloud workspaces. Connect from any client."
 msgstr "Paradevリレー経由でどこからでもこのMacに接続でき、クラウドワークスペースも起動できます。どのクライアントからでも接続できます。"
 
+msgid "reachable"
+msgstr "接続可"
+
 msgid "Reached"
 msgstr "到達"
 
@@ -17414,6 +17490,9 @@ msgstr "ターミナルを読み取り中"
 msgid "Reading the page"
 msgstr "ページを読み込み中"
 
+msgid "Reading the queue…"
+msgstr "キューを読み込んでいます…"
+
 msgid "Reading usage…"
 msgstr "使用量を取得中…"
 
@@ -17494,6 +17573,9 @@ msgstr "最近のプロンプト"
 
 msgid "Recently deleted"
 msgstr "最近削除した項目"
+
+msgid "Recently finished"
+msgstr "最近完了"
 
 msgid "Recently Shipped"
 msgstr "最近リリース"
@@ -18745,6 +18827,9 @@ msgstr "実行中"
 
 msgid "Running \"{name}\" now"
 msgstr "「{name}」を今すぐ実行します"
+
+msgid "running {elapsed}"
+msgstr "実行中 {elapsed}"
 
 msgid "Running agents on this profile lose access."
 msgstr "このプロファイルで実行中のエージェントはアクセスを失います。"
@@ -20785,6 +20870,9 @@ msgstr "開始日"
 msgid "Start {0} now"
 msgstr "{0} を今すぐ開始"
 
+msgid "start ~{startClock} · done ~{endClock}"
+msgstr "開始 ~{startClock} · 完了 ~{endClock}"
+
 msgid "Start a conversation to see messages here"
 msgstr "会話を始めるとここにメッセージが表示されます"
 
@@ -21818,6 +21906,15 @@ msgstr "チャットはそのまま残ります。このターンの後に誰か
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "チェック {0} は {quietFor} 前から実行中のまま応答がありません。結果を取得して新しい状態を書き込んでください。"
 
+msgid "The check queue of the main checkout cannot be used: {reason}"
+msgstr "メインのチェックアウトのチェックキューは使えません: {reason}"
+
+msgid "The check was not cancelled"
+msgstr "チェックは取り消されませんでした"
+
+msgid "The check was not moved"
+msgstr "チェックは移動されませんでした"
+
 msgid "The checks file is not readable."
 msgstr "チェックファイルを読み取れません。"
 
@@ -22141,6 +22238,9 @@ msgstr "プールは毎月リセットされます。"
 msgid "The primary repository must be one of the environment's repositories"
 msgstr "プライマリリポジトリは環境のリポジトリのいずれかである必要があります"
 
+msgid "The project lists no check computers."
+msgstr "プロジェクトにチェック用のコンピューターがありません。"
+
 msgid "The project's checkout as it is: files and branch are shared"
 msgstr "プロジェクトのチェックアウトをそのまま使用: ファイルとブランチは共有されます"
 
@@ -22150,6 +22250,12 @@ msgstr "プロバイダーが{0}を返しました。"
 
 msgid "The provider refused it."
 msgstr "プロバイダーに拒否されました。"
+
+msgid "The queue could not be read: {problem}"
+msgstr "キューを読み込めませんでした: {problem}"
+
+msgid "The queue could not be read: {problem}. This is how it looked at {lastRead}."
+msgstr "キューを読み込めませんでした: {problem}。{lastRead} 時点の状態です。"
 
 msgid "The recovery period has ended. Contact support@paradev.com."
 msgstr "復元期間は終了しました。support@paradev.comまでご連絡ください。"
@@ -22655,6 +22761,9 @@ msgstr "このプレビューは大きすぎて表示できません。"
 msgid "This profile is busy right now"
 msgstr "このプロフィールは現在混み合っています"
 
+msgid "This project has no check queue. A project names its read command in check-queue.json in its .paradev or .superset folder."
+msgstr "このプロジェクトにはチェックキューがありません。プロジェクトは .paradev または .superset フォルダーの check-queue.json に読み取りコマンドを書きます。"
+
 msgid "This project is no longer available on your devices."
 msgstr "このプロジェクトはお使いのデバイスでは利用できなくなりました。"
 
@@ -22896,6 +23005,9 @@ msgstr "エージェントとの会話を再開するには、そのフォルダ
 
 msgid "To resume another agent conversation, run this in its folder:"
 msgstr "別のエージェントとの会話を再開するには、そのフォルダで次を実行します:"
+
+msgid "To show its queue, the project runs these commands from its main checkout, with your own keys. They run every few seconds while this tab is open. When a command changes, you are asked again."
+msgstr "キューを表示するため、プロジェクトはメインのチェックアウトからあなた自身の鍵でこれらのコマンドを実行します。このタブが開いている間、数秒ごとに実行されます。コマンドが変わると、もう一度確認します。"
 
 msgid "Toast (Sonner)"
 msgstr "Toast (Sonner)"
@@ -23670,6 +23782,9 @@ msgstr "{date}に更新"
 
 msgid "Updated {key}"
 msgstr "{key} を更新しました"
+
+msgid "updated {updated}"
+msgstr "{updated}に更新"
 
 msgid "Updated {updatedRelative}"
 msgstr "{updatedRelative}に更新"

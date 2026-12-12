@@ -1316,6 +1316,12 @@ msgstr "{name} 완료"
 msgid "{name} group, {count, plural, one {# workspace} other {# workspaces}}"
 msgstr "{name} 그룹, {count, plural, other {워크스페이스 #개}}"
 
+msgid "{name} has not answered since {since}."
+msgstr "{name}이(가) {since}부터 응답하지 않습니다."
+
+msgid "{name} has only {free} of {total} disk free."
+msgstr "{name}의 여유 공간이 {total} 중 {free}뿐입니다."
+
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceBuiltinRemove"
 msgstr "{name}은(는) 기본 제공이라 제거할 수 없습니다"
@@ -1357,6 +1363,9 @@ msgstr "{name} 작업 중"
 
 msgid "{name} isn't installed yet"
 msgstr "{name}이(가) 아직 설치되지 않았습니다"
+
+msgid "{name} leaves the line. The session that asked for it goes on without it and does not queue it again. This cannot be undone."
+msgstr "{name}이(가) 대기열에서 빠집니다. 요청한 세션은 이 검사 없이 계속하며 다시 대기열에 넣지 않습니다. 되돌릴 수 없습니다."
 
 msgid "{name} passed"
 msgstr "{name} 통과"
@@ -2926,6 +2935,9 @@ msgstr "내 클라우드 워크스페이스가 이 호스트에 접근하도록 
 msgid "Allow remote access to this device via relay"
 msgstr "릴레이를 통해 이 기기에 원격 액세스 허용"
 
+msgid "Allow the check queue commands?"
+msgstr "검사 대기열 명령을 허용할까요?"
+
 msgid "Allow this action?"
 msgstr "이 작업을 허용할까요?"
 
@@ -4378,6 +4390,9 @@ msgstr "실행 취소할 수 없습니다: 이 턴의 스냅샷이 없습니다.
 msgid "Cancel"
 msgstr "취소"
 
+msgid "Cancel check"
+msgstr "검사 취소"
+
 msgid "Cancel download"
 msgstr "다운로드 취소"
 
@@ -4399,6 +4414,9 @@ msgstr "답글 취소"
 msgid "Cancel the automatic resume"
 msgstr "자동 재개 취소"
 
+msgid "Cancel this check?"
+msgstr "이 검사를 취소할까요?"
+
 msgid "Canceled"
 msgstr "취소됨"
 
@@ -4408,6 +4426,9 @@ msgstr "취소됨"
 
 msgid "Canceling..."
 msgstr "해지하는 중..."
+
+msgid "cancelled"
+msgstr "취소됨"
 
 msgid "Cancelled"
 msgstr "취소됨"
@@ -4756,6 +4777,10 @@ msgstr "체크포인트 · 툴팁 리팩터링 전"
 msgid "Checkpoint saved to {name}"
 msgstr "{name}에 체크포인트를 저장했습니다"
 
+msgid "Checks"
+msgstr "검사"
+
+msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "검사"
 
@@ -5188,6 +5213,9 @@ msgstr "닫힘"
 msgctxt "pull request or issue state"
 msgid "Closed"
 msgstr "닫힘"
+
+msgid "closed now, opens {range} your time · measured once a minute"
+msgstr "지금은 운영 시간 외, 내 시간 기준 {range} · 1분에 한 번 측정"
 
 msgctxt "Paradev tool"
 msgid "Closed terminal"
@@ -7868,6 +7896,12 @@ msgstr "dev"
 msgid "Dev"
 msgstr "개발"
 
+msgid "dev is red at {commit}."
+msgstr "dev가 {commit}에서 빨간색입니다."
+
+msgid "dev is red."
+msgstr "dev가 빨간색입니다."
+
 msgid "Dev sign in"
 msgstr "개발용 로그인"
 
@@ -9969,6 +10003,9 @@ msgstr "무료"
 msgid "Free credits"
 msgstr "무료 크레딧"
 
+msgid "Free disk"
+msgstr "여유 디스크"
+
 msgid "Free for everyone"
 msgstr "누구나 무료"
 
@@ -11660,6 +11697,9 @@ msgstr "문서 최신 상태 유지"
 msgid "Keep editing"
 msgstr "계속 편집"
 
+msgid "Keep it"
+msgstr "유지"
+
 msgid "Keep paused"
 msgstr "일시 중지 상태로 두기"
 
@@ -12431,6 +12471,9 @@ msgstr "위치"
 msgid "Location & checkout"
 msgstr "위치 및 체크아웃"
 
+msgid "Log"
+msgstr "로그"
+
 msgid "Log levels"
 msgstr "로그 레벨"
 
@@ -12504,6 +12547,9 @@ msgstr "설치된 브라우저를 찾는 중…"
 
 msgid "Looking for pages"
 msgstr "페이지 찾는 중"
+
+msgid "Looking for the check queue…"
+msgstr "검사 대기열을 찾는 중…"
 
 msgid "Looking up a workspace"
 msgstr "워크스페이스 찾는 중"
@@ -13154,6 +13200,9 @@ msgstr "{name}을(를) 백그라운드로 이동"
 msgid "Move cloud work"
 msgstr "클라우드 작업 옮기기"
 
+msgid "Move down"
+msgstr "아래로 이동"
+
 msgid "Move focus between the main tabs and the right sidebar, and open the sidebar if it is closed"
 msgstr "메인 탭과 오른쪽 사이드바 사이에서 포커스를 옮기고, 사이드바가 닫혀 있으면 엽니다"
 
@@ -13195,6 +13244,12 @@ msgstr "오른쪽으로 이동"
 
 msgid "Move to Tab"
 msgstr "탭으로 이동"
+
+msgid "Move to the front"
+msgstr "맨 앞으로 이동"
+
+msgid "Move up"
+msgstr "위로 이동"
 
 msgid "Move your agents."
 msgstr "에이전트를 옮기세요."
@@ -13654,6 +13709,9 @@ msgstr "아직 에이전트가 없습니다"
 
 msgid "No agents yet."
 msgstr "아직 에이전트가 없습니다."
+
+msgid "No answer since {lastAnswer}. {reason}"
+msgstr "{lastAnswer}부터 응답 없음. {reason}"
 
 msgid "No API keys yet."
 msgstr "아직 API 키가 없습니다."
@@ -14471,6 +14529,9 @@ msgstr "이 버전에는 없음"
 msgid "Not passed to workspaces"
 msgstr "워크스페이스에 전달되지 않음"
 
+msgid "not reachable"
+msgstr "연결 불가"
+
 msgid "not readable"
 msgstr "읽을 수 없음"
 
@@ -14559,6 +14620,9 @@ msgstr "지금 확인할 항목이 없습니다"
 
 msgid "Nothing published in the last 30 days yet. Your rank appears once usage from this machine syncs, publishing as <0>{handle}</0>."
 msgstr "최근 30일 동안 게시된 사용량이 아직 없습니다. 이 기기의 사용량이 동기화되면 <0>{handle}</0>(으)로 게시되며 순위가 표시됩니다."
+
+msgid "Nothing runs or waits here."
+msgstr "여기서 실행 중이거나 대기 중인 것이 없습니다."
 
 msgid "Nothing to connect: it works on its own."
 msgstr "연결할 것이 없습니다. 단독으로 작동합니다."
@@ -14799,6 +14863,9 @@ msgstr "현재 접속 중"
 
 msgid "Only {organizationName} admins can invite new people"
 msgstr "{organizationName} 관리자만 새 사람을 초대할 수 있습니다"
+
+msgid "only {range} your time"
+msgstr "내 시간 기준 {range}만"
 
 msgid "Only an organization owner can change the plan."
 msgstr "플랜은 조직 소유자만 변경할 수 있습니다."
@@ -15055,6 +15122,9 @@ msgstr "ChatGPT 설정 열기"
 
 msgid "Open ChatGPT to sign in"
 msgstr "ChatGPT를 열어 로그인"
+
+msgid "Open checks"
+msgstr "검사 열기"
 
 msgid "Open Claude Code, Codex, OpenCode, and Pi sessions as chats"
 msgstr "Claude Code, Codex, OpenCode 및 Pi 세션을 채팅으로 열기"
@@ -15653,6 +15723,9 @@ msgstr "범위를 벗어남"
 
 msgid "Outcome in, software out. Humans specify intent, constraints, and budget. The factory schedules itself, ships continuously, monitors what it shipped, and rolls itself back. Most changes merge with no human in the loop, and the incident rate does not rise."
 msgstr "결과를 넣으면 소프트웨어가 나옵니다. 사람은 의도와 제약, 예산을 정합니다. 공장은 스스로 일정을 짜고, 계속 출시하고, 출시한 것을 관찰하고, 스스로 되돌립니다. 대부분의 변경이 사람의 개입 없이 머지되고, 장애율은 오르지 않습니다."
+
+msgid "outcome unknown"
+msgstr "결과 알 수 없음"
 
 msgid "Outdated"
 msgstr "오래됨"
@@ -17236,6 +17309,9 @@ msgstr "사용량 한도"
 msgid "Reach this Mac from anywhere via the Paradev relay, or spin up cloud workspaces. Connect from any client."
 msgstr "Paradev 릴레이를 통해 어디서든 이 Mac에 접속하거나 클라우드 워크스페이스를 띄우세요. 어떤 클라이언트에서도 연결할 수 있습니다."
 
+msgid "reachable"
+msgstr "연결됨"
+
 msgid "Reached"
 msgstr "도달"
 
@@ -17414,6 +17490,9 @@ msgstr "터미널 읽는 중"
 msgid "Reading the page"
 msgstr "페이지 읽는 중"
 
+msgid "Reading the queue…"
+msgstr "대기열을 읽는 중…"
+
 msgid "Reading usage…"
 msgstr "사용량 읽는 중…"
 
@@ -17494,6 +17573,9 @@ msgstr "최근 프롬프트"
 
 msgid "Recently deleted"
 msgstr "최근 삭제됨"
+
+msgid "Recently finished"
+msgstr "최근 완료"
 
 msgid "Recently Shipped"
 msgstr "최근 출시"
@@ -18745,6 +18827,9 @@ msgstr "실행 중"
 
 msgid "Running \"{name}\" now"
 msgstr "\"{name}\"을(를) 지금 실행 중"
+
+msgid "running {elapsed}"
+msgstr "실행 중 {elapsed}"
 
 msgid "Running agents on this profile lose access."
 msgstr "이 프로필에서 실행 중인 에이전트는 접근 권한을 잃습니다."
@@ -20785,6 +20870,9 @@ msgstr "시작일"
 msgid "Start {0} now"
 msgstr "지금 {0} 시작"
 
+msgid "start ~{startClock} · done ~{endClock}"
+msgstr "시작 ~{startClock} · 완료 ~{endClock}"
+
 msgid "Start a conversation to see messages here"
 msgstr "대화를 시작하면 메시지가 여기에 표시됩니다"
 
@@ -21818,6 +21906,15 @@ msgstr "채팅은 그대로 유지됩니다. 이 턴 이후 누군가 편집한 
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "검사 {0}이(가) {quietFor} 동안 소식 없이 실행 중으로 표시되어 있습니다. 결과를 가져와 새 상태를 기록하세요."
 
+msgid "The check queue of the main checkout cannot be used: {reason}"
+msgstr "기본 체크아웃의 검사 대기열을 사용할 수 없습니다: {reason}"
+
+msgid "The check was not cancelled"
+msgstr "검사가 취소되지 않았습니다"
+
+msgid "The check was not moved"
+msgstr "검사가 이동되지 않았습니다"
+
 msgid "The checks file is not readable."
 msgstr "검사 파일을 읽을 수 없습니다."
 
@@ -22141,6 +22238,9 @@ msgstr "풀은 매달 초기화됩니다."
 msgid "The primary repository must be one of the environment's repositories"
 msgstr "기본 저장소는 환경의 저장소 중 하나여야 합니다"
 
+msgid "The project lists no check computers."
+msgstr "프로젝트에 검사용 컴퓨터가 없습니다."
+
 msgid "The project's checkout as it is: files and branch are shared"
 msgstr "프로젝트의 체크아웃을 그대로 사용: 파일과 브랜치가 공유됩니다"
 
@@ -22150,6 +22250,12 @@ msgstr "제공사가 {0}을(를) 반환했습니다."
 
 msgid "The provider refused it."
 msgstr "제공사가 거부했습니다."
+
+msgid "The queue could not be read: {problem}"
+msgstr "대기열을 읽을 수 없습니다: {problem}"
+
+msgid "The queue could not be read: {problem}. This is how it looked at {lastRead}."
+msgstr "대기열을 읽을 수 없습니다: {problem}. {lastRead} 기준 모습입니다."
 
 msgid "The recovery period has ended. Contact support@paradev.com."
 msgstr "복구 기간이 끝났습니다. support@paradev.com로 문의하세요."
@@ -22655,6 +22761,9 @@ msgstr "이 미리보기는 너무 커서 표시할 수 없습니다."
 msgid "This profile is busy right now"
 msgstr "이 프로필은 지금 이용자가 많습니다"
 
+msgid "This project has no check queue. A project names its read command in check-queue.json in its .paradev or .superset folder."
+msgstr "이 프로젝트에는 검사 대기열이 없습니다. 프로젝트는 .paradev 또는 .superset 폴더의 check-queue.json에 읽기 명령을 적습니다."
+
 msgid "This project is no longer available on your devices."
 msgstr "이 프로젝트는 더 이상 내 기기에서 사용할 수 없습니다."
 
@@ -22896,6 +23005,9 @@ msgstr "에이전트 대화를 재개하려면 해당 폴더에서 다음을 실
 
 msgid "To resume another agent conversation, run this in its folder:"
 msgstr "다른 에이전트 대화를 재개하려면 해당 폴더에서 다음을 실행하세요:"
+
+msgid "To show its queue, the project runs these commands from its main checkout, with your own keys. They run every few seconds while this tab is open. When a command changes, you are asked again."
+msgstr "대기열을 보여 주기 위해 프로젝트는 기본 체크아웃에서 내 키로 이 명령을 실행합니다. 이 탭이 열려 있는 동안 몇 초마다 실행됩니다. 명령이 바뀌면 다시 묻습니다."
 
 msgid "Toast (Sonner)"
 msgstr "토스트 (Sonner)"
@@ -23670,6 +23782,9 @@ msgstr "{date} 업데이트"
 
 msgid "Updated {key}"
 msgstr "{key} 업데이트됨"
+
+msgid "updated {updated}"
+msgstr "{updated} 업데이트"
 
 msgid "Updated {updatedRelative}"
 msgstr "{updatedRelative} 업데이트됨"

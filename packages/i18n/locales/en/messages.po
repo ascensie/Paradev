@@ -1316,6 +1316,12 @@ msgstr "{name} finished"
 msgid "{name} group, {count, plural, one {# workspace} other {# workspaces}}"
 msgstr "{name} group, {count, plural, one {# workspace} other {# workspaces}}"
 
+msgid "{name} has not answered since {since}."
+msgstr "{name} has not answered since {since}."
+
+msgid "{name} has only {free} of {total} disk free."
+msgstr "{name} has only {free} of {total} disk free."
+
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceBuiltinRemove"
 msgstr "{name} is built in and cannot be removed"
@@ -1357,6 +1363,9 @@ msgstr "{name} is working"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} isn't installed yet"
+
+msgid "{name} leaves the line. The session that asked for it goes on without it and does not queue it again. This cannot be undone."
+msgstr "{name} leaves the line. The session that asked for it goes on without it and does not queue it again. This cannot be undone."
 
 msgid "{name} passed"
 msgstr "{name} passed"
@@ -2926,6 +2935,9 @@ msgstr "Allow my cloud workspaces to reach this host"
 msgid "Allow remote access to this device via relay"
 msgstr "Allow remote access to this device via relay"
 
+msgid "Allow the check queue commands?"
+msgstr "Allow the check queue commands?"
+
 msgid "Allow this action?"
 msgstr "Allow this action?"
 
@@ -4378,6 +4390,9 @@ msgstr "Can't undo: this turn's snapshots are missing."
 msgid "Cancel"
 msgstr "Cancel"
 
+msgid "Cancel check"
+msgstr "Cancel check"
+
 msgid "Cancel download"
 msgstr "Cancel download"
 
@@ -4399,6 +4414,9 @@ msgstr "Cancel reply"
 msgid "Cancel the automatic resume"
 msgstr "Cancel the automatic resume"
 
+msgid "Cancel this check?"
+msgstr "Cancel this check?"
+
 msgid "Canceled"
 msgstr "Canceled"
 
@@ -4408,6 +4426,9 @@ msgstr "Canceled"
 
 msgid "Canceling..."
 msgstr "Canceling..."
+
+msgid "cancelled"
+msgstr "cancelled"
 
 msgid "Cancelled"
 msgstr "Cancelled"
@@ -4756,6 +4777,10 @@ msgstr "Checkpoint · before tooltip refactor"
 msgid "Checkpoint saved to {name}"
 msgstr "Checkpoint saved to {name}"
 
+msgid "Checks"
+msgstr "Checks"
+
+msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Checks"
 
@@ -5188,6 +5213,9 @@ msgstr "Closed"
 msgctxt "pull request or issue state"
 msgid "Closed"
 msgstr "Closed"
+
+msgid "closed now, opens {range} your time · measured once a minute"
+msgstr "closed now, opens {range} your time · measured once a minute"
 
 msgctxt "Paradev tool"
 msgid "Closed terminal"
@@ -7868,6 +7896,12 @@ msgstr "dev"
 msgid "Dev"
 msgstr "Dev"
 
+msgid "dev is red at {commit}."
+msgstr "dev is red at {commit}."
+
+msgid "dev is red."
+msgstr "dev is red."
+
 msgid "Dev sign in"
 msgstr "Dev sign in"
 
@@ -9969,6 +10003,9 @@ msgstr "Free"
 msgid "Free credits"
 msgstr "Free credits"
 
+msgid "Free disk"
+msgstr "Free disk"
+
 msgid "Free for everyone"
 msgstr "Free for everyone"
 
@@ -11660,6 +11697,9 @@ msgstr "Keep docs fresh"
 msgid "Keep editing"
 msgstr "Keep editing"
 
+msgid "Keep it"
+msgstr "Keep it"
+
 msgid "Keep paused"
 msgstr "Keep paused"
 
@@ -12431,6 +12471,9 @@ msgstr "Location"
 msgid "Location & checkout"
 msgstr "Location & checkout"
 
+msgid "Log"
+msgstr "Log"
+
 msgid "Log levels"
 msgstr "Log levels"
 
@@ -12504,6 +12547,9 @@ msgstr "Looking for installed browsers…"
 
 msgid "Looking for pages"
 msgstr "Looking for pages"
+
+msgid "Looking for the check queue…"
+msgstr "Looking for the check queue…"
 
 msgid "Looking up a workspace"
 msgstr "Looking up a workspace"
@@ -13154,6 +13200,9 @@ msgstr "Move {name} to background"
 msgid "Move cloud work"
 msgstr "Move cloud work"
 
+msgid "Move down"
+msgstr "Move down"
+
 msgid "Move focus between the main tabs and the right sidebar, and open the sidebar if it is closed"
 msgstr "Move focus between the main tabs and the right sidebar, and open the sidebar if it is closed"
 
@@ -13195,6 +13244,12 @@ msgstr "Move to Right Side"
 
 msgid "Move to Tab"
 msgstr "Move to Tab"
+
+msgid "Move to the front"
+msgstr "Move to the front"
+
+msgid "Move up"
+msgstr "Move up"
 
 msgid "Move your agents."
 msgstr "Move your agents."
@@ -13654,6 +13709,9 @@ msgstr "No agents yet"
 
 msgid "No agents yet."
 msgstr "No agents yet."
+
+msgid "No answer since {lastAnswer}. {reason}"
+msgstr "No answer since {lastAnswer}. {reason}"
 
 msgid "No API keys yet."
 msgstr "No API keys yet."
@@ -14471,6 +14529,9 @@ msgstr "Not on this version"
 msgid "Not passed to workspaces"
 msgstr "Not passed to workspaces"
 
+msgid "not reachable"
+msgstr "not reachable"
+
 msgid "not readable"
 msgstr "not readable"
 
@@ -14559,6 +14620,9 @@ msgstr "Nothing needs you right now"
 
 msgid "Nothing published in the last 30 days yet. Your rank appears once usage from this machine syncs, publishing as <0>{handle}</0>."
 msgstr "Nothing published in the last 30 days yet. Your rank appears once usage from this machine syncs, publishing as <0>{handle}</0>."
+
+msgid "Nothing runs or waits here."
+msgstr "Nothing runs or waits here."
 
 msgid "Nothing to connect: it works on its own."
 msgstr "Nothing to connect: it works on its own."
@@ -14799,6 +14863,9 @@ msgstr "Online Now"
 
 msgid "Only {organizationName} admins can invite new people"
 msgstr "Only {organizationName} admins can invite new people"
+
+msgid "only {range} your time"
+msgstr "only {range} your time"
 
 msgid "Only an organization owner can change the plan."
 msgstr "Only an organization owner can change the plan."
@@ -15055,6 +15122,9 @@ msgstr "Open ChatGPT settings"
 
 msgid "Open ChatGPT to sign in"
 msgstr "Open ChatGPT to sign in"
+
+msgid "Open checks"
+msgstr "Open checks"
 
 msgid "Open Claude Code, Codex, OpenCode, and Pi sessions as chats"
 msgstr "Open Claude Code, Codex, OpenCode, and Pi sessions as chats"
@@ -15653,6 +15723,9 @@ msgstr "Out of scope"
 
 msgid "Outcome in, software out. Humans specify intent, constraints, and budget. The factory schedules itself, ships continuously, monitors what it shipped, and rolls itself back. Most changes merge with no human in the loop, and the incident rate does not rise."
 msgstr "Outcome in, software out. Humans specify intent, constraints, and budget. The factory schedules itself, ships continuously, monitors what it shipped, and rolls itself back. Most changes merge with no human in the loop, and the incident rate does not rise."
+
+msgid "outcome unknown"
+msgstr "outcome unknown"
 
 msgid "Outdated"
 msgstr "Outdated"
@@ -17236,6 +17309,9 @@ msgstr "Rate limits"
 msgid "Reach this Mac from anywhere via the Paradev relay, or spin up cloud workspaces. Connect from any client."
 msgstr "Reach this Mac from anywhere via the Paradev relay, or spin up cloud workspaces. Connect from any client."
 
+msgid "reachable"
+msgstr "reachable"
+
 msgid "Reached"
 msgstr "Reached"
 
@@ -17414,6 +17490,9 @@ msgstr "Reading terminal"
 msgid "Reading the page"
 msgstr "Reading the page"
 
+msgid "Reading the queue…"
+msgstr "Reading the queue…"
+
 msgid "Reading usage…"
 msgstr "Reading usage…"
 
@@ -17494,6 +17573,9 @@ msgstr "Recent prompts"
 
 msgid "Recently deleted"
 msgstr "Recently deleted"
+
+msgid "Recently finished"
+msgstr "Recently finished"
 
 msgid "Recently Shipped"
 msgstr "Recently Shipped"
@@ -18745,6 +18827,9 @@ msgstr "Running"
 
 msgid "Running \"{name}\" now"
 msgstr "Running \"{name}\" now"
+
+msgid "running {elapsed}"
+msgstr "running {elapsed}"
 
 msgid "Running agents on this profile lose access."
 msgstr "Running agents on this profile lose access."
@@ -20785,6 +20870,9 @@ msgstr "Start"
 msgid "Start {0} now"
 msgstr "Start {0} now"
 
+msgid "start ~{startClock} · done ~{endClock}"
+msgstr "start ~{startClock} · done ~{endClock}"
+
 msgid "Start a conversation to see messages here"
 msgstr "Start a conversation to see messages here"
 
@@ -21818,6 +21906,15 @@ msgstr "The chat stays as it is. Files edited since this turn, by anyone, are le
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 
+msgid "The check queue of the main checkout cannot be used: {reason}"
+msgstr "The check queue of the main checkout cannot be used: {reason}"
+
+msgid "The check was not cancelled"
+msgstr "The check was not cancelled"
+
+msgid "The check was not moved"
+msgstr "The check was not moved"
+
 msgid "The checks file is not readable."
 msgstr "The checks file is not readable."
 
@@ -22141,6 +22238,9 @@ msgstr "The pool resets every month."
 msgid "The primary repository must be one of the environment's repositories"
 msgstr "The primary repository must be one of the environment's repositories"
 
+msgid "The project lists no check computers."
+msgstr "The project lists no check computers."
+
 msgid "The project's checkout as it is: files and branch are shared"
 msgstr "The project's checkout as it is: files and branch are shared"
 
@@ -22150,6 +22250,12 @@ msgstr "The provider answered {0}."
 
 msgid "The provider refused it."
 msgstr "The provider refused it."
+
+msgid "The queue could not be read: {problem}"
+msgstr "The queue could not be read: {problem}"
+
+msgid "The queue could not be read: {problem}. This is how it looked at {lastRead}."
+msgstr "The queue could not be read: {problem}. This is how it looked at {lastRead}."
 
 msgid "The recovery period has ended. Contact support@paradev.com."
 msgstr "The recovery period has ended. Contact support@paradev.com."
@@ -22655,6 +22761,9 @@ msgstr "This preview is too large to show."
 msgid "This profile is busy right now"
 msgstr "This profile is busy right now"
 
+msgid "This project has no check queue. A project names its read command in check-queue.json in its .paradev or .superset folder."
+msgstr "This project has no check queue. A project names its read command in check-queue.json in its .paradev or .superset folder."
+
 msgid "This project is no longer available on your devices."
 msgstr "This project is no longer available on your devices."
 
@@ -22896,6 +23005,9 @@ msgstr "To resume an agent conversation, run this in its folder:"
 
 msgid "To resume another agent conversation, run this in its folder:"
 msgstr "To resume another agent conversation, run this in its folder:"
+
+msgid "To show its queue, the project runs these commands from its main checkout, with your own keys. They run every few seconds while this tab is open. When a command changes, you are asked again."
+msgstr "To show its queue, the project runs these commands from its main checkout, with your own keys. They run every few seconds while this tab is open. When a command changes, you are asked again."
 
 msgid "Toast (Sonner)"
 msgstr "Toast (Sonner)"
@@ -23670,6 +23782,9 @@ msgstr "Updated {date}"
 
 msgid "Updated {key}"
 msgstr "Updated {key}"
+
+msgid "updated {updated}"
+msgstr "updated {updated}"
 
 msgid "Updated {updatedRelative}"
 msgstr "Updated {updatedRelative}"

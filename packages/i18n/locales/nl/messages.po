@@ -1316,6 +1316,12 @@ msgstr "{name} is klaar"
 msgid "{name} group, {count, plural, one {# workspace} other {# workspaces}}"
 msgstr "Groep {name}, {count, plural, one {# werkruimte} other {# werkruimtes}}"
 
+msgid "{name} has not answered since {since}."
+msgstr "{name} antwoordt niet meer sinds {since}."
+
+msgid "{name} has only {free} of {total} disk free."
+msgstr "{name} heeft nog maar {free} van {total} schijf vrij."
+
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceBuiltinRemove"
 msgstr "{name} is ingebouwd en kan niet worden verwijderd"
@@ -1357,6 +1363,9 @@ msgstr "{name} is aan het werk"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} is nog niet geïnstalleerd"
+
+msgid "{name} leaves the line. The session that asked for it goes on without it and does not queue it again. This cannot be undone."
+msgstr "{name} gaat uit de rij. De sessie die erom vroeg, gaat verder zonder deze controle en zet hem niet opnieuw in de rij. Dit kan niet ongedaan worden."
 
 msgid "{name} passed"
 msgstr "{name} geslaagd"
@@ -2926,6 +2935,9 @@ msgstr "Mijn cloudwerkruimtes toegang geven tot deze host"
 msgid "Allow remote access to this device via relay"
 msgstr "Externe toegang tot dit apparaat via de relay toestaan"
 
+msgid "Allow the check queue commands?"
+msgstr "De commando's van de controlerij toestaan?"
+
 msgid "Allow this action?"
 msgstr "Deze actie toestaan?"
 
@@ -4378,6 +4390,9 @@ msgstr "Ongedaan maken kan niet: de snapshots van deze beurt ontbreken."
 msgid "Cancel"
 msgstr "Annuleren"
 
+msgid "Cancel check"
+msgstr "Controle annuleren"
+
 msgid "Cancel download"
 msgstr "Download annuleren"
 
@@ -4399,6 +4414,9 @@ msgstr "Antwoord annuleren"
 msgid "Cancel the automatic resume"
 msgstr "Automatisch hervatten annuleren"
 
+msgid "Cancel this check?"
+msgstr "Deze controle annuleren?"
+
 msgid "Canceled"
 msgstr "Geannuleerd"
 
@@ -4408,6 +4426,9 @@ msgstr "Geannuleerd"
 
 msgid "Canceling..."
 msgstr "Opzeggen..."
+
+msgid "cancelled"
+msgstr "geannuleerd"
 
 msgid "Cancelled"
 msgstr "Geannuleerd"
@@ -4758,6 +4779,10 @@ msgstr "Checkpoint opgeslagen in {name}"
 
 msgid "Checks"
 msgstr "Checks"
+
+msgctxt "the tab with the check queue"
+msgid "Checks"
+msgstr "Controles"
 
 msgid "Checks completed"
 msgstr "Checks afgerond"
@@ -5188,6 +5213,9 @@ msgstr "Gesloten"
 msgctxt "pull request or issue state"
 msgid "Closed"
 msgstr "Gesloten"
+
+msgid "closed now, opens {range} your time · measured once a minute"
+msgstr "nu gesloten, open {range} jouw tijd · één meting per minuut"
 
 msgctxt "Paradev tool"
 msgid "Closed terminal"
@@ -7868,6 +7896,12 @@ msgstr "dev"
 msgid "Dev"
 msgstr "Dev"
 
+msgid "dev is red at {commit}."
+msgstr "dev is rood op {commit}."
+
+msgid "dev is red."
+msgstr "dev is rood."
+
 msgid "Dev sign in"
 msgstr "Dev-login"
 
@@ -9969,6 +10003,9 @@ msgstr "Free"
 msgid "Free credits"
 msgstr "Gratis tegoed"
 
+msgid "Free disk"
+msgstr "Vrije schijf"
+
 msgid "Free for everyone"
 msgstr "Gratis voor iedereen"
 
@@ -11660,6 +11697,9 @@ msgstr "Docs actueel houden"
 msgid "Keep editing"
 msgstr "Verder bewerken"
 
+msgid "Keep it"
+msgstr "Laten staan"
+
 msgid "Keep paused"
 msgstr "Gepauzeerd laten"
 
@@ -12431,6 +12471,9 @@ msgstr "Locatie"
 msgid "Location & checkout"
 msgstr "Locatie en checkout"
 
+msgid "Log"
+msgstr "Log"
+
 msgid "Log levels"
 msgstr "Logniveaus"
 
@@ -12504,6 +12547,9 @@ msgstr "Zoeken naar geïnstalleerde browsers…"
 
 msgid "Looking for pages"
 msgstr "Pagina's zoeken"
+
+msgid "Looking for the check queue…"
+msgstr "Controlerij zoeken…"
 
 msgid "Looking up a workspace"
 msgstr "Werkruimte zoeken"
@@ -13154,6 +13200,9 @@ msgstr "{name} naar de achtergrond verplaatsen"
 msgid "Move cloud work"
 msgstr "Cloudwerk verhuizen"
 
+msgid "Move down"
+msgstr "Omlaag"
+
 msgid "Move focus between the main tabs and the right sidebar, and open the sidebar if it is closed"
 msgstr "De focus verplaatsen tussen de hoofdtabbladen en de rechterzijbalk, en de zijbalk openen als die gesloten is"
 
@@ -13195,6 +13244,12 @@ msgstr "Naar rechts verplaatsen"
 
 msgid "Move to Tab"
 msgstr "Verplaatsen naar tabblad"
+
+msgid "Move to the front"
+msgstr "Naar voren"
+
+msgid "Move up"
+msgstr "Omhoog"
 
 msgid "Move your agents."
 msgstr "Verhuis je agents."
@@ -13654,6 +13709,9 @@ msgstr "Nog geen agents"
 
 msgid "No agents yet."
 msgstr "Nog geen agents."
+
+msgid "No answer since {lastAnswer}. {reason}"
+msgstr "Geen antwoord sinds {lastAnswer}. {reason}"
 
 msgid "No API keys yet."
 msgstr "Nog geen API-sleutels."
@@ -14471,6 +14529,9 @@ msgstr "Niet in deze versie"
 msgid "Not passed to workspaces"
 msgstr "Niet doorgegeven aan workspaces"
 
+msgid "not reachable"
+msgstr "niet bereikbaar"
+
 msgid "not readable"
 msgstr "niet leesbaar"
 
@@ -14559,6 +14620,9 @@ msgstr "Er wacht nu niets op je"
 
 msgid "Nothing published in the last 30 days yet. Your rank appears once usage from this machine syncs, publishing as <0>{handle}</0>."
 msgstr "Nog niets gepubliceerd in de laatste 30 dagen. Je positie verschijnt zodra het gebruik van deze machine is gesynchroniseerd, gepubliceerd als <0>{handle}</0>."
+
+msgid "Nothing runs or waits here."
+msgstr "Hier loopt en wacht niets."
 
 msgid "Nothing to connect: it works on its own."
 msgstr "Niets te koppelen: hij werkt op zichzelf."
@@ -14799,6 +14863,9 @@ msgstr "Nu online"
 
 msgid "Only {organizationName} admins can invite new people"
 msgstr "Alleen beheerders van {organizationName} kunnen nieuwe personen uitnodigen"
+
+msgid "only {range} your time"
+msgstr "alleen {range} jouw tijd"
 
 msgid "Only an organization owner can change the plan."
 msgstr "Alleen een eigenaar van de organisatie kan het plan wijzigen."
@@ -15055,6 +15122,9 @@ msgstr "ChatGPT-instellingen openen"
 
 msgid "Open ChatGPT to sign in"
 msgstr "ChatGPT openen om in te loggen"
+
+msgid "Open checks"
+msgstr "Open controles"
 
 msgid "Open Claude Code, Codex, OpenCode, and Pi sessions as chats"
 msgstr "Claude Code-, Codex-, OpenCode- en Pi-sessies als chats openen"
@@ -15653,6 +15723,9 @@ msgstr "Buiten scope"
 
 msgid "Outcome in, software out. Humans specify intent, constraints, and budget. The factory schedules itself, ships continuously, monitors what it shipped, and rolls itself back. Most changes merge with no human in the loop, and the incident rate does not rise."
 msgstr "Uitkomst erin, software eruit. Mensen specificeren intentie, randvoorwaarden en budget. De fabriek plant zichzelf, levert continu, monitort wat ze opleverde en rolt zichzelf terug. De meeste wijzigingen mergen zonder mens in de lus, en het aantal incidenten stijgt niet."
+
+msgid "outcome unknown"
+msgstr "uitkomst onbekend"
 
 msgid "Outdated"
 msgstr "Verouderd"
@@ -17236,6 +17309,9 @@ msgstr "Gebruikslimieten"
 msgid "Reach this Mac from anywhere via the Paradev relay, or spin up cloud workspaces. Connect from any client."
 msgstr "Bereik deze Mac van overal via de Paradev-relay, of start cloudwerkruimtes. Verbind vanaf elke client."
 
+msgid "reachable"
+msgstr "bereikbaar"
+
 msgid "Reached"
 msgstr "Bereikt"
 
@@ -17414,6 +17490,9 @@ msgstr "Terminal lezen"
 msgid "Reading the page"
 msgstr "Pagina wordt gelezen"
 
+msgid "Reading the queue…"
+msgstr "De rij lezen…"
+
 msgid "Reading usage…"
 msgstr "Gebruik wordt gelezen…"
 
@@ -17494,6 +17573,9 @@ msgstr "Recente prompts"
 
 msgid "Recently deleted"
 msgstr "Onlangs verwijderd"
+
+msgid "Recently finished"
+msgstr "Laatst afgerond"
 
 msgid "Recently Shipped"
 msgstr "Onlangs uitgebracht"
@@ -18745,6 +18827,9 @@ msgstr "Actief"
 
 msgid "Running \"{name}\" now"
 msgstr "\"{name}\" wordt nu uitgevoerd"
+
+msgid "running {elapsed}"
+msgstr "loopt {elapsed}"
 
 msgid "Running agents on this profile lose access."
 msgstr "Draaiende agents op dit profiel verliezen toegang."
@@ -20785,6 +20870,9 @@ msgstr "Start"
 msgid "Start {0} now"
 msgstr "{0} nu starten"
 
+msgid "start ~{startClock} · done ~{endClock}"
+msgstr "start ~{startClock} · klaar ~{endClock}"
+
 msgid "Start a conversation to see messages here"
 msgstr "Begin een gesprek om hier berichten te zien"
 
@@ -21818,6 +21906,15 @@ msgstr "De chat blijft zoals hij is. Bestanden die sinds deze beurt door wie dan
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "De controle {0} staat al {quietFor} op loopt zonder bericht. Haal de uitkomst op en schrijf de nieuwe stand weg."
 
+msgid "The check queue of the main checkout cannot be used: {reason}"
+msgstr "De controlerij van de hoofdcheckout is niet te gebruiken: {reason}"
+
+msgid "The check was not cancelled"
+msgstr "De controle is niet geannuleerd"
+
+msgid "The check was not moved"
+msgstr "De controle is niet verschoven"
+
 msgid "The checks file is not readable."
 msgstr "Het bestand met controles is niet leesbaar."
 
@@ -22141,6 +22238,9 @@ msgstr "De pool wordt elke maand opnieuw ingesteld."
 msgid "The primary repository must be one of the environment's repositories"
 msgstr "De primaire repository moet een van de repository's van de omgeving zijn"
 
+msgid "The project lists no check computers."
+msgstr "Het project noemt geen controlecomputers."
+
 msgid "The project's checkout as it is: files and branch are shared"
 msgstr "De checkout van het project zoals die is: bestanden en branch worden gedeeld"
 
@@ -22150,6 +22250,12 @@ msgstr "De provider antwoordde {0}."
 
 msgid "The provider refused it."
 msgstr "De provider heeft het geweigerd."
+
+msgid "The queue could not be read: {problem}"
+msgstr "De rij kon niet gelezen worden: {problem}"
+
+msgid "The queue could not be read: {problem}. This is how it looked at {lastRead}."
+msgstr "De rij kon niet gelezen worden: {problem}. Zo zag hij eruit om {lastRead}."
 
 msgid "The recovery period has ended. Contact support@paradev.com."
 msgstr "De herstelperiode is voorbij. Neem contact op via support@paradev.com."
@@ -22655,6 +22761,9 @@ msgstr "Dit voorbeeld is te groot om weer te geven."
 msgid "This profile is busy right now"
 msgstr "Dit profiel is momenteel druk bezet"
 
+msgid "This project has no check queue. A project names its read command in check-queue.json in its .paradev or .superset folder."
+msgstr "Dit project heeft geen controlerij. Een project noemt zijn leescommando in check-queue.json in zijn map .paradev of .superset."
+
 msgid "This project is no longer available on your devices."
 msgstr "Dit project is niet meer beschikbaar op je apparaten."
 
@@ -22896,6 +23005,9 @@ msgstr "Voer dit uit in de map om een agentgesprek te hervatten:"
 
 msgid "To resume another agent conversation, run this in its folder:"
 msgstr "Voer dit uit in de map om een ander agentgesprek te hervatten:"
+
+msgid "To show its queue, the project runs these commands from its main checkout, with your own keys. They run every few seconds while this tab is open. When a command changes, you are asked again."
+msgstr "Om zijn rij te tonen, draait het project deze commando's vanuit zijn hoofdcheckout, met je eigen sleutels. Ze draaien om de paar seconden zolang dit tabblad open is. Verandert een commando, dan vragen we het opnieuw."
 
 msgid "Toast (Sonner)"
 msgstr "Toast (Sonner)"
@@ -23670,6 +23782,9 @@ msgstr "Bijgewerkt {date}"
 
 msgid "Updated {key}"
 msgstr "{key} bijgewerkt"
+
+msgid "updated {updated}"
+msgstr "bijgewerkt {updated}"
 
 msgid "Updated {updatedRelative}"
 msgstr "Bijgewerkt {updatedRelative}"

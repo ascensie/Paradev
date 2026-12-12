@@ -1316,6 +1316,12 @@ msgstr "{name} bitti"
 msgid "{name} group, {count, plural, one {# workspace} other {# workspaces}}"
 msgstr "{name} grubu, {count, plural, one {# çalışma alanı} other {# çalışma alanı}}"
 
+msgid "{name} has not answered since {since}."
+msgstr "{name} {since} saatinden beri yanıt vermiyor."
+
+msgid "{name} has only {free} of {total} disk free."
+msgstr "{name} üzerinde {total} alanın yalnızca {free} kadarı boş."
+
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceBuiltinRemove"
 msgstr "{name} yerleşiktir ve kaldırılamaz"
@@ -1357,6 +1363,9 @@ msgstr "{name} çalışıyor"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} henüz kurulu değil"
+
+msgid "{name} leaves the line. The session that asked for it goes on without it and does not queue it again. This cannot be undone."
+msgstr "{name} sıradan çıkar. Onu isteyen oturum onsuz devam eder ve yeniden sıraya koymaz. Bu geri alınamaz."
 
 msgid "{name} passed"
 msgstr "{name} geçti"
@@ -2926,6 +2935,9 @@ msgstr "Bulut çalışma alanlarımın bu host'a erişmesine izin ver"
 msgid "Allow remote access to this device via relay"
 msgstr "Bu cihaza röle üzerinden uzaktan erişime izin ver"
 
+msgid "Allow the check queue commands?"
+msgstr "Kontrol kuyruğu komutlarına izin verilsin mi?"
+
 msgid "Allow this action?"
 msgstr "Bu işleme izin verilsin mi?"
 
@@ -4378,6 +4390,9 @@ msgstr "Geri alınamıyor: bu turun anlık görüntüleri eksik."
 msgid "Cancel"
 msgstr "İptal"
 
+msgid "Cancel check"
+msgstr "Kontrolü iptal et"
+
 msgid "Cancel download"
 msgstr "İndirmeyi iptal et"
 
@@ -4399,6 +4414,9 @@ msgstr "Yanıtı iptal et"
 msgid "Cancel the automatic resume"
 msgstr "Otomatik devam etmeyi iptal et"
 
+msgid "Cancel this check?"
+msgstr "Bu kontrol iptal edilsin mi?"
+
 msgid "Canceled"
 msgstr "İptal edildi"
 
@@ -4408,6 +4426,9 @@ msgstr "İptal edildi"
 
 msgid "Canceling..."
 msgstr "İptal ediliyor..."
+
+msgid "cancelled"
+msgstr "iptal edildi"
 
 msgid "Cancelled"
 msgstr "İptal edildi"
@@ -4756,6 +4777,10 @@ msgstr "Kontrol noktası · tooltip yeniden düzenlemesinden önce"
 msgid "Checkpoint saved to {name}"
 msgstr "Kontrol noktası {name} ortamına kaydedildi"
 
+msgid "Checks"
+msgstr "Kontroller"
+
+msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Kontroller"
 
@@ -5188,6 +5213,9 @@ msgstr "Kapalı"
 msgctxt "pull request or issue state"
 msgid "Closed"
 msgstr "Kapalı"
+
+msgid "closed now, opens {range} your time · measured once a minute"
+msgstr "şu an kapalı, senin saatinle {range} açık · dakikada bir ölçülür"
 
 msgctxt "Paradev tool"
 msgid "Closed terminal"
@@ -7868,6 +7896,12 @@ msgstr "dev"
 msgid "Dev"
 msgstr "Geliştirme"
 
+msgid "dev is red at {commit}."
+msgstr "dev {commit} üzerinde kırmızı."
+
+msgid "dev is red."
+msgstr "dev kırmızı."
+
 msgid "Dev sign in"
 msgstr "Dev oturum açma"
 
@@ -9969,6 +10003,9 @@ msgstr "Ücretsiz"
 msgid "Free credits"
 msgstr "Ücretsiz krediler"
 
+msgid "Free disk"
+msgstr "Boş disk"
+
 msgid "Free for everyone"
 msgstr "Herkes için ücretsiz"
 
@@ -11660,6 +11697,9 @@ msgstr "Belgeleri güncel tut"
 msgid "Keep editing"
 msgstr "Düzenlemeye devam et"
 
+msgid "Keep it"
+msgstr "Kalsın"
+
 msgid "Keep paused"
 msgstr "Duraklatılmış kalsın"
 
@@ -12431,6 +12471,9 @@ msgstr "Konum"
 msgid "Location & checkout"
 msgstr "Konum ve checkout"
 
+msgid "Log"
+msgstr "Günlük"
+
 msgid "Log levels"
 msgstr "Günlük düzeyleri"
 
@@ -12504,6 +12547,9 @@ msgstr "Kurulu tarayıcılar aranıyor…"
 
 msgid "Looking for pages"
 msgstr "Sayfalar aranıyor"
+
+msgid "Looking for the check queue…"
+msgstr "Kontrol kuyruğu aranıyor…"
 
 msgid "Looking up a workspace"
 msgstr "Çalışma alanı aranıyor"
@@ -13154,6 +13200,9 @@ msgstr "{name} öğesini arka plana taşı"
 msgid "Move cloud work"
 msgstr "Bulut işinizi taşıyın"
 
+msgid "Move down"
+msgstr "Aşağı taşı"
+
 msgid "Move focus between the main tabs and the right sidebar, and open the sidebar if it is closed"
 msgstr "Odağı ana sekmeler ile sağ kenar çubuğu arasında taşı ve kapalıysa kenar çubuğunu aç"
 
@@ -13195,6 +13244,12 @@ msgstr "Sağ tarafa taşı"
 
 msgid "Move to Tab"
 msgstr "Sekmeye taşı"
+
+msgid "Move to the front"
+msgstr "En öne taşı"
+
+msgid "Move up"
+msgstr "Yukarı taşı"
 
 msgid "Move your agents."
 msgstr "Ajanlarınızı taşıyın."
@@ -13654,6 +13709,9 @@ msgstr "Henüz ajan yok"
 
 msgid "No agents yet."
 msgstr "Henüz ajan yok."
+
+msgid "No answer since {lastAnswer}. {reason}"
+msgstr "{lastAnswer} saatinden beri yanıt yok. {reason}"
 
 msgid "No API keys yet."
 msgstr "Henüz API anahtarı yok."
@@ -14471,6 +14529,9 @@ msgstr "Bu sürümde yok"
 msgid "Not passed to workspaces"
 msgstr "Çalışma alanlarına aktarılmaz"
 
+msgid "not reachable"
+msgstr "erişilemiyor"
+
 msgid "not readable"
 msgstr "okunamıyor"
 
@@ -14559,6 +14620,9 @@ msgstr "Şu an seni bekleyen bir şey yok"
 
 msgid "Nothing published in the last 30 days yet. Your rank appears once usage from this machine syncs, publishing as <0>{handle}</0>."
 msgstr "Son 30 günde henüz hiçbir şey yayınlanmadı. Bu makinedeki kullanım eşitlendiğinde sıralamanız görünür; <0>{handle}</0> olarak yayınlanıyor."
+
+msgid "Nothing runs or waits here."
+msgstr "Burada çalışan ya da bekleyen bir şey yok."
 
 msgid "Nothing to connect: it works on its own."
 msgstr "Bağlanacak bir şey yok: kendi başına çalışır."
@@ -14799,6 +14863,9 @@ msgstr "Şu an çevrimiçi"
 
 msgid "Only {organizationName} admins can invite new people"
 msgstr "Yeni kişileri yalnızca {organizationName} yöneticileri davet edebilir"
+
+msgid "only {range} your time"
+msgstr "yalnızca senin saatinle {range}"
 
 msgid "Only an organization owner can change the plan."
 msgstr "Planı yalnızca kuruluş sahibi değiştirebilir."
@@ -15055,6 +15122,9 @@ msgstr "ChatGPT ayarlarını aç"
 
 msgid "Open ChatGPT to sign in"
 msgstr "Oturum açmak için ChatGPT'yi aç"
+
+msgid "Open checks"
+msgstr "Kontrolleri aç"
 
 msgid "Open Claude Code, Codex, OpenCode, and Pi sessions as chats"
 msgstr "Claude Code, Codex, OpenCode ve Pi oturumlarını sohbet olarak aç"
@@ -15653,6 +15723,9 @@ msgstr "Kapsam dışı"
 
 msgid "Outcome in, software out. Humans specify intent, constraints, and budget. The factory schedules itself, ships continuously, monitors what it shipped, and rolls itself back. Most changes merge with no human in the loop, and the incident rate does not rise."
 msgstr "Sonuç girer, yazılım çıkar. İnsanlar niyeti, kısıtları ve bütçeyi belirtir. Fabrika kendini zamanlar, sürekli gönderir, gönderdiğini izler ve kendini geri alır. Değişikliklerin çoğu insan devreye girmeden birleşir ve olay oranı yükselmez."
+
+msgid "outcome unknown"
+msgstr "sonuç bilinmiyor"
 
 msgid "Outdated"
 msgstr "Güncel değil"
@@ -17236,6 +17309,9 @@ msgstr "Kullanım sınırları"
 msgid "Reach this Mac from anywhere via the Paradev relay, or spin up cloud workspaces. Connect from any client."
 msgstr "Paradev rölesi üzerinden bu Mac'e her yerden erişin veya bulut çalışma alanları başlatın. Herhangi bir istemciden bağlanın."
 
+msgid "reachable"
+msgstr "erişilebilir"
+
 msgid "Reached"
 msgstr "Ulaşıldı"
 
@@ -17414,6 +17490,9 @@ msgstr "Terminal okunuyor"
 msgid "Reading the page"
 msgstr "Sayfa okunuyor"
 
+msgid "Reading the queue…"
+msgstr "Kuyruk okunuyor…"
+
 msgid "Reading usage…"
 msgstr "Kullanım okunuyor…"
 
@@ -17494,6 +17573,9 @@ msgstr "Son istemler"
 
 msgid "Recently deleted"
 msgstr "Son silinenler"
+
+msgid "Recently finished"
+msgstr "Son bitenler"
 
 msgid "Recently Shipped"
 msgstr "Yeni yayımlananlar"
@@ -18745,6 +18827,9 @@ msgstr "Çalışıyor"
 
 msgid "Running \"{name}\" now"
 msgstr "\"{name}\" şimdi çalıştırılıyor"
+
+msgid "running {elapsed}"
+msgstr "{elapsed} sürüyor"
 
 msgid "Running agents on this profile lose access."
 msgstr "Bu profildeki çalışan ajanlar erişimini kaybeder."
@@ -20785,6 +20870,9 @@ msgstr "Başlangıç"
 msgid "Start {0} now"
 msgstr "{0} şimdi başlasın"
 
+msgid "start ~{startClock} · done ~{endClock}"
+msgstr "başlangıç ~{startClock} · bitiş ~{endClock}"
+
 msgid "Start a conversation to see messages here"
 msgstr "Mesajları burada görmek için bir konuşma başlatın"
 
@@ -21818,6 +21906,15 @@ msgstr "Sohbet olduğu gibi kalır. Bu turdan sonra herhangi biri tarafından d�
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "{0} denetimi {quietFor} süredir haber vermeden çalışıyor görünüyor. Sonucunu al ve yeni durumu yaz."
 
+msgid "The check queue of the main checkout cannot be used: {reason}"
+msgstr "Ana checkout'un kontrol kuyruğu kullanılamıyor: {reason}"
+
+msgid "The check was not cancelled"
+msgstr "Kontrol iptal edilmedi"
+
+msgid "The check was not moved"
+msgstr "Kontrol taşınmadı"
+
 msgid "The checks file is not readable."
 msgstr "Kontroller dosyası okunamıyor."
 
@@ -22141,6 +22238,9 @@ msgstr "Havuz her ay sıfırlanır."
 msgid "The primary repository must be one of the environment's repositories"
 msgstr "Birincil depo, ortamın depolarından biri olmalıdır"
 
+msgid "The project lists no check computers."
+msgstr "Proje hiçbir kontrol bilgisayarı listelemiyor."
+
 msgid "The project's checkout as it is: files and branch are shared"
 msgstr "Projenin checkout'u olduğu gibi: dosyalar ve dal paylaşılır"
 
@@ -22150,6 +22250,12 @@ msgstr "Sağlayıcı {0} yanıtı verdi."
 
 msgid "The provider refused it."
 msgstr "Sağlayıcı kabul etmedi."
+
+msgid "The queue could not be read: {problem}"
+msgstr "Kuyruk okunamadı: {problem}"
+
+msgid "The queue could not be read: {problem}. This is how it looked at {lastRead}."
+msgstr "Kuyruk okunamadı: {problem}. {lastRead} itibarıyla durumu böyleydi."
 
 msgid "The recovery period has ended. Contact support@paradev.com."
 msgstr "Kurtarma süresi sona erdi. support@paradev.com adresine yazın."
@@ -22655,6 +22761,9 @@ msgstr "Bu önizleme gösterilemeyecek kadar büyük."
 msgid "This profile is busy right now"
 msgstr "Bu profil şu anda yoğun"
 
+msgid "This project has no check queue. A project names its read command in check-queue.json in its .paradev or .superset folder."
+msgstr "Bu projenin kontrol kuyruğu yok. Bir proje okuma komutunu .paradev veya .superset klasöründeki check-queue.json dosyasında belirtir."
+
 msgid "This project is no longer available on your devices."
 msgstr "Bu proje artık cihazlarınızda kullanılamıyor."
 
@@ -22896,6 +23005,9 @@ msgstr "Bir ajan konuşmasını sürdürmek için klasöründe şunu çalıştı
 
 msgid "To resume another agent conversation, run this in its folder:"
 msgstr "Başka bir ajan konuşmasını sürdürmek için klasöründe şunu çalıştırın:"
+
+msgid "To show its queue, the project runs these commands from its main checkout, with your own keys. They run every few seconds while this tab is open. When a command changes, you are asked again."
+msgstr "Kuyruğunu göstermek için proje bu komutları ana checkout'undan, senin anahtarlarınla çalıştırır. Bu sekme açıkken birkaç saniyede bir çalışırlar. Bir komut değişirse yeniden sorulur."
 
 msgid "Toast (Sonner)"
 msgstr "Bildirim (Sonner)"
@@ -23670,6 +23782,9 @@ msgstr "Güncelleme: {date}"
 
 msgid "Updated {key}"
 msgstr "{key} güncellendi"
+
+msgid "updated {updated}"
+msgstr "{updated} güncellendi"
 
 msgid "Updated {updatedRelative}"
 msgstr "Güncelleme {updatedRelative}"

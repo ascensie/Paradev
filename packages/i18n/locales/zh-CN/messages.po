@@ -1316,6 +1316,12 @@ msgstr "{name} 已完成"
 msgid "{name} group, {count, plural, one {# workspace} other {# workspaces}}"
 msgstr "{name} 分组，{count, plural, other {# 个工作区}}"
 
+msgid "{name} has not answered since {since}."
+msgstr "{name} 自 {since} 起没有响应。"
+
+msgid "{name} has only {free} of {total} disk free."
+msgstr "{name} 仅剩 {free} 可用（共 {total}）。"
+
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceBuiltinRemove"
 msgstr "{name} 是内置的，无法移除"
@@ -1357,6 +1363,9 @@ msgstr "{name} 正在工作"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} 尚未安装"
+
+msgid "{name} leaves the line. The session that asked for it goes on without it and does not queue it again. This cannot be undone."
+msgstr "{name} 将离开队列。请求它的会话会在没有它的情况下继续，且不会再次排队。此操作无法撤销。"
 
 msgid "{name} passed"
 msgstr "{name} 已通过"
@@ -2926,6 +2935,9 @@ msgstr "允许我的云端工作区访问此主机"
 msgid "Allow remote access to this device via relay"
 msgstr "允许通过中继远程访问本设备"
 
+msgid "Allow the check queue commands?"
+msgstr "允许检查队列的命令吗？"
+
 msgid "Allow this action?"
 msgstr "允许此操作？"
 
@@ -4378,6 +4390,9 @@ msgstr "无法撤销：本轮的快照缺失。"
 msgid "Cancel"
 msgstr "取消"
 
+msgid "Cancel check"
+msgstr "取消检查"
+
 msgid "Cancel download"
 msgstr "取消下载"
 
@@ -4399,6 +4414,9 @@ msgstr "取消回复"
 msgid "Cancel the automatic resume"
 msgstr "取消自动继续"
 
+msgid "Cancel this check?"
+msgstr "取消此检查？"
+
 msgid "Canceled"
 msgstr "已取消"
 
@@ -4408,6 +4426,9 @@ msgstr "已取消"
 
 msgid "Canceling..."
 msgstr "正在取消..."
+
+msgid "cancelled"
+msgstr "已取消"
 
 msgid "Cancelled"
 msgstr "已取消"
@@ -4756,6 +4777,10 @@ msgstr "检查点 · tooltip重构之前"
 msgid "Checkpoint saved to {name}"
 msgstr "已将检查点保存到 {name}"
 
+msgid "Checks"
+msgstr "检查"
+
+msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "检查"
 
@@ -5188,6 +5213,9 @@ msgstr "已关闭"
 msgctxt "pull request or issue state"
 msgid "Closed"
 msgstr "已关闭"
+
+msgid "closed now, opens {range} your time · measured once a minute"
+msgstr "当前关闭，你的时间 {range} 开放 · 每分钟测量一次"
 
 msgctxt "Paradev tool"
 msgid "Closed terminal"
@@ -7868,6 +7896,12 @@ msgstr "dev"
 msgid "Dev"
 msgstr "开发"
 
+msgid "dev is red at {commit}."
+msgstr "dev 在 {commit} 处为红色。"
+
+msgid "dev is red."
+msgstr "dev 为红色。"
+
 msgid "Dev sign in"
 msgstr "开发登录"
 
@@ -9969,6 +10003,9 @@ msgstr "免费版"
 msgid "Free credits"
 msgstr "免费额度"
 
+msgid "Free disk"
+msgstr "可用磁盘"
+
 msgid "Free for everyone"
 msgstr "对所有人免费"
 
@@ -11660,6 +11697,9 @@ msgstr "让文档保持最新"
 msgid "Keep editing"
 msgstr "继续编辑"
 
+msgid "Keep it"
+msgstr "保留"
+
 msgid "Keep paused"
 msgstr "保持暂停"
 
@@ -12431,6 +12471,9 @@ msgstr "位置"
 msgid "Location & checkout"
 msgstr "位置与检出"
 
+msgid "Log"
+msgstr "日志"
+
 msgid "Log levels"
 msgstr "日志级别"
 
@@ -12504,6 +12547,9 @@ msgstr "正在查找已安装的浏览器…"
 
 msgid "Looking for pages"
 msgstr "正在查找页面"
+
+msgid "Looking for the check queue…"
+msgstr "正在查找检查队列…"
 
 msgid "Looking up a workspace"
 msgstr "正在查找工作区"
@@ -13154,6 +13200,9 @@ msgstr "将 {name} 移到后台"
 msgid "Move cloud work"
 msgstr "迁移云端工作"
 
+msgid "Move down"
+msgstr "下移"
+
 msgid "Move focus between the main tabs and the right sidebar, and open the sidebar if it is closed"
 msgstr "在主标签页和右侧边栏之间移动焦点，如果侧边栏已关闭则将其打开"
 
@@ -13195,6 +13244,12 @@ msgstr "移到右侧"
 
 msgid "Move to Tab"
 msgstr "移动到标签页"
+
+msgid "Move to the front"
+msgstr "移到最前"
+
+msgid "Move up"
+msgstr "上移"
 
 msgid "Move your agents."
 msgstr "迁移你的智能体。"
@@ -13654,6 +13709,9 @@ msgstr "暂无智能体"
 
 msgid "No agents yet."
 msgstr "暂无智能体。"
+
+msgid "No answer since {lastAnswer}. {reason}"
+msgstr "自 {lastAnswer} 起无响应。{reason}"
 
 msgid "No API keys yet."
 msgstr "暂无API密钥。"
@@ -14471,6 +14529,9 @@ msgstr "不在此版本中"
 msgid "Not passed to workspaces"
 msgstr "不会传给工作区"
 
+msgid "not reachable"
+msgstr "无法连接"
+
 msgid "not readable"
 msgstr "无法读取"
 
@@ -14559,6 +14620,9 @@ msgstr "目前没有需要你处理的内容"
 
 msgid "Nothing published in the last 30 days yet. Your rank appears once usage from this machine syncs, publishing as <0>{handle}</0>."
 msgstr "最近30天还没有已公开的数据。待本机用量同步后，你的排名就会显示，将以<0>{handle}</0>身份公开。"
+
+msgid "Nothing runs or waits here."
+msgstr "这里没有正在运行或等待的项。"
 
 msgid "Nothing to connect: it works on its own."
 msgstr "无需连接任何内容：它可以独立工作。"
@@ -14799,6 +14863,9 @@ msgstr "当前在线"
 
 msgid "Only {organizationName} admins can invite new people"
 msgstr "只有 {organizationName} 的管理员可以邀请新成员"
+
+msgid "only {range} your time"
+msgstr "仅限你的时间 {range}"
 
 msgid "Only an organization owner can change the plan."
 msgstr "只有组织所有者才能更改方案。"
@@ -15055,6 +15122,9 @@ msgstr "打开 ChatGPT 设置"
 
 msgid "Open ChatGPT to sign in"
 msgstr "打开 ChatGPT 登录"
+
+msgid "Open checks"
+msgstr "打开检查"
 
 msgid "Open Claude Code, Codex, OpenCode, and Pi sessions as chats"
 msgstr "以聊天形式打开 Claude Code、Codex、OpenCode 和 Pi 会话"
@@ -15653,6 +15723,9 @@ msgstr "超出范围"
 
 msgid "Outcome in, software out. Humans specify intent, constraints, and budget. The factory schedules itself, ships continuously, monitors what it shipped, and rolls itself back. Most changes merge with no human in the loop, and the incident rate does not rise."
 msgstr "输入结果，输出软件。人类只指定意图、约束和预算。工厂自行排产、持续交付、监控上线内容，并自行回滚。大多数变更在无人参与的情况下合并，故障率不升。"
+
+msgid "outcome unknown"
+msgstr "结果未知"
 
 msgid "Outdated"
 msgstr "已过时"
@@ -17236,6 +17309,9 @@ msgstr "用量限制"
 msgid "Reach this Mac from anywhere via the Paradev relay, or spin up cloud workspaces. Connect from any client."
 msgstr "通过Paradev中继从任何地方连接这台Mac，或启动云工作区。可以从任何客户端连接。"
 
+msgid "reachable"
+msgstr "可连接"
+
 msgid "Reached"
 msgstr "已达到"
 
@@ -17414,6 +17490,9 @@ msgstr "正在读取终端"
 msgid "Reading the page"
 msgstr "正在读取页面"
 
+msgid "Reading the queue…"
+msgstr "正在读取队列…"
+
 msgid "Reading usage…"
 msgstr "正在读取用量…"
 
@@ -17494,6 +17573,9 @@ msgstr "最近的提示词"
 
 msgid "Recently deleted"
 msgstr "最近删除"
+
+msgid "Recently finished"
+msgstr "最近完成"
 
 msgid "Recently Shipped"
 msgstr "近期已发布"
@@ -18745,6 +18827,9 @@ msgstr "运行中"
 
 msgid "Running \"{name}\" now"
 msgstr "正在立即运行“{name}”"
+
+msgid "running {elapsed}"
+msgstr "已运行 {elapsed}"
 
 msgid "Running agents on this profile lose access."
 msgstr "使用此配置文件运行中的智能体将失去访问权限。"
@@ -20785,6 +20870,9 @@ msgstr "开始日期"
 msgid "Start {0} now"
 msgstr "立即启动 {0}"
 
+msgid "start ~{startClock} · done ~{endClock}"
+msgstr "开始 ~{startClock} · 完成 ~{endClock}"
+
 msgid "Start a conversation to see messages here"
 msgstr "开始一段对话，消息会显示在这里"
 
@@ -21818,6 +21906,15 @@ msgstr "聊天保持不变。自本轮以来被任何人编辑过的文件将保
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "检查 {0} 已显示运行中 {quietFor} 且无消息。请获取结果并写入新状态。"
 
+msgid "The check queue of the main checkout cannot be used: {reason}"
+msgstr "主检出的检查队列无法使用：{reason}"
+
+msgid "The check was not cancelled"
+msgstr "检查未取消"
+
+msgid "The check was not moved"
+msgstr "检查未移动"
+
 msgid "The checks file is not readable."
 msgstr "无法读取检查文件。"
 
@@ -22141,6 +22238,9 @@ msgstr "额度池每月重置。"
 msgid "The primary repository must be one of the environment's repositories"
 msgstr "主仓库必须是该环境的仓库之一"
 
+msgid "The project lists no check computers."
+msgstr "项目未列出检查用计算机。"
+
 msgid "The project's checkout as it is: files and branch are shared"
 msgstr "按原样使用项目的检出: 文件和分支是共享的"
 
@@ -22150,6 +22250,12 @@ msgstr "提供商返回了{0}。"
 
 msgid "The provider refused it."
 msgstr "提供商拒绝了它。"
+
+msgid "The queue could not be read: {problem}"
+msgstr "无法读取队列：{problem}"
+
+msgid "The queue could not be read: {problem}. This is how it looked at {lastRead}."
+msgstr "无法读取队列：{problem}。以下是 {lastRead} 时的状态。"
 
 msgid "The recovery period has ended. Contact support@paradev.com."
 msgstr "恢复期已结束。请联系support@paradev.com。"
@@ -22655,6 +22761,9 @@ msgstr "此预览过大，无法显示。"
 msgid "This profile is busy right now"
 msgstr "此个人主页当前繁忙"
 
+msgid "This project has no check queue. A project names its read command in check-queue.json in its .paradev or .superset folder."
+msgstr "此项目没有检查队列。项目在 .paradev 或 .superset 文件夹的 check-queue.json 中写明读取命令。"
+
 msgid "This project is no longer available on your devices."
 msgstr "这个项目在你的设备上已不可用。"
 
@@ -22896,6 +23005,9 @@ msgstr "要恢复与智能体的对话，请在其文件夹中运行："
 
 msgid "To resume another agent conversation, run this in its folder:"
 msgstr "要恢复其他与智能体的对话，请在其文件夹中运行："
+
+msgid "To show its queue, the project runs these commands from its main checkout, with your own keys. They run every few seconds while this tab is open. When a command changes, you are asked again."
+msgstr "为显示队列，项目会用你自己的密钥从主检出运行这些命令。此标签页打开时，它们每隔几秒运行一次。命令变化时会再次询问你。"
 
 msgid "Toast (Sonner)"
 msgstr "Toast（Sonner）"
@@ -23670,6 +23782,9 @@ msgstr "更新于{date}"
 
 msgid "Updated {key}"
 msgstr "已更新 {key}"
+
+msgid "updated {updated}"
+msgstr "{updated}更新"
 
 msgid "Updated {updatedRelative}"
 msgstr "更新于{updatedRelative}"

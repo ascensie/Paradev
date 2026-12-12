@@ -1316,6 +1316,12 @@ msgstr "{name} skončil"
 msgid "{name} group, {count, plural, one {# workspace} other {# workspaces}}"
 msgstr "Skupina {name}, {count, plural, one {# pracovní prostor} few {# pracovní prostory} many {# pracovního prostoru} other {# pracovních prostorů}}"
 
+msgid "{name} has not answered since {since}."
+msgstr "{name} neodpovídá od {since}."
+
+msgid "{name} has only {free} of {total} disk free."
+msgstr "{name} má volných jen {free} z {total}."
+
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceBuiltinRemove"
 msgstr "{name} je vestavěný a nelze jej odebrat"
@@ -1357,6 +1363,9 @@ msgstr "{name} pracuje"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} zatím není nainstalovaný"
+
+msgid "{name} leaves the line. The session that asked for it goes on without it and does not queue it again. This cannot be undone."
+msgstr "{name} opustí frontu. Relace, která o ni požádala, pokračuje bez ní a znovu ji nezařadí. Nelze vrátit zpět."
 
 msgid "{name} passed"
 msgstr "{name} prošlo"
@@ -2926,6 +2935,9 @@ msgstr "Povolit mým cloudovým pracovním prostorům přístup k tomuto hostu"
 msgid "Allow remote access to this device via relay"
 msgstr "Povolit vzdálený přístup k tomuto zařízení přes relay"
 
+msgid "Allow the check queue commands?"
+msgstr "Povolit příkazy fronty kontrol?"
+
 msgid "Allow this action?"
 msgstr "Povolit tuto akci?"
 
@@ -4378,6 +4390,9 @@ msgstr "Nelze vrátit: chybí snímky tohoto tahu."
 msgid "Cancel"
 msgstr "Zrušit"
 
+msgid "Cancel check"
+msgstr "Zrušit kontrolu"
+
 msgid "Cancel download"
 msgstr "Zrušit stahování"
 
@@ -4399,6 +4414,9 @@ msgstr "Zrušit odpověď"
 msgid "Cancel the automatic resume"
 msgstr "Zrušit automatické pokračování"
 
+msgid "Cancel this check?"
+msgstr "Zrušit tuto kontrolu?"
+
 msgid "Canceled"
 msgstr "Zrušeno"
 
@@ -4408,6 +4426,9 @@ msgstr "Zrušeno"
 
 msgid "Canceling..."
 msgstr "Ruším..."
+
+msgid "cancelled"
+msgstr "zrušeno"
 
 msgid "Cancelled"
 msgstr "Zrušeno"
@@ -4756,6 +4777,10 @@ msgstr "Kontrolní bod · před refaktorem tooltipů"
 msgid "Checkpoint saved to {name}"
 msgstr "Checkpoint uložen do {name}"
 
+msgid "Checks"
+msgstr "Kontroly"
+
+msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Kontroly"
 
@@ -5188,6 +5213,9 @@ msgstr "Uzavřený"
 msgctxt "pull request or issue state"
 msgid "Closed"
 msgstr "Uzavřeno"
+
+msgid "closed now, opens {range} your time · measured once a minute"
+msgstr "teď zavřeno, otevřeno {range} vašeho času · měří se jednou za minutu"
 
 msgctxt "Paradev tool"
 msgid "Closed terminal"
@@ -7868,6 +7896,12 @@ msgstr "dev"
 msgid "Dev"
 msgstr "Vývoj"
 
+msgid "dev is red at {commit}."
+msgstr "dev je červený na {commit}."
+
+msgid "dev is red."
+msgstr "dev je červený."
+
 msgid "Dev sign in"
 msgstr "Vývojářské přihlášení"
 
@@ -9969,6 +10003,9 @@ msgstr "Free"
 msgid "Free credits"
 msgstr "Kredity zdarma"
 
+msgid "Free disk"
+msgstr "Volný disk"
+
 msgid "Free for everyone"
 msgstr "Zdarma pro všechny"
 
@@ -11660,6 +11697,9 @@ msgstr "Udržovat dokumentaci aktuální"
 msgid "Keep editing"
 msgstr "Pokračovat v úpravách"
 
+msgid "Keep it"
+msgstr "Ponechat"
+
 msgid "Keep paused"
 msgstr "Ponechat pozastavené"
 
@@ -12431,6 +12471,9 @@ msgstr "Umístění"
 msgid "Location & checkout"
 msgstr "Umístění a checkout"
 
+msgid "Log"
+msgstr "Log"
+
 msgid "Log levels"
 msgstr "Úrovně protokolu"
 
@@ -12504,6 +12547,9 @@ msgstr "Hledám nainstalované prohlížeče…"
 
 msgid "Looking for pages"
 msgstr "Hledám stránky"
+
+msgid "Looking for the check queue…"
+msgstr "Hledám frontu kontrol…"
 
 msgid "Looking up a workspace"
 msgstr "Hledám pracovní prostor"
@@ -13154,6 +13200,9 @@ msgstr "Přesunout {name} na pozadí"
 msgid "Move cloud work"
 msgstr "Přesuňte práci z cloudu"
 
+msgid "Move down"
+msgstr "Posunout dolů"
+
 msgid "Move focus between the main tabs and the right sidebar, and open the sidebar if it is closed"
 msgstr "Přesunout fokus mezi hlavními kartami a pravým postranním panelem a otevřít panel, pokud je zavřený"
 
@@ -13195,6 +13244,12 @@ msgstr "Přesunout doprava"
 
 msgid "Move to Tab"
 msgstr "Přesunout na kartu"
+
+msgid "Move to the front"
+msgstr "Přesunout na začátek"
+
+msgid "Move up"
+msgstr "Posunout nahoru"
 
 msgid "Move your agents."
 msgstr "Přesuňte své agenty."
@@ -13654,6 +13709,9 @@ msgstr "Zatím žádní agenti"
 
 msgid "No agents yet."
 msgstr "Zatím žádní agenti."
+
+msgid "No answer since {lastAnswer}. {reason}"
+msgstr "Bez odpovědi od {lastAnswer}. {reason}"
 
 msgid "No API keys yet."
 msgstr "Zatím žádné API klíče."
@@ -14471,6 +14529,9 @@ msgstr "Není v této verzi"
 msgid "Not passed to workspaces"
 msgstr "Nepředává se do workspaců"
 
+msgid "not reachable"
+msgstr "nedostupný"
+
 msgid "not readable"
 msgstr "nelze přečíst"
 
@@ -14559,6 +14620,9 @@ msgstr "Teď na vás nic nečeká"
 
 msgid "Nothing published in the last 30 days yet. Your rank appears once usage from this machine syncs, publishing as <0>{handle}</0>."
 msgstr "Za posledních 30 dní zatím nebylo nic publikováno. Vaše pozice se objeví, jakmile se synchronizuje využití z tohoto počítače; publikujete jako <0>{handle}</0>."
+
+msgid "Nothing runs or waits here."
+msgstr "Nic tu neběží ani nečeká."
 
 msgid "Nothing to connect: it works on its own."
 msgstr "Není co připojovat: funguje sám."
@@ -14799,6 +14863,9 @@ msgstr "Právě online"
 
 msgid "Only {organizationName} admins can invite new people"
 msgstr "Nové lidi mohou zvát jen správci {organizationName}"
+
+msgid "only {range} your time"
+msgstr "jen {range} vašeho času"
 
 msgid "Only an organization owner can change the plan."
 msgstr "Tarif může změnit jen vlastník organizace."
@@ -15055,6 +15122,9 @@ msgstr "Otevřít nastavení ChatGPT"
 
 msgid "Open ChatGPT to sign in"
 msgstr "Otevřít ChatGPT a přihlásit se"
+
+msgid "Open checks"
+msgstr "Otevřít kontroly"
 
 msgid "Open Claude Code, Codex, OpenCode, and Pi sessions as chats"
 msgstr "Otevírat relace Claude Code, Codex, OpenCode a Pi jako chaty"
@@ -15653,6 +15723,9 @@ msgstr "Mimo rozsah"
 
 msgid "Outcome in, software out. Humans specify intent, constraints, and budget. The factory schedules itself, ships continuously, monitors what it shipped, and rolls itself back. Most changes merge with no human in the loop, and the incident rate does not rise."
 msgstr "Dovnitř výsledek, ven software. Lidé zadají záměr, omezení a rozpočet. Továrna se sama plánuje, průběžně dodává, sleduje, co dodala, a sama se vrací zpět. Většina změn se sloučí bez člověka ve smyčce a počet incidentů neroste."
+
+msgid "outcome unknown"
+msgstr "výsledek neznámý"
 
 msgid "Outdated"
 msgstr "Zastaralé"
@@ -17236,6 +17309,9 @@ msgstr "Limity využití"
 msgid "Reach this Mac from anywhere via the Paradev relay, or spin up cloud workspaces. Connect from any client."
 msgstr "Dosáhněte na tento Mac odkudkoli přes Paradev relay nebo spusťte cloudové pracovní prostory. Připojte se z libovolného klienta."
 
+msgid "reachable"
+msgstr "dostupný"
+
 msgid "Reached"
 msgstr "Dosaženo"
 
@@ -17414,6 +17490,9 @@ msgstr "Čtu terminál"
 msgid "Reading the page"
 msgstr "Čte se stránka"
 
+msgid "Reading the queue…"
+msgstr "Čtu frontu…"
+
 msgid "Reading usage…"
 msgstr "Načítání využití…"
 
@@ -17494,6 +17573,9 @@ msgstr "Nedávné prompty"
 
 msgid "Recently deleted"
 msgstr "Nedávno smazané"
+
+msgid "Recently finished"
+msgstr "Nedávno dokončené"
 
 msgid "Recently Shipped"
 msgstr "Nedávno vydáno"
@@ -18745,6 +18827,9 @@ msgstr "Běží"
 
 msgid "Running \"{name}\" now"
 msgstr "Spouštím „{name}“"
+
+msgid "running {elapsed}"
+msgstr "běží {elapsed}"
 
 msgid "Running agents on this profile lose access."
 msgstr "Běžící agenti na tomto profilu ztratí přístup."
@@ -20785,6 +20870,9 @@ msgstr "Začátek"
 msgid "Start {0} now"
 msgstr "Spustit {0} hned"
 
+msgid "start ~{startClock} · done ~{endClock}"
+msgstr "start ~{startClock} · hotovo ~{endClock}"
+
 msgid "Start a conversation to see messages here"
 msgstr "Začněte konverzaci a zprávy se objeví tady"
 
@@ -21818,6 +21906,15 @@ msgstr "Chat zůstane, jak je. Soubory, které kdokoli upravil od tohoto tahu, z
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "Kontrola {0} už {quietFor} hlásí, že běží, ale bez zprávy. Zjisti její výsledek a zapiš nový stav."
 
+msgid "The check queue of the main checkout cannot be used: {reason}"
+msgstr "Frontu kontrol hlavního checkoutu nelze použít: {reason}"
+
+msgid "The check was not cancelled"
+msgstr "Kontrola nebyla zrušena"
+
+msgid "The check was not moved"
+msgstr "Kontrola nebyla přesunuta"
+
 msgid "The checks file is not readable."
 msgstr "Soubor s kontrolami nelze přečíst."
 
@@ -22141,6 +22238,9 @@ msgstr "Fond se každý měsíc obnoví."
 msgid "The primary repository must be one of the environment's repositories"
 msgstr "Primární repozitář musí být jedním z repozitářů prostředí"
 
+msgid "The project lists no check computers."
+msgstr "Projekt neuvádí žádné počítače pro kontroly."
+
 msgid "The project's checkout as it is: files and branch are shared"
 msgstr "Checkout projektu tak, jak je: soubory a větev jsou sdílené"
 
@@ -22150,6 +22250,12 @@ msgstr "Poskytovatel odpověděl {0}."
 
 msgid "The provider refused it."
 msgstr "Poskytovatel jej odmítl."
+
+msgid "The queue could not be read: {problem}"
+msgstr "Frontu nelze přečíst: {problem}"
+
+msgid "The queue could not be read: {problem}. This is how it looked at {lastRead}."
+msgstr "Frontu nelze přečíst: {problem}. Takto vypadala v {lastRead}."
 
 msgid "The recovery period has ended. Contact support@paradev.com."
 msgstr "Lhůta pro obnovení skončila. Napište na support@paradev.com."
@@ -22655,6 +22761,9 @@ msgstr "Tento náhled je příliš velký na zobrazení."
 msgid "This profile is busy right now"
 msgstr "Tento profil je právě přetížený"
 
+msgid "This project has no check queue. A project names its read command in check-queue.json in its .paradev or .superset folder."
+msgstr "Tento projekt nemá frontu kontrol. Projekt uvádí svůj čtecí příkaz v check-queue.json ve složce .paradev nebo .superset."
+
 msgid "This project is no longer available on your devices."
 msgstr "Tento projekt už na vašich zařízeních není dostupný."
 
@@ -22896,6 +23005,9 @@ msgstr "Chcete-li obnovit konverzaci s agentem, spusťte toto v její složce:"
 
 msgid "To resume another agent conversation, run this in its folder:"
 msgstr "Chcete-li obnovit jinou konverzaci s agentem, spusťte toto v její složce:"
+
+msgid "To show its queue, the project runs these commands from its main checkout, with your own keys. They run every few seconds while this tab is open. When a command changes, you are asked again."
+msgstr "Aby ukázal svou frontu, projekt spouští tyto příkazy ze svého hlavního checkoutu s vašimi vlastními klíči. Běží každých pár sekund, dokud je tato karta otevřená. Když se příkaz změní, zeptáme se znovu."
 
 msgid "Toast (Sonner)"
 msgstr "Toast (Sonner)"
@@ -23670,6 +23782,9 @@ msgstr "Aktualizováno {date}"
 
 msgid "Updated {key}"
 msgstr "{key} aktualizováno"
+
+msgid "updated {updated}"
+msgstr "aktualizováno {updated}"
 
 msgid "Updated {updatedRelative}"
 msgstr "Aktualizováno {updatedRelative}"

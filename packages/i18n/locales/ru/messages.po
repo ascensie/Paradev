@@ -1316,6 +1316,12 @@ msgstr "{name} завершил работу"
 msgid "{name} group, {count, plural, one {# workspace} other {# workspaces}}"
 msgstr "Группа {name}, {count, plural, one {# рабочая область} few {# рабочие области} many {# рабочих областей} other {# рабочей области}}"
 
+msgid "{name} has not answered since {since}."
+msgstr "{name} не отвечает с {since}."
+
+msgid "{name} has only {free} of {total} disk free."
+msgstr "У {name} свободно только {free} из {total}."
+
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceBuiltinRemove"
 msgstr "{name} встроен и не может быть удалён"
@@ -1357,6 +1363,9 @@ msgstr "{name} работает"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} ещё не установлен"
+
+msgid "{name} leaves the line. The session that asked for it goes on without it and does not queue it again. This cannot be undone."
+msgstr "{name} покидает очередь. Сессия, которая её запросила, продолжит без неё и не поставит её снова. Это нельзя отменить."
 
 msgid "{name} passed"
 msgstr "{name} пройден"
@@ -2926,6 +2935,9 @@ msgstr "Разрешить моим облачным рабочим област
 msgid "Allow remote access to this device via relay"
 msgstr "Разрешить удалённый доступ к этому устройству через реле"
 
+msgid "Allow the check queue commands?"
+msgstr "Разрешить команды очереди проверок?"
+
 msgid "Allow this action?"
 msgstr "Разрешить это действие?"
 
@@ -4378,6 +4390,9 @@ msgstr "Нельзя отменить: снимки этого хода отсу
 msgid "Cancel"
 msgstr "Отмена"
 
+msgid "Cancel check"
+msgstr "Отменить проверку"
+
 msgid "Cancel download"
 msgstr "Отменить загрузку"
 
@@ -4399,6 +4414,9 @@ msgstr "Отменить ответ"
 msgid "Cancel the automatic resume"
 msgstr "Отменить автоматическое продолжение"
 
+msgid "Cancel this check?"
+msgstr "Отменить эту проверку?"
+
 msgid "Canceled"
 msgstr "Отменена"
 
@@ -4408,6 +4426,9 @@ msgstr "Отменён"
 
 msgid "Canceling..."
 msgstr "Отмена..."
+
+msgid "cancelled"
+msgstr "отменено"
 
 msgid "Cancelled"
 msgstr "Отменено"
@@ -4756,6 +4777,10 @@ msgstr "Контрольная точка · до рефакторинга toolt
 msgid "Checkpoint saved to {name}"
 msgstr "Контрольная точка сохранена в {name}"
 
+msgid "Checks"
+msgstr "Проверки"
+
+msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Проверки"
 
@@ -5188,6 +5213,9 @@ msgstr "Закрыт"
 msgctxt "pull request or issue state"
 msgid "Closed"
 msgstr "Закрыто"
+
+msgid "closed now, opens {range} your time · measured once a minute"
+msgstr "сейчас закрыт, открыт {range} по вашему времени · замер раз в минуту"
 
 msgctxt "Paradev tool"
 msgid "Closed terminal"
@@ -7868,6 +7896,12 @@ msgstr "dev"
 msgid "Dev"
 msgstr "Dev"
 
+msgid "dev is red at {commit}."
+msgstr "dev красный на {commit}."
+
+msgid "dev is red."
+msgstr "dev красный."
+
 msgid "Dev sign in"
 msgstr "Dev-вход"
 
@@ -9969,6 +10003,9 @@ msgstr "Бесплатно"
 msgid "Free credits"
 msgstr "Бесплатные кредиты"
 
+msgid "Free disk"
+msgstr "Свободно на диске"
+
 msgid "Free for everyone"
 msgstr "Бесплатно для всех"
 
@@ -11660,6 +11697,9 @@ msgstr "Держать документацию актуальной"
 msgid "Keep editing"
 msgstr "Продолжить редактирование"
 
+msgid "Keep it"
+msgstr "Оставить"
+
 msgid "Keep paused"
 msgstr "Оставить на паузе"
 
@@ -12431,6 +12471,9 @@ msgstr "Расположение"
 msgid "Location & checkout"
 msgstr "Расположение и выгрузка"
 
+msgid "Log"
+msgstr "Лог"
+
 msgid "Log levels"
 msgstr "Уровни логов"
 
@@ -12504,6 +12547,9 @@ msgstr "Поиск установленных браузеров…"
 
 msgid "Looking for pages"
 msgstr "Ищу страницы"
+
+msgid "Looking for the check queue…"
+msgstr "Ищем очередь проверок…"
 
 msgid "Looking up a workspace"
 msgstr "Ищу рабочую область"
@@ -13154,6 +13200,9 @@ msgstr "Перевести {name} в фон"
 msgid "Move cloud work"
 msgstr "Перенесите работу из облака"
 
+msgid "Move down"
+msgstr "Ниже"
+
 msgid "Move focus between the main tabs and the right sidebar, and open the sidebar if it is closed"
 msgstr "Перемещать фокус между основными вкладками и правой боковой панелью и открывать панель, если она закрыта"
 
@@ -13195,6 +13244,12 @@ msgstr "Переместить вправо"
 
 msgid "Move to Tab"
 msgstr "Переместить во вкладку"
+
+msgid "Move to the front"
+msgstr "В начало"
+
+msgid "Move up"
+msgstr "Выше"
 
 msgid "Move your agents."
 msgstr "Перенесите агентов."
@@ -13654,6 +13709,9 @@ msgstr "Агентов пока нет"
 
 msgid "No agents yet."
 msgstr "Агентов пока нет."
+
+msgid "No answer since {lastAnswer}. {reason}"
+msgstr "Нет ответа с {lastAnswer}. {reason}"
 
 msgid "No API keys yet."
 msgstr "Ключей API пока нет."
@@ -14471,6 +14529,9 @@ msgstr "Нет в этой версии"
 msgid "Not passed to workspaces"
 msgstr "Не передаётся в рабочие пространства"
 
+msgid "not reachable"
+msgstr "недоступен"
+
 msgid "not readable"
 msgstr "не читается"
 
@@ -14559,6 +14620,9 @@ msgstr "Сейчас ничего не ждёт вас"
 
 msgid "Nothing published in the last 30 days yet. Your rank appears once usage from this machine syncs, publishing as <0>{handle}</0>."
 msgstr "За последние 30 дней ещё ничего не опубликовано. Ваше место появится, как только синхронизируется использование с этой машины; публикация как <0>{handle}</0>."
+
+msgid "Nothing runs or waits here."
+msgstr "Здесь ничего не выполняется и не ждёт."
 
 msgid "Nothing to connect: it works on its own."
 msgstr "Подключать нечего: он работает сам."
@@ -14799,6 +14863,9 @@ msgstr "Сейчас в сети"
 
 msgid "Only {organizationName} admins can invite new people"
 msgstr "Приглашать новых людей могут только администраторы {organizationName}"
+
+msgid "only {range} your time"
+msgstr "только {range} по вашему времени"
 
 msgid "Only an organization owner can change the plan."
 msgstr "Менять тариф может только владелец организации."
@@ -15055,6 +15122,9 @@ msgstr "Открыть настройки ChatGPT"
 
 msgid "Open ChatGPT to sign in"
 msgstr "Открыть ChatGPT для входа"
+
+msgid "Open checks"
+msgstr "Открыть проверки"
 
 msgid "Open Claude Code, Codex, OpenCode, and Pi sessions as chats"
 msgstr "Открывать сеансы Claude Code, Codex, OpenCode и Pi как чаты"
@@ -15653,6 +15723,9 @@ msgstr "Вне рамок"
 
 msgid "Outcome in, software out. Humans specify intent, constraints, and budget. The factory schedules itself, ships continuously, monitors what it shipped, and rolls itself back. Most changes merge with no human in the loop, and the incident rate does not rise."
 msgstr "На входе результат, на выходе софт. Люди задают намерение, ограничения и бюджет. Фабрика сама планирует, непрерывно выпускает, следит за выпущенным и сама откатывается. Большинство изменений сливается без человека в контуре, а частота инцидентов не растёт."
+
+msgid "outcome unknown"
+msgstr "результат неизвестен"
 
 msgid "Outdated"
 msgstr "Устарел"
@@ -17236,6 +17309,9 @@ msgstr "Лимиты использования"
 msgid "Reach this Mac from anywhere via the Paradev relay, or spin up cloud workspaces. Connect from any client."
 msgstr "Достучитесь до этого Mac откуда угодно через реле Paradev или поднимите облачные рабочие области. Подключайтесь с любого клиента."
 
+msgid "reachable"
+msgstr "доступен"
+
 msgid "Reached"
 msgstr "Достигнуто"
 
@@ -17414,6 +17490,9 @@ msgstr "Чтение терминала"
 msgid "Reading the page"
 msgstr "Чтение страницы"
 
+msgid "Reading the queue…"
+msgstr "Читаем очередь…"
+
 msgid "Reading usage…"
 msgstr "Чтение данных об использовании…"
 
@@ -17494,6 +17573,9 @@ msgstr "Недавние промпты"
 
 msgid "Recently deleted"
 msgstr "Недавно удалённые"
+
+msgid "Recently finished"
+msgstr "Недавно завершённые"
 
 msgid "Recently Shipped"
 msgstr "Недавно выпущено"
@@ -18745,6 +18827,9 @@ msgstr "Работает"
 
 msgid "Running \"{name}\" now"
 msgstr "«{name}» запускается"
+
+msgid "running {elapsed}"
+msgstr "идёт {elapsed}"
 
 msgid "Running agents on this profile lose access."
 msgstr "Работающие агенты этого профиля потеряют доступ."
@@ -20785,6 +20870,9 @@ msgstr "Начало"
 msgid "Start {0} now"
 msgstr "Запустить {0} сейчас"
 
+msgid "start ~{startClock} · done ~{endClock}"
+msgstr "старт ~{startClock} · готово ~{endClock}"
+
 msgid "Start a conversation to see messages here"
 msgstr "Начните диалог, чтобы сообщения появились здесь"
 
@@ -21818,6 +21906,15 @@ msgstr "Чат остаётся как есть. Файлы, которые кт
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "Проверка {0} уже {quietFor} числится идущей без вестей. Получи её результат и запиши новое состояние."
 
+msgid "The check queue of the main checkout cannot be used: {reason}"
+msgstr "Очередь проверок основного checkout недоступна: {reason}"
+
+msgid "The check was not cancelled"
+msgstr "Проверка не отменена"
+
+msgid "The check was not moved"
+msgstr "Проверка не перемещена"
+
 msgid "The checks file is not readable."
 msgstr "Файл проверок не читается."
 
@@ -22141,6 +22238,9 @@ msgstr "Пул обновляется каждый месяц."
 msgid "The primary repository must be one of the environment's repositories"
 msgstr "Основной репозиторий должен быть одним из репозиториев окружения"
 
+msgid "The project lists no check computers."
+msgstr "В проекте нет компьютеров для проверок."
+
 msgid "The project's checkout as it is: files and branch are shared"
 msgstr "Checkout проекта как есть: файлы и ветка общие"
 
@@ -22150,6 +22250,12 @@ msgstr "Провайдер ответил {0}."
 
 msgid "The provider refused it."
 msgstr "Провайдер отклонил запрос."
+
+msgid "The queue could not be read: {problem}"
+msgstr "Не удалось прочитать очередь: {problem}"
+
+msgid "The queue could not be read: {problem}. This is how it looked at {lastRead}."
+msgstr "Не удалось прочитать очередь: {problem}. Так она выглядела в {lastRead}."
 
 msgid "The recovery period has ended. Contact support@paradev.com."
 msgstr "Период восстановления истёк. Напишите на support@paradev.com."
@@ -22655,6 +22761,9 @@ msgstr "Этот предпросмотр слишком велик для по�
 msgid "This profile is busy right now"
 msgstr "Этот профиль сейчас перегружен"
 
+msgid "This project has no check queue. A project names its read command in check-queue.json in its .paradev or .superset folder."
+msgstr "У этого проекта нет очереди проверок. Проект указывает команду чтения в check-queue.json в папке .paradev или .superset."
+
 msgid "This project is no longer available on your devices."
 msgstr "Этот проект больше недоступен на ваших устройствах."
 
@@ -22896,6 +23005,9 @@ msgstr "Чтобы возобновить разговор с агентом, в
 
 msgid "To resume another agent conversation, run this in its folder:"
 msgstr "Чтобы возобновить другой разговор с агентом, выполните это в его папке:"
+
+msgid "To show its queue, the project runs these commands from its main checkout, with your own keys. They run every few seconds while this tab is open. When a command changes, you are asked again."
+msgstr "Чтобы показать очередь, проект запускает эти команды из основного checkout с вашими ключами. Они выполняются каждые несколько секунд, пока эта вкладка открыта. Если команда изменится, мы спросим снова."
 
 msgid "Toast (Sonner)"
 msgstr "Тост (Sonner)"
@@ -23670,6 +23782,9 @@ msgstr "Обновлено {date}"
 
 msgid "Updated {key}"
 msgstr "{key} обновлено"
+
+msgid "updated {updated}"
+msgstr "обновлено {updated}"
 
 msgid "Updated {updatedRelative}"
 msgstr "Обновлено {updatedRelative}"

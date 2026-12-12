@@ -1316,6 +1316,12 @@ msgstr "{name} ist fertig"
 msgid "{name} group, {count, plural, one {# workspace} other {# workspaces}}"
 msgstr "Gruppe {name}, {count, plural, one {# Arbeitsbereich} other {# Arbeitsbereiche}}"
 
+msgid "{name} has not answered since {since}."
+msgstr "{name} antwortet seit {since} nicht."
+
+msgid "{name} has only {free} of {total} disk free."
+msgstr "{name} hat nur {free} von {total} Speicher frei."
+
 #. js-lingui-explicit-id
 msgid "serverError.plugins.marketplaceBuiltinRemove"
 msgstr "{name} ist integriert und kann nicht entfernt werden"
@@ -1357,6 +1363,9 @@ msgstr "{name} arbeitet"
 
 msgid "{name} isn't installed yet"
 msgstr "{name} ist noch nicht installiert"
+
+msgid "{name} leaves the line. The session that asked for it goes on without it and does not queue it again. This cannot be undone."
+msgstr "{name} verlässt die Warteschlange. Die Sitzung, die sie angefordert hat, macht ohne sie weiter und reiht sie nicht erneut ein. Das lässt sich nicht rückgängig machen."
 
 msgid "{name} passed"
 msgstr "{name} bestanden"
@@ -2926,6 +2935,9 @@ msgstr "Meinen Cloud-Arbeitsbereichen Zugriff auf diesen Host erlauben"
 msgid "Allow remote access to this device via relay"
 msgstr "Fernzugriff auf dieses Gerät über den Relay erlauben"
 
+msgid "Allow the check queue commands?"
+msgstr "Befehle der Prüfwarteschlange erlauben?"
+
 msgid "Allow this action?"
 msgstr "Diese Aktion zulassen?"
 
@@ -4378,6 +4390,9 @@ msgstr "Rückgängig machen geht nicht: Die Snapshots dieses Durchlaufs fehlen."
 msgid "Cancel"
 msgstr "Abbrechen"
 
+msgid "Cancel check"
+msgstr "Prüfung abbrechen"
+
 msgid "Cancel download"
 msgstr "Download abbrechen"
 
@@ -4399,6 +4414,9 @@ msgstr "Antwort abbrechen"
 msgid "Cancel the automatic resume"
 msgstr "Automatische Fortsetzung abbrechen"
 
+msgid "Cancel this check?"
+msgstr "Diese Prüfung abbrechen?"
+
 msgid "Canceled"
 msgstr "Abgebrochen"
 
@@ -4408,6 +4426,9 @@ msgstr "Abgebrochen"
 
 msgid "Canceling..."
 msgstr "Wird gekündigt..."
+
+msgid "cancelled"
+msgstr "abgebrochen"
 
 msgid "Cancelled"
 msgstr "Abgebrochen"
@@ -4756,6 +4777,10 @@ msgstr "Checkpoint · vor dem Tooltip-Refactoring"
 msgid "Checkpoint saved to {name}"
 msgstr "Checkpoint in {name} gespeichert"
 
+msgid "Checks"
+msgstr "Prüfungen"
+
+msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Prüfungen"
 
@@ -5188,6 +5213,9 @@ msgstr "Geschlossen"
 msgctxt "pull request or issue state"
 msgid "Closed"
 msgstr "Geschlossen"
+
+msgid "closed now, opens {range} your time · measured once a minute"
+msgstr "jetzt geschlossen, offen {range} deiner Zeit · einmal pro Minute gemessen"
 
 msgctxt "Paradev tool"
 msgid "Closed terminal"
@@ -7868,6 +7896,12 @@ msgstr "dev"
 msgid "Dev"
 msgstr "Dev"
 
+msgid "dev is red at {commit}."
+msgstr "dev ist rot bei {commit}."
+
+msgid "dev is red."
+msgstr "dev ist rot."
+
 msgid "Dev sign in"
 msgstr "Dev-Anmeldung"
 
@@ -9969,6 +10003,9 @@ msgstr "Free"
 msgid "Free credits"
 msgstr "Kostenloses Guthaben"
 
+msgid "Free disk"
+msgstr "Freier Speicher"
+
 msgid "Free for everyone"
 msgstr "Kostenlos für alle"
 
@@ -11660,6 +11697,9 @@ msgstr "Doku aktuell halten"
 msgid "Keep editing"
 msgstr "Weiter bearbeiten"
 
+msgid "Keep it"
+msgstr "Behalten"
+
 msgid "Keep paused"
 msgstr "Pausiert lassen"
 
@@ -12431,6 +12471,9 @@ msgstr "Ort"
 msgid "Location & checkout"
 msgstr "Speicherort & Checkout"
 
+msgid "Log"
+msgstr "Log"
+
 msgid "Log levels"
 msgstr "Log-Level"
 
@@ -12504,6 +12547,9 @@ msgstr "Installierte Browser werden gesucht…"
 
 msgid "Looking for pages"
 msgstr "Seiten werden gesucht"
+
+msgid "Looking for the check queue…"
+msgstr "Prüfwarteschlange wird gesucht …"
 
 msgid "Looking up a workspace"
 msgstr "Arbeitsbereich wird gesucht"
@@ -13154,6 +13200,9 @@ msgstr "{name} in den Hintergrund verschieben"
 msgid "Move cloud work"
 msgstr "Cloud-Arbeit umziehen"
 
+msgid "Move down"
+msgstr "Nach unten"
+
 msgid "Move focus between the main tabs and the right sidebar, and open the sidebar if it is closed"
 msgstr "Fokus zwischen den Haupt-Tabs und der rechten Seitenleiste wechseln und die Seitenleiste öffnen, falls sie geschlossen ist"
 
@@ -13195,6 +13244,12 @@ msgstr "Nach rechts verschieben"
 
 msgid "Move to Tab"
 msgstr "In Tab verschieben"
+
+msgid "Move to the front"
+msgstr "Nach vorne"
+
+msgid "Move up"
+msgstr "Nach oben"
 
 msgid "Move your agents."
 msgstr "Zieh deine Agenten um."
@@ -13654,6 +13709,9 @@ msgstr "Noch keine Agenten"
 
 msgid "No agents yet."
 msgstr "Noch keine Agenten."
+
+msgid "No answer since {lastAnswer}. {reason}"
+msgstr "Keine Antwort seit {lastAnswer}. {reason}"
 
 msgid "No API keys yet."
 msgstr "Noch keine API-Schlüssel."
@@ -14471,6 +14529,9 @@ msgstr "Nicht in dieser Version"
 msgid "Not passed to workspaces"
 msgstr "Wird nicht an Workspaces übergeben"
 
+msgid "not reachable"
+msgstr "nicht erreichbar"
+
 msgid "not readable"
 msgstr "nicht lesbar"
 
@@ -14559,6 +14620,9 @@ msgstr "Gerade braucht dich nichts"
 
 msgid "Nothing published in the last 30 days yet. Your rank appears once usage from this machine syncs, publishing as <0>{handle}</0>."
 msgstr "In den letzten 30 Tagen wurde noch nichts veröffentlicht. Dein Rang erscheint, sobald die Nutzung von diesem Rechner synchronisiert wird — Veröffentlichung als <0>{handle}</0>."
+
+msgid "Nothing runs or waits here."
+msgstr "Hier läuft und wartet nichts."
 
 msgid "Nothing to connect: it works on its own."
 msgstr "Nichts zu verbinden: Er funktioniert allein."
@@ -14799,6 +14863,9 @@ msgstr "Jetzt online"
 
 msgid "Only {organizationName} admins can invite new people"
 msgstr "Nur Admins von {organizationName} können neue Personen einladen"
+
+msgid "only {range} your time"
+msgstr "nur {range} deiner Zeit"
 
 msgid "Only an organization owner can change the plan."
 msgstr "Nur ein Inhaber der Organisation kann den Tarif ändern."
@@ -15055,6 +15122,9 @@ msgstr "ChatGPT-Einstellungen öffnen"
 
 msgid "Open ChatGPT to sign in"
 msgstr "ChatGPT zum Anmelden öffnen"
+
+msgid "Open checks"
+msgstr "Prüfungen öffnen"
 
 msgid "Open Claude Code, Codex, OpenCode, and Pi sessions as chats"
 msgstr "Claude-Code-, Codex-, OpenCode- und Pi-Sitzungen als Chats öffnen"
@@ -15653,6 +15723,9 @@ msgstr "Nicht im Umfang"
 
 msgid "Outcome in, software out. Humans specify intent, constraints, and budget. The factory schedules itself, ships continuously, monitors what it shipped, and rolls itself back. Most changes merge with no human in the loop, and the incident rate does not rise."
 msgstr "Ergebnis rein, Software raus. Menschen geben Absicht, Randbedingungen und Budget vor. Die Fabrik plant sich selbst, liefert kontinuierlich aus, überwacht, was sie ausgeliefert hat, und rollt sich selbst zurück. Die meisten Änderungen werden ohne Menschen im Ablauf gemergt, und die Störungsrate steigt nicht."
+
+msgid "outcome unknown"
+msgstr "Ergebnis unbekannt"
 
 msgid "Outdated"
 msgstr "Veraltet"
@@ -17236,6 +17309,9 @@ msgstr "Nutzungslimits"
 msgid "Reach this Mac from anywhere via the Paradev relay, or spin up cloud workspaces. Connect from any client."
 msgstr "Erreiche diesen Mac von überall über das Paradev-Relay oder starte Cloud-Arbeitsbereiche. Verbinde dich von jedem Client aus."
 
+msgid "reachable"
+msgstr "erreichbar"
+
 msgid "Reached"
 msgstr "Erreicht"
 
@@ -17414,6 +17490,9 @@ msgstr "Terminal wird gelesen"
 msgid "Reading the page"
 msgstr "Seite wird gelesen"
 
+msgid "Reading the queue…"
+msgstr "Warteschlange wird gelesen …"
+
 msgid "Reading usage…"
 msgstr "Nutzung wird gelesen …"
 
@@ -17494,6 +17573,9 @@ msgstr "Letzte Prompts"
 
 msgid "Recently deleted"
 msgstr "Kürzlich gelöscht"
+
+msgid "Recently finished"
+msgstr "Zuletzt abgeschlossen"
 
 msgid "Recently Shipped"
 msgstr "Kürzlich ausgeliefert"
@@ -18745,6 +18827,9 @@ msgstr "Läuft"
 
 msgid "Running \"{name}\" now"
 msgstr "\"{name}\" läuft jetzt"
+
+msgid "running {elapsed}"
+msgstr "läuft {elapsed}"
 
 msgid "Running agents on this profile lose access."
 msgstr "Laufende Agenten dieses Profils verlieren den Zugriff."
@@ -20785,6 +20870,9 @@ msgstr "Start"
 msgid "Start {0} now"
 msgstr "{0} jetzt starten"
 
+msgid "start ~{startClock} · done ~{endClock}"
+msgstr "Start ~{startClock} · fertig ~{endClock}"
+
 msgid "Start a conversation to see messages here"
 msgstr "Starte eine Unterhaltung, damit hier Nachrichten erscheinen"
 
@@ -21818,6 +21906,15 @@ msgstr "Der Chat bleibt, wie er ist. Dateien, die seit diesem Durchlauf jemand b
 msgid "The check {0} has said running for {quietFor} without word. Fetch its result and write the new state."
 msgstr "Die Prüfung {0} steht seit {quietFor} ohne Meldung auf laufend. Hol ihr Ergebnis und schreib den neuen Stand."
 
+msgid "The check queue of the main checkout cannot be used: {reason}"
+msgstr "Die Prüfwarteschlange des Haupt-Checkouts ist nicht nutzbar: {reason}"
+
+msgid "The check was not cancelled"
+msgstr "Die Prüfung wurde nicht abgebrochen"
+
+msgid "The check was not moved"
+msgstr "Die Prüfung wurde nicht verschoben"
+
 msgid "The checks file is not readable."
 msgstr "Die Prüfungsdatei ist nicht lesbar."
 
@@ -22141,6 +22238,9 @@ msgstr "Der Pool wird jeden Monat zurückgesetzt."
 msgid "The primary repository must be one of the environment's repositories"
 msgstr "Das primäre Repository muss eines der Repositories der Umgebung sein"
 
+msgid "The project lists no check computers."
+msgstr "Das Projekt nennt keine Prüfrechner."
+
 msgid "The project's checkout as it is: files and branch are shared"
 msgstr "Der Checkout des Projekts, wie er ist: Dateien und Branch werden geteilt"
 
@@ -22150,6 +22250,12 @@ msgstr "Der Anbieter hat mit {0} geantwortet."
 
 msgid "The provider refused it."
 msgstr "Der Anbieter hat sie abgelehnt."
+
+msgid "The queue could not be read: {problem}"
+msgstr "Die Warteschlange ließ sich nicht lesen: {problem}"
+
+msgid "The queue could not be read: {problem}. This is how it looked at {lastRead}."
+msgstr "Die Warteschlange ließ sich nicht lesen: {problem}. So sah sie um {lastRead} aus."
 
 msgid "The recovery period has ended. Contact support@paradev.com."
 msgstr "Die Wiederherstellungsfrist ist abgelaufen. Wende dich an support@paradev.com."
@@ -22655,6 +22761,9 @@ msgstr "Diese Vorschau ist zu groß zum Anzeigen."
 msgid "This profile is busy right now"
 msgstr "Dieses Profil ist gerade stark ausgelastet"
 
+msgid "This project has no check queue. A project names its read command in check-queue.json in its .paradev or .superset folder."
+msgstr "Dieses Projekt hat keine Prüfwarteschlange. Ein Projekt nennt seinen Lesebefehl in check-queue.json im Ordner .paradev oder .superset."
+
 msgid "This project is no longer available on your devices."
 msgstr "Dieses Projekt ist auf deinen Geräten nicht mehr verfügbar."
 
@@ -22896,6 +23005,9 @@ msgstr "Um eine Agent-Unterhaltung fortzusetzen, führe dies in ihrem Ordner aus
 
 msgid "To resume another agent conversation, run this in its folder:"
 msgstr "Um eine andere Agent-Unterhaltung fortzusetzen, führe dies in ihrem Ordner aus:"
+
+msgid "To show its queue, the project runs these commands from its main checkout, with your own keys. They run every few seconds while this tab is open. When a command changes, you are asked again."
+msgstr "Um seine Warteschlange zu zeigen, führt das Projekt diese Befehle aus seinem Haupt-Checkout aus, mit deinen eigenen Schlüsseln. Sie laufen alle paar Sekunden, solange dieser Tab offen ist. Ändert sich ein Befehl, wirst du erneut gefragt."
 
 msgid "Toast (Sonner)"
 msgstr "Toast (Sonner)"
@@ -23670,6 +23782,9 @@ msgstr "Aktualisiert {date}"
 
 msgid "Updated {key}"
 msgstr "{key} aktualisiert"
+
+msgid "updated {updated}"
+msgstr "aktualisiert {updated}"
 
 msgid "Updated {updatedRelative}"
 msgstr "Aktualisiert {updatedRelative}"
