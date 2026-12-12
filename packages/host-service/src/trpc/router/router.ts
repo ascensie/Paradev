@@ -4,6 +4,7 @@ import { agentToolingRouter } from "./agent-tooling";
 import { agentsRouter } from "./agents";
 import { attachmentsRouter } from "./attachments";
 import { browserRouter } from "./browser/browser";
+import { checkQueueRouter } from "./check-queue";
 import { configRouter } from "./config";
 import { filesystemRouter } from "./filesystem";
 import { gitRouter } from "./git";
@@ -47,6 +48,7 @@ export const appRouter = router({
 	sessionActions: sessionActionsRouter,
 	planProgress: planProgressRouter,
 	planMarks: planMarksRouter,
+	checkQueue: checkQueueRouter,
 	agentTooling: agentToolingRouter,
 	attachments: attachmentsRouter,
 	browser: browserRouter,
