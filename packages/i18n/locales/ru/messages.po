@@ -1652,6 +1652,9 @@ msgstr "{totalWorkspaceCount, plural, one {# рабочая область} few 
 msgid "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 msgstr "{uncommittedCount, plural, one {# файл изменён} few {# файла изменено} many {# файлов изменено} other {# файла изменено}}"
 
+msgid "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+msgstr "{undoCount, plural, one {# решение отменено} few {# решения отменены} many {# решений отменено} other {# решения отменено}}"
+
 msgid "{updatedLabel} restored to defaults"
 msgstr "{updatedLabel} восстановлен к значениям по умолчанию"
 
@@ -2137,8 +2140,17 @@ msgstr "О нас"
 msgid "About {displayName}"
 msgstr "О программе {displayName}"
 
+msgid "About check {name}: "
+msgstr "О проверке {name}: "
+
 msgid "About Paradev"
 msgstr "О Paradev"
+
+msgid "About plan {name}: "
+msgstr "О плане {name}: "
+
+msgid "About PR {name}: "
+msgstr "О PR {name}: "
 
 msgid "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
 msgstr "Около трёх недель от первого звонка до оффера, в конце оплачиваемый пробный период. На каждом этапе вы общаетесь с основателем, и ответ приходит в течение 48 часов."
@@ -2809,6 +2821,9 @@ msgstr "Все возможности рядом"
 msgid "All files exceed the maximum size."
 msgstr "Все файлы превышают максимальный размер."
 
+msgid "All good"
+msgstr "Всё хорошо"
+
 msgid "All hosts"
 msgstr "Все хосты"
 
@@ -3210,6 +3225,9 @@ msgstr "Любой, у кого есть ссылка, может просмат
 
 msgid "anything"
 msgstr "что угодно"
+
+msgid "Anything else?"
+msgstr "Что-то ещё?"
 
 msgid "Anything else? (optional)"
 msgstr "Что-нибудь ещё? (необязательно)"
@@ -4780,6 +4798,10 @@ msgstr "Контрольная точка сохранена в {name}"
 msgid "Checks"
 msgstr "Проверки"
 
+msgctxt "report section"
+msgid "Checks"
+msgstr "Проверки"
+
 msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Проверки"
@@ -4801,6 +4823,9 @@ msgstr "Проверки пропущены"
 
 msgid "Checks unavailable"
 msgstr "Проверки недоступны"
+
+msgid "Choices I made"
+msgstr "Мои решения"
 
 msgid "Choose a {pluginLabel} account"
 msgstr "Выберите аккаунт {pluginLabel}"
@@ -4921,6 +4946,9 @@ msgstr "Разберись со старыми TODO…"
 
 msgid "Clean up the workspace"
 msgstr "Убрать рабочее пространство"
+
+msgid "Cleaned up"
+msgstr "Убрано"
 
 msgid "Clear"
 msgstr "Прозрачный"
@@ -8472,6 +8500,9 @@ msgstr "У каждой поверхности своя типографика. 
 msgid "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 msgstr "Каждая рабочая область получает свою облачную машину и продолжает работать, когда ноутбук закрыт. Следите за ней с компьютера или телефона."
 
+msgid "Earlier reports"
+msgstr "Прежние отчёты"
+
 msgid "Early 2024"
 msgstr "Начало 2024"
 
@@ -9713,6 +9744,9 @@ msgstr "Завершено"
 
 msgid "Finished · unread"
 msgstr "Завершено · не прочитано"
+
+msgid "Finished or further along"
+msgstr "Готово или продвинулось"
 
 msgid "Finished without an error"
 msgstr "Завершено без ошибок"
@@ -11067,6 +11101,9 @@ msgstr "В работе"
 
 msgid "In review"
 msgstr "На ревью"
+
+msgid "In short"
+msgstr "Кратко"
 
 msgid "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
 msgstr "В десктопном приложении {appName} откройте Настройки → Удалённый доступ и включите «Разрешить удалённый доступ к этому устройству через реле»."
@@ -12918,6 +12955,9 @@ msgstr "Объединено"
 msgid "Merged by {0}"
 msgstr "Объединил {0}"
 
+msgid "Merged to dev"
+msgstr "Слито в dev"
+
 msgid "Merged, but couldn't refresh PR state. Try again in a moment"
 msgstr "Объединено, но не удалось обновить состояние PR. Повторите через мгновение"
 
@@ -13422,6 +13462,9 @@ msgstr "Сеть изменилась"
 
 msgid "Never"
 msgstr "Никогда"
+
+msgid "new"
+msgstr "новое"
 
 msgctxt "changed file badge"
 msgid "new"
@@ -14190,6 +14233,9 @@ msgstr "Пул-реквесты не найдены."
 msgid "No release notes at {url}"
 msgstr "Нет заметок о релизе по адресу {url}"
 
+msgid "No report yet."
+msgstr "Отчёта пока нет."
+
 msgid "No repositories found."
 msgstr "Репозитории не найдены."
 
@@ -14596,6 +14642,9 @@ msgstr "Примечание для сессии (необязательно)"
 
 msgid "Notes"
 msgstr "Заметки"
+
+msgid "Nothing"
+msgstr "Ничего"
 
 msgid "Nothing finished yet."
 msgstr "Пока ничего не завершено."
@@ -17315,6 +17364,9 @@ msgstr "доступен"
 msgid "Reached"
 msgstr "Достигнуто"
 
+msgid "React"
+msgstr "Ответить"
+
 msgid "React layer of the shared pane/workspace layout engine"
 msgstr "React-слой общего движка раскладки панелей и рабочих областей"
 
@@ -17502,6 +17554,9 @@ msgstr "Чтение локальной статистики…"
 msgctxt "cloud workspace status"
 msgid "Ready"
 msgstr "Готово"
+
+msgid "Ready for a release"
+msgstr "Готово к релизу"
 
 msgid "Ready for review"
 msgstr "Готово к ревью"
@@ -18085,6 +18140,10 @@ msgstr "репозиторий"
 
 msgid "Report"
 msgstr "Пожаловаться"
+
+msgctxt "the tab with the morning report"
+msgid "Report"
+msgstr "Отчёт"
 
 msgid "Report Issue"
 msgstr "Сообщить о проблеме"
@@ -19676,6 +19735,9 @@ msgstr "Конфиденциальные значения шифруются, и
 msgid "Sent"
 msgstr "Отправлено"
 
+msgid "Sent {at}"
+msgstr "Отправлено в {at}"
+
 #. placeholder {0}: grantee.email
 msgid "Sent the invite to {0} again"
 msgstr "Приглашение повторно отправлено на {0}"
@@ -20158,6 +20220,9 @@ msgstr "Показывать статус и отправлять уведомл
 
 msgid "Show text"
 msgstr "Показать текст"
+
+msgid "Show the cards"
+msgstr "Показать карточки"
 
 msgid "Show the next tab in the right sidebar without moving focus"
 msgstr "Показать следующую вкладку правой боковой панели, не перемещая фокус"
@@ -22171,6 +22236,9 @@ msgstr "Сетевое соединение изменилось"
 msgid "The next release"
 msgstr "Следующий релиз"
 
+msgid "The night"
+msgstr "Ночь"
+
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Рабочая область с открытым исходным кодом для Claude Code, Codex и любого агента. Локально или в облаке."
 
@@ -22263,6 +22331,9 @@ msgstr "Период восстановления истёк. Напишите �
 msgid "The remote branch has diverged. Pull before continuing."
 msgstr "Удалённая ветка разошлась. Получите изменения, прежде чем продолжать."
 
+msgid "The reporting session no longer runs; the answer waits for the next one."
+msgstr "Сессия, написавшая отчёт, больше не работает; ответ дождётся следующей."
+
 msgid "The request failed."
 msgstr "Запрос завершился ошибкой."
 
@@ -22305,6 +22376,9 @@ msgstr "Сессия молчит уже {elapsed}"
 
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "Сессия, которая спросила, больше не работает. Voorman берёт это на себя."
+
+msgid "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
+msgstr "Сессия, написавшая этот отчёт, больше не работает. Ваш ответ останется с отчётом, пока его не заберёт какая-нибудь сессия."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Ссылка для входа была неполной. Попробуйте ещё раз."
@@ -23321,6 +23395,9 @@ msgstr "Tufte"
 msgid "Tunnel established"
 msgstr "Туннель установлен"
 
+msgid "Turn around"
+msgstr "Отменить"
+
 msgid "Turn Fast mode on or off"
 msgstr "Включить или выключить быстрый режим"
 
@@ -23353,6 +23430,9 @@ msgstr "Превращайте обсуждения в Slack в задачи, з
 
 msgid "turn the onboarding findings into a page"
 msgstr "сделай страницу из выводов по онбордингу"
+
+msgid "turned around"
+msgstr "отменено"
 
 msgid "Turned off because its files changed"
 msgstr "Отключено, так как его файлы изменились"
@@ -24652,6 +24732,9 @@ msgstr "Где сейчас серьёзные команды"
 
 msgid "Where the industry is, honestly"
 msgstr "Где отрасль на самом деле"
+
+msgid "Where the plans stand"
+msgstr "Состояние планов"
 
 msgid "Where the repository and new worktrees live on this host."
 msgstr "Где на этом хосте находятся репозиторий и новые worktree."

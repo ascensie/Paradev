@@ -1652,6 +1652,9 @@ msgstr "{totalWorkspaceCount, plural, one {# Arbeitsbereich} other {# Arbeitsber
 msgid "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 msgstr "{uncommittedCount, plural, one {# Datei geändert} other {# Dateien geändert}}"
 
+msgid "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+msgstr "{undoCount, plural, one {# Entscheidung umgekehrt} other {# Entscheidungen umgekehrt}}"
+
 msgid "{updatedLabel} restored to defaults"
 msgstr "{updatedLabel} auf Standardwerte zurückgesetzt"
 
@@ -2137,8 +2140,17 @@ msgstr "Über uns"
 msgid "About {displayName}"
 msgstr "Über {displayName}"
 
+msgid "About check {name}: "
+msgstr "Zur Prüfung {name}: "
+
 msgid "About Paradev"
 msgstr "Über Paradev"
+
+msgid "About plan {name}: "
+msgstr "Zum Plan {name}: "
+
+msgid "About PR {name}: "
+msgstr "Zum PR {name}: "
 
 msgid "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
 msgstr "Etwa drei Wochen vom ersten Gespräch bis zum Angebot, am Ende steht bezahltes Probearbeiten. Jeder Schritt findet mit einem Gründer statt, und du bekommst innerhalb von 48 Stunden eine Rückmeldung."
@@ -2809,6 +2821,9 @@ msgstr "Alle Funktionen im Vergleich"
 msgid "All files exceed the maximum size."
 msgstr "Alle Dateien überschreiten die maximale Größe."
 
+msgid "All good"
+msgstr "Alles gut"
+
 msgid "All hosts"
 msgstr "Alle Hosts"
 
@@ -3210,6 +3225,9 @@ msgstr "Alle mit dem Link können es ansehen, angemeldet oder nicht"
 
 msgid "anything"
 msgstr "beliebig"
+
+msgid "Anything else?"
+msgstr "Sonst noch etwas?"
 
 msgid "Anything else? (optional)"
 msgstr "Noch etwas? (optional)"
@@ -4780,6 +4798,10 @@ msgstr "Checkpoint in {name} gespeichert"
 msgid "Checks"
 msgstr "Prüfungen"
 
+msgctxt "report section"
+msgid "Checks"
+msgstr "Prüfungen"
+
 msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Prüfungen"
@@ -4801,6 +4823,9 @@ msgstr "Prüfungen übersprungen"
 
 msgid "Checks unavailable"
 msgstr "Prüfungen nicht verfügbar"
+
+msgid "Choices I made"
+msgstr "Meine Entscheidungen"
 
 msgid "Choose a {pluginLabel} account"
 msgstr "{pluginLabel}-Konto auswählen"
@@ -4921,6 +4946,9 @@ msgstr "Veraltete TODOs aufräumen…"
 
 msgid "Clean up the workspace"
 msgstr "Workspace aufräumen"
+
+msgid "Cleaned up"
+msgstr "Aufgeräumt"
 
 msgid "Clear"
 msgstr "Klar"
@@ -8472,6 +8500,9 @@ msgstr "Jede Oberfläche hat ihre eigene Typografie. Änderungen erscheinen sofo
 msgid "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 msgstr "Jeder Arbeitsbereich bekommt eine eigene Cloud-Maschine und arbeitet weiter, wenn dein Laptop zugeklappt ist. Schau auf dem Desktop oder Smartphone nach dem Stand."
 
+msgid "Earlier reports"
+msgstr "Frühere Berichte"
+
 msgid "Early 2024"
 msgstr "Anfang 2024"
 
@@ -9713,6 +9744,9 @@ msgstr "Abgeschlossen"
 
 msgid "Finished · unread"
 msgstr "Fertig · ungelesen"
+
+msgid "Finished or further along"
+msgstr "Fertig oder weiter"
 
 msgid "Finished without an error"
 msgstr "Ohne Fehler abgeschlossen"
@@ -11067,6 +11101,9 @@ msgstr "In Arbeit"
 
 msgid "In review"
 msgstr "In Review"
+
+msgid "In short"
+msgstr "Kurz gesagt"
 
 msgid "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
 msgstr "Öffne in der {appName}-Desktop-App Einstellungen → Fernzugriff und aktiviere „Fernzugriff auf dieses Gerät über den Relay erlauben“."
@@ -12918,6 +12955,9 @@ msgstr "Zusammengeführt"
 msgid "Merged by {0}"
 msgstr "Zusammengeführt von {0}"
 
+msgid "Merged to dev"
+msgstr "In dev gemergt"
+
 msgid "Merged, but couldn't refresh PR state. Try again in a moment"
 msgstr "Zusammengeführt, aber der PR-Status konnte nicht aktualisiert werden. Versuch es gleich noch einmal"
 
@@ -13422,6 +13462,9 @@ msgstr "Netzwerk gewechselt"
 
 msgid "Never"
 msgstr "Nie"
+
+msgid "new"
+msgstr "neu"
 
 msgctxt "changed file badge"
 msgid "new"
@@ -14190,6 +14233,9 @@ msgstr "Keine Pull Requests gefunden."
 msgid "No release notes at {url}"
 msgstr "Keine Release Notes unter {url}"
 
+msgid "No report yet."
+msgstr "Noch kein Bericht."
+
 msgid "No repositories found."
 msgstr "Keine Repositories gefunden."
 
@@ -14596,6 +14642,9 @@ msgstr "Notiz für die Sitzung (optional)"
 
 msgid "Notes"
 msgstr "Notizen"
+
+msgid "Nothing"
+msgstr "Nichts"
 
 msgid "Nothing finished yet."
 msgstr "Noch nichts erledigt."
@@ -17315,6 +17364,9 @@ msgstr "erreichbar"
 msgid "Reached"
 msgstr "Erreicht"
 
+msgid "React"
+msgstr "Antworten"
+
 msgid "React layer of the shared pane/workspace layout engine"
 msgstr "React-Schicht der gemeinsamen Layout-Engine für Bereiche und Arbeitsbereiche"
 
@@ -17502,6 +17554,9 @@ msgstr "Lokale Nutzungsdaten werden gelesen…"
 msgctxt "cloud workspace status"
 msgid "Ready"
 msgstr "Bereit"
+
+msgid "Ready for a release"
+msgstr "Bereit für ein Release"
 
 msgid "Ready for review"
 msgstr "Bereit für Review"
@@ -18085,6 +18140,10 @@ msgstr "Repo"
 
 msgid "Report"
 msgstr "Melden"
+
+msgctxt "the tab with the morning report"
+msgid "Report"
+msgstr "Bericht"
 
 msgid "Report Issue"
 msgstr "Problem melden"
@@ -19676,6 +19735,9 @@ msgstr "Sensible Werte werden verschlüsselt und können nach dem Speichern nich
 msgid "Sent"
 msgstr "Gesendet"
 
+msgid "Sent {at}"
+msgstr "Gesendet {at}"
+
 #. placeholder {0}: grantee.email
 msgid "Sent the invite to {0} again"
 msgstr "Einladung erneut an {0} gesendet"
@@ -20158,6 +20220,9 @@ msgstr "Status anzeigen und Benachrichtigungen für diesen Agenten senden."
 
 msgid "Show text"
 msgstr "Text anzeigen"
+
+msgid "Show the cards"
+msgstr "Karten zeigen"
 
 msgid "Show the next tab in the right sidebar without moving focus"
 msgstr "Nächsten Tab in der rechten Seitenleiste anzeigen, ohne den Fokus zu verschieben"
@@ -22171,6 +22236,9 @@ msgstr "Die Netzwerkverbindung hat sich geändert"
 msgid "The next release"
 msgstr "Das nächste Release"
 
+msgid "The night"
+msgstr "Die Nacht"
+
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Der Open-Source-Arbeitsbereich für Claude Code, Codex und jeden Agenten. Lokal oder in der Cloud."
 
@@ -22263,6 +22331,9 @@ msgstr "Die Wiederherstellungsfrist ist abgelaufen. Wende dich an support@parade
 msgid "The remote branch has diverged. Pull before continuing."
 msgstr "Der Remote-Branch ist auseinandergelaufen. Pull erst, bevor du weitermachst."
 
+msgid "The reporting session no longer runs; the answer waits for the next one."
+msgstr "Die berichtende Sitzung läuft nicht mehr; die Antwort wartet auf die nächste."
+
 msgid "The request failed."
 msgstr "Die Anfrage ist fehlgeschlagen."
 
@@ -22305,6 +22376,9 @@ msgstr "Die Sitzung ist seit {elapsed} still"
 
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "Die Sitzung, die gefragt hat, läuft nicht mehr. Der Voorman übernimmt."
+
+msgid "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
+msgstr "Die Sitzung, die diesen Bericht geschrieben hat, läuft nicht mehr. Deine Antwort bleibt beim Bericht, bis eine Sitzung sie abholt."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Der Anmeldelink war unvollständig. Bitte versuche es erneut."
@@ -23321,6 +23395,9 @@ msgstr "Tufte"
 msgid "Tunnel established"
 msgstr "Tunnel aufgebaut"
 
+msgid "Turn around"
+msgstr "Umkehren"
+
 msgid "Turn Fast mode on or off"
 msgstr "Schnellmodus ein- oder ausschalten"
 
@@ -23353,6 +23430,9 @@ msgstr "Mach aus Slack-Unterhaltungen Aufgaben, starte Agenten aus deinem Arbeit
 
 msgid "turn the onboarding findings into a page"
 msgstr "mach aus den Onboarding-Ergebnissen eine Seite"
+
+msgid "turned around"
+msgstr "umgekehrt"
 
 msgid "Turned off because its files changed"
 msgstr "Deaktiviert, weil sich ihre Dateien geändert haben"
@@ -24652,6 +24732,9 @@ msgstr "Wo ernsthafte Teams stehen"
 
 msgid "Where the industry is, honestly"
 msgstr "Wo die Branche wirklich steht"
+
+msgid "Where the plans stand"
+msgstr "Stand der Pläne"
 
 msgid "Where the repository and new worktrees live on this host."
 msgstr "Wo das Repository und neue Worktrees auf diesem Host liegen."

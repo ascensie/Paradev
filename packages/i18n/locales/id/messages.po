@@ -1652,6 +1652,9 @@ msgstr "{totalWorkspaceCount, plural, one {# workspace} other {# workspace}}"
 msgid "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 msgstr "{uncommittedCount, plural, one {# file berubah} other {# file berubah}}"
 
+msgid "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+msgstr "{undoCount, plural, one {# keputusan dibalik} other {# keputusan dibalik}}"
+
 msgid "{updatedLabel} restored to defaults"
 msgstr "{updatedLabel} dipulihkan ke setelan bawaan"
 
@@ -2137,8 +2140,17 @@ msgstr "Tentang"
 msgid "About {displayName}"
 msgstr "Tentang {displayName}"
 
+msgid "About check {name}: "
+msgstr "Tentang pemeriksaan {name}: "
+
 msgid "About Paradev"
 msgstr "Tentang Paradev"
+
+msgid "About plan {name}: "
+msgstr "Tentang rencana {name}: "
+
+msgid "About PR {name}: "
+msgstr "Tentang PR {name}: "
 
 msgid "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
 msgstr "Sekitar tiga minggu dari panggilan pertama hingga penawaran, diakhiri dengan uji coba kerja berbayar. Setiap tahap bersama pendiri, dan Anda mendapat kabar dalam 48 jam."
@@ -2809,6 +2821,9 @@ msgstr "Semua fitur, berdampingan"
 msgid "All files exceed the maximum size."
 msgstr "Semua file melebihi ukuran maksimum."
 
+msgid "All good"
+msgstr "Semua baik"
+
 msgid "All hosts"
 msgstr "Semua host"
 
@@ -3210,6 +3225,9 @@ msgstr "Siapa pun yang memiliki tautan dapat melihatnya, masuk atau tidak"
 
 msgid "anything"
 msgstr "apa saja"
+
+msgid "Anything else?"
+msgstr "Ada lagi?"
 
 msgid "Anything else? (optional)"
 msgstr "Ada lagi? (opsional)"
@@ -4780,6 +4798,10 @@ msgstr "Checkpoint disimpan ke {name}"
 msgid "Checks"
 msgstr "Check"
 
+msgctxt "report section"
+msgid "Checks"
+msgstr "Pemeriksaan"
+
 msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Pemeriksaan"
@@ -4801,6 +4823,9 @@ msgstr "Check Dilewati"
 
 msgid "Checks unavailable"
 msgstr "Check tidak tersedia"
+
+msgid "Choices I made"
+msgstr "Keputusan yang saya ambil"
 
 msgid "Choose a {pluginLabel} account"
 msgstr "Pilih akun {pluginLabel}"
@@ -4921,6 +4946,9 @@ msgstr "Bereskan TODO yang basi…"
 
 msgid "Clean up the workspace"
 msgstr "Bersihkan workspace"
+
+msgid "Cleaned up"
+msgstr "Dibersihkan"
 
 msgid "Clear"
 msgstr "Bening"
@@ -8472,6 +8500,9 @@ msgstr "Tiap permukaan punya tipografinya sendiri. Perubahan langsung terlihat d
 msgid "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 msgstr "Setiap workspace mendapat mesin cloud sendiri dan tetap bekerja saat laptop Anda tertutup. Pantau dari desktop atau ponsel Anda."
 
+msgid "Earlier reports"
+msgstr "Laporan sebelumnya"
+
 msgid "Early 2024"
 msgstr "Awal 2024"
 
@@ -9713,6 +9744,9 @@ msgstr "Selesai"
 
 msgid "Finished · unread"
 msgstr "Selesai · belum dibaca"
+
+msgid "Finished or further along"
+msgstr "Selesai atau lebih maju"
 
 msgid "Finished without an error"
 msgstr "Selesai tanpa error"
@@ -11067,6 +11101,9 @@ msgstr "Sedang berjalan"
 
 msgid "In review"
 msgstr "Dalam review"
+
+msgid "In short"
+msgstr "Singkatnya"
 
 msgid "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
 msgstr "Di aplikasi desktop {appName}, buka Pengaturan → Akses Jarak Jauh dan aktifkan “Izinkan akses jarak jauh ke perangkat ini melalui relay”."
@@ -12918,6 +12955,9 @@ msgstr "Di-merge"
 msgid "Merged by {0}"
 msgstr "Di-merge oleh {0}"
 
+msgid "Merged to dev"
+msgstr "Digabung ke dev"
+
 msgid "Merged, but couldn't refresh PR state. Try again in a moment"
 msgstr "Sudah di-merge, tapi status PR tidak bisa disegarkan. Coba lagi sebentar lagi"
 
@@ -13422,6 +13462,9 @@ msgstr "Jaringan Berubah"
 
 msgid "Never"
 msgstr "Tidak pernah"
+
+msgid "new"
+msgstr "baru"
 
 msgctxt "changed file badge"
 msgid "new"
@@ -14190,6 +14233,9 @@ msgstr "Tidak ada pull request ditemukan."
 msgid "No release notes at {url}"
 msgstr "Tidak ada catatan rilis di {url}"
 
+msgid "No report yet."
+msgstr "Belum ada laporan."
+
 msgid "No repositories found."
 msgstr "Repositori tidak ditemukan."
 
@@ -14596,6 +14642,9 @@ msgstr "Catatan untuk sesi (opsional)"
 
 msgid "Notes"
 msgstr "Catatan"
+
+msgid "Nothing"
+msgstr "Tidak ada"
 
 msgid "Nothing finished yet."
 msgstr "Belum ada yang selesai."
@@ -17315,6 +17364,9 @@ msgstr "terjangkau"
 msgid "Reached"
 msgstr "Tercapai"
 
+msgid "React"
+msgstr "Tanggapi"
+
 msgid "React layer of the shared pane/workspace layout engine"
 msgstr "Lapisan React dari mesin tata letak panel/workspace bersama"
 
@@ -17502,6 +17554,9 @@ msgstr "Membaca penggunaan lokal Anda…"
 msgctxt "cloud workspace status"
 msgid "Ready"
 msgstr "Siap"
+
+msgid "Ready for a release"
+msgstr "Siap untuk rilis"
 
 msgid "Ready for review"
 msgstr "Siap direview"
@@ -18085,6 +18140,10 @@ msgstr "repo"
 
 msgid "Report"
 msgstr "Laporkan"
+
+msgctxt "the tab with the morning report"
+msgid "Report"
+msgstr "Laporan"
 
 msgid "Report Issue"
 msgstr "Laporkan Masalah"
@@ -19676,6 +19735,9 @@ msgstr "Nilai sensitif dienkripsi dan tidak dapat ditampilkan setelah disimpan."
 msgid "Sent"
 msgstr "Dikirim"
 
+msgid "Sent {at}"
+msgstr "Terkirim {at}"
+
 #. placeholder {0}: grantee.email
 msgid "Sent the invite to {0} again"
 msgstr "Undangan dikirim ulang ke {0}"
@@ -20158,6 +20220,9 @@ msgstr "Tampilkan status dan kirim notifikasi untuk agen ini."
 
 msgid "Show text"
 msgstr "Tampilkan teks"
+
+msgid "Show the cards"
+msgstr "Tampilkan kartu"
 
 msgid "Show the next tab in the right sidebar without moving focus"
 msgstr "Tampilkan tab berikutnya di sidebar kanan tanpa memindahkan fokus"
@@ -22171,6 +22236,9 @@ msgstr "Koneksi jaringan berubah"
 msgid "The next release"
 msgstr "Rilis berikutnya"
 
+msgid "The night"
+msgstr "Malam ini"
+
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Workspace open source untuk Claude Code, Codex, dan agen apa pun. Secara lokal atau di cloud."
 
@@ -22263,6 +22331,9 @@ msgstr "Masa pemulihan sudah berakhir. Hubungi support@paradev.com."
 msgid "The remote branch has diverged. Pull before continuing."
 msgstr "Branch remote sudah menyimpang. Lakukan pull sebelum melanjutkan."
 
+msgid "The reporting session no longer runs; the answer waits for the next one."
+msgstr "Sesi pelapor tidak berjalan lagi; jawaban menunggu sesi berikutnya."
+
 msgid "The request failed."
 msgstr "Permintaan gagal."
 
@@ -22305,6 +22376,9 @@ msgstr "Sesi diam selama {elapsed}"
 
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "Sesi yang bertanya sudah tidak berjalan lagi. Voorman yang melanjutkan."
+
+msgid "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
+msgstr "Sesi yang menulis laporan ini tidak berjalan lagi. Jawaban Anda tetap bersama laporan sampai ada sesi yang mengambilnya."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Tautan masuk tidak lengkap. Silakan coba lagi."
@@ -23321,6 +23395,9 @@ msgstr "Tufte"
 msgid "Tunnel established"
 msgstr "Tunnel tersambung"
 
+msgid "Turn around"
+msgstr "Balikkan"
+
 msgid "Turn Fast mode on or off"
 msgstr "Aktifkan atau nonaktifkan mode cepat"
 
@@ -23353,6 +23430,9 @@ msgstr "Ubah percakapan Slack menjadi tugas, jalankan agen dari workspace Anda, 
 
 msgid "turn the onboarding findings into a page"
 msgstr "ubah temuan onboarding menjadi halaman"
+
+msgid "turned around"
+msgstr "dibalik"
 
 msgid "Turned off because its files changed"
 msgstr "Dimatikan karena file-nya berubah"
@@ -24652,6 +24732,9 @@ msgstr "Tempat tim serius berada"
 
 msgid "Where the industry is, honestly"
 msgstr "Posisi industri, sejujurnya"
+
+msgid "Where the plans stand"
+msgstr "Posisi rencana"
 
 msgid "Where the repository and new worktrees live on this host."
 msgstr "Di mana repositori dan worktree baru berada di host ini."

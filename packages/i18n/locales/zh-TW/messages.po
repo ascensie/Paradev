@@ -1652,6 +1652,9 @@ msgstr "{totalWorkspaceCount, plural, one {#個工作區} other {#個工作區}}
 msgid "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 msgstr "{uncommittedCount, plural, one {#個檔案已更改} other {#個檔案已更改}}"
 
+msgid "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+msgstr "{undoCount, plural, one {已撤回 # 個決定} other {已撤回 # 個決定}}"
+
 msgid "{updatedLabel} restored to defaults"
 msgstr "{updatedLabel}已恢復為預設值"
 
@@ -2137,8 +2140,17 @@ msgstr "關於"
 msgid "About {displayName}"
 msgstr "關於 {displayName}"
 
+msgid "About check {name}: "
+msgstr "關於檢查 {name}："
+
 msgid "About Paradev"
 msgstr "關於Paradev"
+
+msgid "About plan {name}: "
+msgstr "關於計畫 {name}："
+
+msgid "About PR {name}: "
+msgstr "關於 PR {name}："
 
 msgid "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
 msgstr "從第一次通話到發出 offer 大約三週，最後是一次有薪工作試用。每一步都由創辦人參與，48 小時內給你回覆。"
@@ -2809,6 +2821,9 @@ msgstr "所有功能逐項對比"
 msgid "All files exceed the maximum size."
 msgstr "所有檔案都超過了大小上限。"
 
+msgid "All good"
+msgstr "都好"
+
 msgid "All hosts"
 msgstr "所有主機"
 
@@ -3210,6 +3225,9 @@ msgstr "擁有連結的任何人都可以檢視，無論是否登入"
 
 msgid "anything"
 msgstr "任意內容"
+
+msgid "Anything else?"
+msgstr "還有別的嗎？"
 
 msgid "Anything else? (optional)"
 msgstr "還有其他嗎？（選填）"
@@ -4780,6 +4798,10 @@ msgstr "已將檢查點儲存到 {name}"
 msgid "Checks"
 msgstr "檢查"
 
+msgctxt "report section"
+msgid "Checks"
+msgstr "檢查"
+
 msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "檢查"
@@ -4801,6 +4823,9 @@ msgstr "檢查已跳過"
 
 msgid "Checks unavailable"
 msgstr "檢查無法使用"
+
+msgid "Choices I made"
+msgstr "我做的決定"
 
 msgid "Choose a {pluginLabel} account"
 msgstr "選擇 {pluginLabel} 帳戶"
@@ -4921,6 +4946,9 @@ msgstr "清理過期的TODO…"
 
 msgid "Clean up the workspace"
 msgstr "清理工作區"
+
+msgid "Cleaned up"
+msgstr "已清理"
 
 msgid "Clear"
 msgstr "透明"
@@ -8472,6 +8500,9 @@ msgstr "每個介面都有各自的排版設定。更改會立即體現在即時
 msgid "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 msgstr "每個工作區都有獨立的雲端機器，筆電闔上也能繼續工作。可在桌面版或手機上查看進度。"
 
+msgid "Earlier reports"
+msgstr "較早的報告"
+
 msgid "Early 2024"
 msgstr "2024年初"
 
@@ -9713,6 +9744,9 @@ msgstr "已完成"
 
 msgid "Finished · unread"
 msgstr "已完成 · 未讀"
+
+msgid "Finished or further along"
+msgstr "已完成或有進展"
 
 msgid "Finished without an error"
 msgstr "已完成，沒有出錯"
@@ -11067,6 +11101,9 @@ msgstr "進行中"
 
 msgid "In review"
 msgstr "審查中"
+
+msgid "In short"
+msgstr "簡述"
 
 msgid "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
 msgstr "在{appName}桌面應用程式中開啟「設定 → 遠端存取」，開啟「允許遠端工作區通過中繼存取此裝置」。"
@@ -12918,6 +12955,9 @@ msgstr "已合併"
 msgid "Merged by {0}"
 msgstr "由{0}合併"
 
+msgid "Merged to dev"
+msgstr "已合併到 dev"
+
 msgid "Merged, but couldn't refresh PR state. Try again in a moment"
 msgstr "已合併，但無法重新整理PR狀態。請稍後重試"
 
@@ -13422,6 +13462,9 @@ msgstr "網路已變更"
 
 msgid "Never"
 msgstr "從未"
+
+msgid "new"
+msgstr "新"
 
 msgctxt "changed file badge"
 msgid "new"
@@ -14190,6 +14233,9 @@ msgstr "未找到拉取請求。"
 msgid "No release notes at {url}"
 msgstr "{url} 上沒有版本說明"
 
+msgid "No report yet."
+msgstr "尚無報告。"
+
 msgid "No repositories found."
 msgstr "找不到儲存庫。"
 
@@ -14596,6 +14642,9 @@ msgstr "給會話的備註（可選）"
 
 msgid "Notes"
 msgstr "筆記"
+
+msgid "Nothing"
+msgstr "無"
 
 msgid "Nothing finished yet."
 msgstr "尚無已完成的任務。"
@@ -17315,6 +17364,9 @@ msgstr "可連線"
 msgid "Reached"
 msgstr "已達到"
 
+msgid "React"
+msgstr "回覆"
+
 msgid "React layer of the shared pane/workspace layout engine"
 msgstr "共享面板/工作區佈局引擎的React層"
 
@@ -17502,6 +17554,9 @@ msgstr "正在讀取本地用量…"
 msgctxt "cloud workspace status"
 msgid "Ready"
 msgstr "就緒"
+
+msgid "Ready for a release"
+msgstr "可以發布"
 
 msgid "Ready for review"
 msgstr "待審查"
@@ -18085,6 +18140,10 @@ msgstr "儲存庫"
 
 msgid "Report"
 msgstr "檢舉"
+
+msgctxt "the tab with the morning report"
+msgid "Report"
+msgstr "報告"
 
 msgid "Report Issue"
 msgstr "報告問題"
@@ -19676,6 +19735,9 @@ msgstr "敏感值會加密，儲存後無法再顯示。"
 msgid "Sent"
 msgstr "傳送時間"
 
+msgid "Sent {at}"
+msgstr "已於 {at} 傳送"
+
 #. placeholder {0}: grantee.email
 msgid "Sent the invite to {0} again"
 msgstr "已再次向 {0} 傳送邀請"
@@ -20158,6 +20220,9 @@ msgstr "為此代理程式顯示狀態併發送通知。"
 
 msgid "Show text"
 msgstr "顯示文字"
+
+msgid "Show the cards"
+msgstr "顯示卡片"
 
 msgid "Show the next tab in the right sidebar without moving focus"
 msgstr "顯示右側邊欄中的下一個分頁，不移動焦點"
@@ -22171,6 +22236,9 @@ msgstr "網路連線已變更"
 msgid "The next release"
 msgstr "下一個發布版本"
 
+msgid "The night"
+msgstr "夜間"
+
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "開源工作區，容納Claude Code、Codex和任何代理程式。本機或雲端皆可執行。"
 
@@ -22263,6 +22331,9 @@ msgstr "恢復期已結束。請聯絡support@paradev.com。"
 msgid "The remote branch has diverged. Pull before continuing."
 msgstr "遠端分支已分叉。請先拉取再繼續。"
 
+msgid "The reporting session no longer runs; the answer waits for the next one."
+msgstr "寫報告的工作階段已不再執行；回覆會等待下一個工作階段。"
+
 msgid "The request failed."
 msgstr "請求失敗。"
 
@@ -22305,6 +22376,9 @@ msgstr "會話已沉默 {elapsed}"
 
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "提問的會話已不再執行。voorman 會接手處理。"
+
+msgid "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
+msgstr "寫此報告的工作階段已不再執行。你的回覆會留在報告中，直到有工作階段接手。"
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "登入連結不完整。請重試。"
@@ -23321,6 +23395,9 @@ msgstr "Tufte"
 msgid "Tunnel established"
 msgstr "通道已建立"
 
+msgid "Turn around"
+msgstr "撤回"
+
 msgid "Turn Fast mode on or off"
 msgstr "開啟或關閉快速模式"
 
@@ -23353,6 +23430,9 @@ msgstr "把Slack對話變成任務，從工作區執行代理程式，讓隊友�
 
 msgid "turn the onboarding findings into a page"
 msgstr "把新手引導的調查結果做成頁面"
+
+msgid "turned around"
+msgstr "已撤回"
 
 msgid "Turned off because its files changed"
 msgstr "已關閉，因為其檔案已變更"
@@ -24652,6 +24732,9 @@ msgstr "認真的團隊都在這裡"
 
 msgid "Where the industry is, honestly"
 msgstr "行業實際走到了哪裡"
+
+msgid "Where the plans stand"
+msgstr "計畫進展"
 
 msgid "Where the repository and new worktrees live on this host."
 msgstr "儲存庫和新建worktree在此主機上的位置。"

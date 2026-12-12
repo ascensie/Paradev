@@ -1652,6 +1652,9 @@ msgstr "{totalWorkspaceCount, plural, one {# çalışma alanı} other {# çalı�
 msgid "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 msgstr "{uncommittedCount, plural, one {# dosya değişti} other {# dosya değişti}}"
 
+msgid "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+msgstr "{undoCount, plural, one {# karar geri çevrildi} other {# karar geri çevrildi}}"
+
 msgid "{updatedLabel} restored to defaults"
 msgstr "{updatedLabel} varsayılanlara geri yüklendi"
 
@@ -2137,8 +2140,17 @@ msgstr "Hakkımızda"
 msgid "About {displayName}"
 msgstr "{displayName} Hakkında"
 
+msgid "About check {name}: "
+msgstr "{name} kontrolü hakkında: "
+
 msgid "About Paradev"
 msgstr "Paradev hakkında"
+
+msgid "About plan {name}: "
+msgstr "{name} planı hakkında: "
+
+msgid "About PR {name}: "
+msgstr "PR {name} hakkında: "
 
 msgid "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
 msgstr "İlk görüşmeden teklife yaklaşık üç hafta sürer ve ücretli bir deneme çalışmasıyla biter. Her adımda bir kurucuyla görüşürsünüz ve 48 saat içinde yanıt alırsınız."
@@ -2809,6 +2821,9 @@ msgstr "Tüm özellikler, yan yana"
 msgid "All files exceed the maximum size."
 msgstr "Tüm dosyalar en büyük boyutu aşıyor."
 
+msgid "All good"
+msgstr "Her şey yolunda"
+
 msgid "All hosts"
 msgstr "Tüm host'lar"
 
@@ -3210,6 +3225,9 @@ msgstr "Bağlantıya sahip herkes, oturum açmış olsun ya da olmasın görünt
 
 msgid "anything"
 msgstr "herhangi bir şey"
+
+msgid "Anything else?"
+msgstr "Başka bir şey?"
 
 msgid "Anything else? (optional)"
 msgstr "Başka bir şey var mı? (isteğe bağlı)"
@@ -4780,6 +4798,10 @@ msgstr "Kontrol noktası {name} ortamına kaydedildi"
 msgid "Checks"
 msgstr "Kontroller"
 
+msgctxt "report section"
+msgid "Checks"
+msgstr "Kontroller"
+
 msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Kontroller"
@@ -4801,6 +4823,9 @@ msgstr "Kontroller atlandı"
 
 msgid "Checks unavailable"
 msgstr "Kontroller kullanılamıyor"
+
+msgid "Choices I made"
+msgstr "Verdiğim kararlar"
 
 msgid "Choose a {pluginLabel} account"
 msgstr "Bir {pluginLabel} hesabı seçin"
@@ -4921,6 +4946,9 @@ msgstr "Eskimiş TODO'ları temizle…"
 
 msgid "Clean up the workspace"
 msgstr "Çalışma alanını temizle"
+
+msgid "Cleaned up"
+msgstr "Temizlendi"
 
 msgid "Clear"
 msgstr "Şeffaf"
@@ -8472,6 +8500,9 @@ msgstr "Her yüzeyin kendi tipografisi vardır. Değişiklikler canlı önizleme
 msgid "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 msgstr "Her çalışma alanı kendi bulut makinesini alır ve dizüstünüz kapalıyken de çalışmaya devam eder. Masaüstünden veya telefonunuzdan kontrol edin."
 
+msgid "Earlier reports"
+msgstr "Önceki raporlar"
+
 msgid "Early 2024"
 msgstr "2024 başı"
 
@@ -9713,6 +9744,9 @@ msgstr "Tamamlandı"
 
 msgid "Finished · unread"
 msgstr "Tamamlandı · okunmadı"
+
+msgid "Finished or further along"
+msgstr "Bitti veya ilerledi"
 
 msgid "Finished without an error"
 msgstr "Hata olmadan tamamlandı"
@@ -11067,6 +11101,9 @@ msgstr "Devam ediyor"
 
 msgid "In review"
 msgstr "İncelemede"
+
+msgid "In short"
+msgstr "Kısaca"
 
 msgid "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
 msgstr "{appName} masaüstü uygulamasında Ayarlar → Uzaktan erişim bölümünü açın ve “Bu cihaza röle üzerinden uzaktan erişime izin ver” seçeneğini açın."
@@ -12918,6 +12955,9 @@ msgstr "Birleştirildi"
 msgid "Merged by {0}"
 msgstr "{0} birleştirdi"
 
+msgid "Merged to dev"
+msgstr "dev'e birleştirildi"
+
 msgid "Merged, but couldn't refresh PR state. Try again in a moment"
 msgstr "Birleştirildi, ancak PR durumu yenilenemedi. Birazdan yeniden deneyin"
 
@@ -13422,6 +13462,9 @@ msgstr "Ağ değişti"
 
 msgid "Never"
 msgstr "Hiç"
+
+msgid "new"
+msgstr "yeni"
 
 msgctxt "changed file badge"
 msgid "new"
@@ -14190,6 +14233,9 @@ msgstr "Pull request bulunamadı."
 msgid "No release notes at {url}"
 msgstr "{url} adresinde sürüm notu yok"
 
+msgid "No report yet."
+msgstr "Henüz rapor yok."
+
 msgid "No repositories found."
 msgstr "Depo bulunamadı."
 
@@ -14596,6 +14642,9 @@ msgstr "Oturum için not (isteğe bağlı)"
 
 msgid "Notes"
 msgstr "Notlar"
+
+msgid "Nothing"
+msgstr "Hiçbir şey"
 
 msgid "Nothing finished yet."
 msgstr "Henüz biten bir şey yok."
@@ -17315,6 +17364,9 @@ msgstr "erişilebilir"
 msgid "Reached"
 msgstr "Ulaşıldı"
 
+msgid "React"
+msgstr "Yanıtla"
+
 msgid "React layer of the shared pane/workspace layout engine"
 msgstr "Paylaşılan bölme/çalışma alanı düzen motorunun React katmanı"
 
@@ -17502,6 +17554,9 @@ msgstr "Yerel kullanımınız okunuyor…"
 msgctxt "cloud workspace status"
 msgid "Ready"
 msgstr "Hazır"
+
+msgid "Ready for a release"
+msgstr "Sürüme hazır"
 
 msgid "Ready for review"
 msgstr "İncelemeye hazır"
@@ -18085,6 +18140,10 @@ msgstr "depo"
 
 msgid "Report"
 msgstr "Bildir"
+
+msgctxt "the tab with the morning report"
+msgid "Report"
+msgstr "Rapor"
 
 msgid "Report Issue"
 msgstr "Sorun bildir"
@@ -19676,6 +19735,9 @@ msgstr "Hassas değerler şifrelenir ve kaydedildikten sonra gösterilemez."
 msgid "Sent"
 msgstr "Gönderildi"
 
+msgid "Sent {at}"
+msgstr "{at} gönderildi"
+
 #. placeholder {0}: grantee.email
 msgid "Sent the invite to {0} again"
 msgstr "Davet {0} adresine yeniden gönderildi"
@@ -20158,6 +20220,9 @@ msgstr "Bu ajan için durum göster ve bildirim gönder."
 
 msgid "Show text"
 msgstr "Metni göster"
+
+msgid "Show the cards"
+msgstr "Kartları göster"
 
 msgid "Show the next tab in the right sidebar without moving focus"
 msgstr "Odağı taşımadan sağ kenar çubuğunda sonraki sekmeyi göster"
@@ -22171,6 +22236,9 @@ msgstr "Ağ bağlantısı değişti"
 msgid "The next release"
 msgstr "Sonraki sürüm"
 
+msgid "The night"
+msgstr "Gece"
+
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Claude Code, Codex ve her ajan için açık kaynak çalışma alanı. Yerelde veya bulutta."
 
@@ -22263,6 +22331,9 @@ msgstr "Kurtarma süresi sona erdi. support@paradev.com adresine yazın."
 msgid "The remote branch has diverged. Pull before continuing."
 msgstr "Uzak dal ayrıştı. Devam etmeden önce pull yapın."
 
+msgid "The reporting session no longer runs; the answer waits for the next one."
+msgstr "Raporu yazan oturum artık çalışmıyor; yanıt bir sonrakini bekler."
+
 msgid "The request failed."
 msgstr "İstek başarısız oldu."
 
@@ -22305,6 +22376,9 @@ msgstr "Oturum {elapsed} süredir sessiz"
 
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "Soran oturum artık çalışmıyor. Voorman devralır."
+
+msgid "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
+msgstr "Bu raporu yazan oturum artık çalışmıyor. Yanıtın, bir oturum alana kadar raporla birlikte kalır."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Oturum açma bağlantısı eksikti. Lütfen yeniden deneyin."
@@ -23321,6 +23395,9 @@ msgstr "Tufte"
 msgid "Tunnel established"
 msgstr "Tünel kuruldu"
 
+msgid "Turn around"
+msgstr "Geri çevir"
+
 msgid "Turn Fast mode on or off"
 msgstr "Hızlı modu aç veya kapat"
 
@@ -23353,6 +23430,9 @@ msgstr "Slack konuşmalarını göreve dönüştürün, çalışma alanınızdan
 
 msgid "turn the onboarding findings into a page"
 msgstr "onboarding bulgularını bir sayfaya dönüştür"
+
+msgid "turned around"
+msgstr "geri çevrildi"
 
 msgid "Turned off because its files changed"
 msgstr "Dosyaları değiştiği için kapatıldı"
@@ -24652,6 +24732,9 @@ msgstr "Ciddi takımların bulunduğu yer"
 
 msgid "Where the industry is, honestly"
 msgstr "Sektör dürüstçe nerede"
+
+msgid "Where the plans stand"
+msgstr "Planların durumu"
 
 msgid "Where the repository and new worktrees live on this host."
 msgstr "Deponun ve yeni worktree'lerin bu host'ta nerede bulunacağı."

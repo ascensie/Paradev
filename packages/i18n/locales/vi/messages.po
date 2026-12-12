@@ -1652,6 +1652,9 @@ msgstr "{totalWorkspaceCount, plural, one {# workspace} other {# workspace}}"
 msgid "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 msgstr "{uncommittedCount, plural, one {# tệp thay đổi} other {# tệp thay đổi}}"
 
+msgid "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+msgstr "{undoCount, plural, one {# lựa chọn bị đảo lại} other {# lựa chọn bị đảo lại}}"
+
 msgid "{updatedLabel} restored to defaults"
 msgstr "Đã khôi phục {updatedLabel} về mặc định"
 
@@ -2137,8 +2140,17 @@ msgstr "Giới thiệu"
 msgid "About {displayName}"
 msgstr "Giới thiệu về {displayName}"
 
+msgid "About check {name}: "
+msgstr "Về kiểm tra {name}: "
+
 msgid "About Paradev"
 msgstr "Về Paradev"
+
+msgid "About plan {name}: "
+msgstr "Về kế hoạch {name}: "
+
+msgid "About PR {name}: "
+msgstr "Về PR {name}: "
 
 msgid "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
 msgstr "Khoảng ba tuần từ cuộc gọi đầu tiên đến khi nhận offer, kết thúc bằng một đợt làm thử có trả lương. Mọi bước đều có nhà sáng lập tham gia, và bạn sẽ nhận phản hồi trong vòng 48 giờ."
@@ -2809,6 +2821,9 @@ msgstr "Toàn bộ tính năng, đặt cạnh nhau"
 msgid "All files exceed the maximum size."
 msgstr "Mọi tệp đều vượt quá kích thước tối đa."
 
+msgid "All good"
+msgstr "Ổn cả"
+
 msgid "All hosts"
 msgstr "Tất cả host"
 
@@ -3210,6 +3225,9 @@ msgstr "Bất kỳ ai có liên kết đều có thể xem, dù đã đăng nh�
 
 msgid "anything"
 msgstr "bất kỳ điều gì"
+
+msgid "Anything else?"
+msgstr "Còn gì khác không?"
 
 msgid "Anything else? (optional)"
 msgstr "Còn gì nữa không? (không bắt buộc)"
@@ -4780,6 +4798,10 @@ msgstr "Đã lưu checkpoint vào {name}"
 msgid "Checks"
 msgstr "Check"
 
+msgctxt "report section"
+msgid "Checks"
+msgstr "Kiểm tra"
+
 msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Kiểm tra"
@@ -4801,6 +4823,9 @@ msgstr "Check đã bỏ qua"
 
 msgid "Checks unavailable"
 msgstr "Không có thông tin check"
+
+msgid "Choices I made"
+msgstr "Những lựa chọn tôi đã đưa ra"
 
 msgid "Choose a {pluginLabel} account"
 msgstr "Chọn một tài khoản {pluginLabel}"
@@ -4921,6 +4946,9 @@ msgstr "Dọn các TODO cũ…"
 
 msgid "Clean up the workspace"
 msgstr "Dọn workspace"
+
+msgid "Cleaned up"
+msgstr "Đã dọn dẹp"
 
 msgid "Clear"
 msgstr "Trong suốt"
@@ -8472,6 +8500,9 @@ msgstr "Mỗi bề mặt có kiểu chữ riêng. Thay đổi hiện ra ngay tro
 msgid "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 msgstr "Mỗi không gian làm việc có một máy đám mây riêng và vẫn làm việc khi laptop của bạn đã gập. Theo dõi từ máy tính hoặc điện thoại."
 
+msgid "Earlier reports"
+msgstr "Báo cáo trước"
+
 msgid "Early 2024"
 msgstr "Đầu 2024"
 
@@ -9713,6 +9744,9 @@ msgstr "Đã xong"
 
 msgid "Finished · unread"
 msgstr "Đã xong · chưa đọc"
+
+msgid "Finished or further along"
+msgstr "Đã xong hoặc tiến thêm"
 
 msgid "Finished without an error"
 msgstr "Đã xong, không có lỗi"
@@ -11067,6 +11101,9 @@ msgstr "Đang thực hiện"
 
 msgid "In review"
 msgstr "Đang xem xét"
+
+msgid "In short"
+msgstr "Tóm tắt"
 
 msgid "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
 msgstr "Trong ứng dụng {appName} trên máy tính, mở Cài đặt → Truy cập từ xa và bật “Cho phép truy cập từ xa vào thiết bị này qua relay”."
@@ -12918,6 +12955,9 @@ msgstr "Đã merge"
 msgid "Merged by {0}"
 msgstr "Được merge bởi {0}"
 
+msgid "Merged to dev"
+msgstr "Đã gộp vào dev"
+
 msgid "Merged, but couldn't refresh PR state. Try again in a moment"
 msgstr "Đã merge, nhưng không làm mới được trạng thái PR. Hãy thử lại sau giây lát"
 
@@ -13422,6 +13462,9 @@ msgstr "Mạng đã thay đổi"
 
 msgid "Never"
 msgstr "Chưa bao giờ"
+
+msgid "new"
+msgstr "mới"
 
 msgctxt "changed file badge"
 msgid "new"
@@ -14190,6 +14233,9 @@ msgstr "Không tìm thấy pull request nào."
 msgid "No release notes at {url}"
 msgstr "Không có ghi chú phát hành tại {url}"
 
+msgid "No report yet."
+msgstr "Chưa có báo cáo."
+
 msgid "No repositories found."
 msgstr "Không tìm thấy repository."
 
@@ -14596,6 +14642,9 @@ msgstr "Ghi chú cho phiên (không bắt buộc)"
 
 msgid "Notes"
 msgstr "Ghi chú"
+
+msgid "Nothing"
+msgstr "Không có gì"
 
 msgid "Nothing finished yet."
 msgstr "Chưa có gì hoàn thành."
@@ -17315,6 +17364,9 @@ msgstr "truy cập được"
 msgid "Reached"
 msgstr "Đã đạt"
 
+msgid "React"
+msgstr "Phản hồi"
+
 msgid "React layer of the shared pane/workspace layout engine"
 msgstr "Lớp React của bộ máy bố cục khung/workspace dùng chung"
 
@@ -17502,6 +17554,9 @@ msgstr "Đang đọc mức sử dụng cục bộ của bạn…"
 msgctxt "cloud workspace status"
 msgid "Ready"
 msgstr "Sẵn sàng"
+
+msgid "Ready for a release"
+msgstr "Sẵn sàng phát hành"
 
 msgid "Ready for review"
 msgstr "Sẵn sàng review"
@@ -18083,6 +18138,10 @@ msgstr "Đang trả lời bình luận"
 msgid "repo"
 msgstr "repo"
 
+msgid "Report"
+msgstr "Báo cáo"
+
+msgctxt "the tab with the morning report"
 msgid "Report"
 msgstr "Báo cáo"
 
@@ -19676,6 +19735,9 @@ msgstr "Giá trị nhạy cảm được mã hóa và không thể hiển thị 
 msgid "Sent"
 msgstr "Đã gửi"
 
+msgid "Sent {at}"
+msgstr "Đã gửi lúc {at}"
+
 #. placeholder {0}: grantee.email
 msgid "Sent the invite to {0} again"
 msgstr "Đã gửi lại lời mời đến {0}"
@@ -20158,6 +20220,9 @@ msgstr "Hiển thị trạng thái và gửi thông báo cho agent này."
 
 msgid "Show text"
 msgstr "Hiện văn bản"
+
+msgid "Show the cards"
+msgstr "Hiện các thẻ"
 
 msgid "Show the next tab in the right sidebar without moving focus"
 msgstr "Hiển thị tab kế tiếp trong thanh bên phải mà không di chuyển tiêu điểm"
@@ -22171,6 +22236,9 @@ msgstr "Kết nối mạng đã thay đổi"
 msgid "The next release"
 msgstr "Bản phát hành tiếp theo"
 
+msgid "The night"
+msgstr "Đêm qua"
+
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Workspace mã nguồn mở cho Claude Code, Codex và mọi agent. Trên máy của bạn hoặc trên đám mây."
 
@@ -22263,6 +22331,9 @@ msgstr "Thời hạn khôi phục đã kết thúc. Hãy liên hệ support@para
 msgid "The remote branch has diverged. Pull before continuing."
 msgstr "Nhánh remote đã rẽ nhánh khác. Hãy pull trước khi tiếp tục."
 
+msgid "The reporting session no longer runs; the answer waits for the next one."
+msgstr "Phiên viết báo cáo không còn chạy; câu trả lời sẽ chờ phiên tiếp theo."
+
 msgid "The request failed."
 msgstr "Yêu cầu thất bại."
 
@@ -22305,6 +22376,9 @@ msgstr "Phiên im lặng đã {elapsed}"
 
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "Phiên đã hỏi không còn chạy nữa. Voorman sẽ xử lý tiếp."
+
+msgid "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
+msgstr "Phiên viết báo cáo này không còn chạy. Câu trả lời của bạn sẽ ở lại với báo cáo cho đến khi có phiên nhận nó."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Liên kết đăng nhập không đầy đủ. Vui lòng thử lại."
@@ -23321,6 +23395,9 @@ msgstr "Tufte"
 msgid "Tunnel established"
 msgstr "Đã thiết lập tunnel"
 
+msgid "Turn around"
+msgstr "Đảo lại"
+
 msgid "Turn Fast mode on or off"
 msgstr "Bật hoặc tắt chế độ nhanh"
 
@@ -23353,6 +23430,9 @@ msgstr "Biến hội thoại Slack thành tác vụ, chạy agent từ workspace
 
 msgid "turn the onboarding findings into a page"
 msgstr "biến kết quả nghiên cứu onboarding thành một trang"
+
+msgid "turned around"
+msgstr "đã đảo lại"
 
 msgid "Turned off because its files changed"
 msgstr "Đã tắt vì các tệp của tiện ích đã thay đổi"
@@ -24652,6 +24732,9 @@ msgstr "Nơi các đội nghiêm túc đang đứng"
 
 msgid "Where the industry is, honestly"
 msgstr "Ngành đang ở đâu, nói thật"
+
+msgid "Where the plans stand"
+msgstr "Tình trạng kế hoạch"
 
 msgid "Where the repository and new worktrees live on this host."
 msgstr "Nơi repository và các worktree mới nằm trên host này."

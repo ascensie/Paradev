@@ -1652,6 +1652,9 @@ msgstr "{totalWorkspaceCount, plural, one {#个工作区} other {#个工作区}}
 msgid "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 msgstr "{uncommittedCount, plural, one {#个文件已更改} other {#个文件已更改}}"
 
+msgid "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+msgstr "{undoCount, plural, one {已撤回 # 个决定} other {已撤回 # 个决定}}"
+
 msgid "{updatedLabel} restored to defaults"
 msgstr "{updatedLabel}已恢复为默认值"
 
@@ -2137,8 +2140,17 @@ msgstr "关于"
 msgid "About {displayName}"
 msgstr "关于 {displayName}"
 
+msgid "About check {name}: "
+msgstr "关于检查 {name}："
+
 msgid "About Paradev"
 msgstr "关于Paradev"
+
+msgid "About plan {name}: "
+msgstr "关于计划 {name}："
+
+msgid "About PR {name}: "
+msgstr "关于 PR {name}："
 
 msgid "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
 msgstr "从第一次通话到发出 offer 大约三周，最后是一次带薪工作试用。每一步都由创始人参与，48 小时内给你答复。"
@@ -2809,6 +2821,9 @@ msgstr "所有功能逐项对比"
 msgid "All files exceed the maximum size."
 msgstr "所有文件都超过了大小上限。"
 
+msgid "All good"
+msgstr "都好"
+
 msgid "All hosts"
 msgstr "所有主机"
 
@@ -3210,6 +3225,9 @@ msgstr "拥有链接的任何人都可以查看，无论是否登录"
 
 msgid "anything"
 msgstr "任意内容"
+
+msgid "Anything else?"
+msgstr "还有别的吗？"
 
 msgid "Anything else? (optional)"
 msgstr "还有别的吗？（选填）"
@@ -4780,6 +4798,10 @@ msgstr "已将检查点保存到 {name}"
 msgid "Checks"
 msgstr "检查"
 
+msgctxt "report section"
+msgid "Checks"
+msgstr "检查"
+
 msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "检查"
@@ -4801,6 +4823,9 @@ msgstr "检查已跳过"
 
 msgid "Checks unavailable"
 msgstr "检查不可用"
+
+msgid "Choices I made"
+msgstr "我做的决定"
 
 msgid "Choose a {pluginLabel} account"
 msgstr "选择 {pluginLabel} 账户"
@@ -4921,6 +4946,9 @@ msgstr "清理过期的TODO…"
 
 msgid "Clean up the workspace"
 msgstr "清理工作区"
+
+msgid "Cleaned up"
+msgstr "已清理"
 
 msgid "Clear"
 msgstr "透明"
@@ -8472,6 +8500,9 @@ msgstr "每个界面都有各自的排版设置。更改会立即体现在实时
 msgid "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 msgstr "每个工作区都有独立的云端机器，笔记本合上也能继续工作。可在桌面端或手机上查看进度。"
 
+msgid "Earlier reports"
+msgstr "更早的报告"
+
 msgid "Early 2024"
 msgstr "2024年初"
 
@@ -9713,6 +9744,9 @@ msgstr "已完成"
 
 msgid "Finished · unread"
 msgstr "已完成 · 未读"
+
+msgid "Finished or further along"
+msgstr "已完成或有进展"
 
 msgid "Finished without an error"
 msgstr "已完成，没有出错"
@@ -11067,6 +11101,9 @@ msgstr "进行中"
 
 msgid "In review"
 msgstr "审查中"
+
+msgid "In short"
+msgstr "简述"
 
 msgid "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
 msgstr "在{appName}桌面应用中打开“设置 → 远程访问”，开启“允许通过中继远程访问本设备”。"
@@ -12918,6 +12955,9 @@ msgstr "已合并"
 msgid "Merged by {0}"
 msgstr "由{0}合并"
 
+msgid "Merged to dev"
+msgstr "已合并到 dev"
+
 msgid "Merged, but couldn't refresh PR state. Try again in a moment"
 msgstr "已合并，但无法刷新PR状态。请稍后重试"
 
@@ -13422,6 +13462,9 @@ msgstr "网络已变更"
 
 msgid "Never"
 msgstr "从未"
+
+msgid "new"
+msgstr "新"
 
 msgctxt "changed file badge"
 msgid "new"
@@ -14190,6 +14233,9 @@ msgstr "未找到拉取请求。"
 msgid "No release notes at {url}"
 msgstr "{url} 上没有版本说明"
 
+msgid "No report yet."
+msgstr "暂无报告。"
+
 msgid "No repositories found."
 msgstr "未找到仓库。"
 
@@ -14596,6 +14642,9 @@ msgstr "给会话的备注（可选）"
 
 msgid "Notes"
 msgstr "笔记"
+
+msgid "Nothing"
+msgstr "无"
 
 msgid "Nothing finished yet."
 msgstr "暂无已完成的任务。"
@@ -17315,6 +17364,9 @@ msgstr "可连接"
 msgid "Reached"
 msgstr "已达到"
 
+msgid "React"
+msgstr "回复"
+
 msgid "React layer of the shared pane/workspace layout engine"
 msgstr "共享面板/工作区布局引擎的React层"
 
@@ -17502,6 +17554,9 @@ msgstr "正在读取本地用量…"
 msgctxt "cloud workspace status"
 msgid "Ready"
 msgstr "就绪"
+
+msgid "Ready for a release"
+msgstr "可以发布"
 
 msgid "Ready for review"
 msgstr "待审查"
@@ -18085,6 +18140,10 @@ msgstr "仓库"
 
 msgid "Report"
 msgstr "举报"
+
+msgctxt "the tab with the morning report"
+msgid "Report"
+msgstr "报告"
 
 msgid "Report Issue"
 msgstr "报告问题"
@@ -19676,6 +19735,9 @@ msgstr "敏感值会加密，保存后无法再显示。"
 msgid "Sent"
 msgstr "发送时间"
 
+msgid "Sent {at}"
+msgstr "已于 {at} 发送"
+
 #. placeholder {0}: grantee.email
 msgid "Sent the invite to {0} again"
 msgstr "已再次向 {0} 发送邀请"
@@ -20158,6 +20220,9 @@ msgstr "为此智能体显示状态并发送通知。"
 
 msgid "Show text"
 msgstr "显示文本"
+
+msgid "Show the cards"
+msgstr "显示卡片"
 
 msgid "Show the next tab in the right sidebar without moving focus"
 msgstr "显示右侧边栏中的下一个标签页，不移动焦点"
@@ -22171,6 +22236,9 @@ msgstr "网络连接已变更"
 msgid "The next release"
 msgstr "下一个发布版本"
 
+msgid "The night"
+msgstr "夜间"
+
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "开源工作区，容纳Claude Code、Codex和任何智能体。本地或云端皆可运行。"
 
@@ -22263,6 +22331,9 @@ msgstr "恢复期已结束。请联系support@paradev.com。"
 msgid "The remote branch has diverged. Pull before continuing."
 msgstr "远程分支已分叉。请先拉取再继续。"
 
+msgid "The reporting session no longer runs; the answer waits for the next one."
+msgstr "写报告的会话已不再运行；回复会等待下一个会话。"
+
 msgid "The request failed."
 msgstr "请求失败。"
 
@@ -22305,6 +22376,9 @@ msgstr "会话已沉默 {elapsed}"
 
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "提问的会话已不再运行。voorman 会接手处理。"
+
+msgid "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
+msgstr "写此报告的会话已不再运行。你的回复会留在报告中，直到有会话接手。"
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "登录链接不完整。请重试。"
@@ -23321,6 +23395,9 @@ msgstr "Tufte"
 msgid "Tunnel established"
 msgstr "隧道已建立"
 
+msgid "Turn around"
+msgstr "撤回"
+
 msgid "Turn Fast mode on or off"
 msgstr "开启或关闭快速模式"
 
@@ -23353,6 +23430,9 @@ msgstr "把Slack对话变成任务，从工作区运行智能体，让队友在�
 
 msgid "turn the onboarding findings into a page"
 msgstr "把新手引导的调研结果做成页面"
+
+msgid "turned around"
+msgstr "已撤回"
 
 msgid "Turned off because its files changed"
 msgstr "已关闭，因为其文件已更改"
@@ -24652,6 +24732,9 @@ msgstr "认真的团队都在这里"
 
 msgid "Where the industry is, honestly"
 msgstr "行业实际走到了哪里"
+
+msgid "Where the plans stand"
+msgstr "计划进展"
 
 msgid "Where the repository and new worktrees live on this host."
 msgstr "仓库和新建worktree在此主机上的位置。"

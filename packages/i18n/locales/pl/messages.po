@@ -1652,6 +1652,9 @@ msgstr "{totalWorkspaceCount, plural, one {# obszar roboczy} few {# obszary robo
 msgid "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 msgstr "{uncommittedCount, plural, one {# zmieniony plik} few {# zmienione pliki} many {# zmienionych plików} other {# zmienionego pliku}}"
 
+msgid "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+msgstr "{undoCount, plural, one {# decyzja odwrócona} few {# decyzje odwrócone} many {# decyzji odwróconych} other {# decyzji odwróconej}}"
+
 msgid "{updatedLabel} restored to defaults"
 msgstr "{updatedLabel} przywrócono do ustawień domyślnych"
 
@@ -2137,8 +2140,17 @@ msgstr "O nas"
 msgid "About {displayName}"
 msgstr "{displayName} – informacje"
 
+msgid "About check {name}: "
+msgstr "O kontroli {name}: "
+
 msgid "About Paradev"
 msgstr "O Paradev"
+
+msgid "About plan {name}: "
+msgstr "O planie {name}: "
+
+msgid "About PR {name}: "
+msgstr "O PR {name}: "
 
 msgid "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
 msgstr "Około trzech tygodni od pierwszej rozmowy do oferty, a na koniec płatna praca próbna. Każdy etap prowadzi założyciel, a odpowiedź dostajesz w ciągu 48 godzin."
@@ -2809,6 +2821,9 @@ msgstr "Wszystkie funkcje obok siebie"
 msgid "All files exceed the maximum size."
 msgstr "Wszystkie pliki przekraczają maksymalny rozmiar."
 
+msgid "All good"
+msgstr "Wszystko dobrze"
+
 msgid "All hosts"
 msgstr "Wszystkie hosty"
 
@@ -3210,6 +3225,9 @@ msgstr "Każdy, kto ma link, może to zobaczyć, zalogowany lub nie"
 
 msgid "anything"
 msgstr "cokolwiek"
+
+msgid "Anything else?"
+msgstr "Coś jeszcze?"
 
 msgid "Anything else? (optional)"
 msgstr "Coś jeszcze? (opcjonalnie)"
@@ -4780,6 +4798,10 @@ msgstr "Punkt kontrolny zapisany w {name}"
 msgid "Checks"
 msgstr "Kontrole"
 
+msgctxt "report section"
+msgid "Checks"
+msgstr "Kontrole"
+
 msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Kontrole"
@@ -4801,6 +4823,9 @@ msgstr "Kontrole pominięte"
 
 msgid "Checks unavailable"
 msgstr "Kontrole niedostępne"
+
+msgid "Choices I made"
+msgstr "Moje decyzje"
 
 msgid "Choose a {pluginLabel} account"
 msgstr "Wybierz konto {pluginLabel}"
@@ -4921,6 +4946,9 @@ msgstr "Uporządkuj nieaktualne TODO…"
 
 msgid "Clean up the workspace"
 msgstr "Posprzątaj przestrzeń roboczą"
+
+msgid "Cleaned up"
+msgstr "Posprzątane"
 
 msgid "Clear"
 msgstr "Przezroczysty"
@@ -8472,6 +8500,9 @@ msgstr "Każda powierzchnia ma własną typografię. Zmiany widać od razu w pod
 msgid "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 msgstr "Każdy obszar roboczy dostaje własną maszynę w chmurze i działa dalej, gdy laptop jest zamknięty. Sprawdzaj postępy na komputerze lub telefonie."
 
+msgid "Earlier reports"
+msgstr "Wcześniejsze raporty"
+
 msgid "Early 2024"
 msgstr "Początek 2024"
 
@@ -9713,6 +9744,9 @@ msgstr "Zakończono"
 
 msgid "Finished · unread"
 msgstr "Zakończone · nieprzeczytane"
+
+msgid "Finished or further along"
+msgstr "Ukończone lub dalej"
 
 msgid "Finished without an error"
 msgstr "Zakończono bez błędu"
@@ -11067,6 +11101,9 @@ msgstr "W toku"
 
 msgid "In review"
 msgstr "W recenzji"
+
+msgid "In short"
+msgstr "W skrócie"
 
 msgid "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
 msgstr "W aplikacji {appName} na komputerze otwórz Ustawienia → Dostęp zdalny i włącz „Zezwól na zdalny dostęp do tego urządzenia przez przekaźnik”."
@@ -12918,6 +12955,9 @@ msgstr "Scalone"
 msgid "Merged by {0}"
 msgstr "Scalone przez {0}"
 
+msgid "Merged to dev"
+msgstr "Scalone do dev"
+
 msgid "Merged, but couldn't refresh PR state. Try again in a moment"
 msgstr "Scalono, ale nie udało się odświeżyć stanu PR. Spróbuj za chwilę"
 
@@ -13422,6 +13462,9 @@ msgstr "Sieć się zmieniła"
 
 msgid "Never"
 msgstr "Nigdy"
+
+msgid "new"
+msgstr "nowe"
 
 msgctxt "changed file badge"
 msgid "new"
@@ -14190,6 +14233,9 @@ msgstr "Nie znaleziono pull requestów."
 msgid "No release notes at {url}"
 msgstr "Brak informacji o wydaniu pod {url}"
 
+msgid "No report yet."
+msgstr "Brak raportu."
+
 msgid "No repositories found."
 msgstr "Nie znaleziono repozytoriów."
 
@@ -14596,6 +14642,9 @@ msgstr "Notatka dla sesji (opcjonalnie)"
 
 msgid "Notes"
 msgstr "Notatki"
+
+msgid "Nothing"
+msgstr "Nic"
 
 msgid "Nothing finished yet."
 msgstr "Nic jeszcze nie ukończono."
@@ -17315,6 +17364,9 @@ msgstr "dostępny"
 msgid "Reached"
 msgstr "Osiągnięto"
 
+msgid "React"
+msgstr "Odpowiedz"
+
 msgid "React layer of the shared pane/workspace layout engine"
 msgstr "Warstwa Reacta wspólnego silnika układu paneli i obszarów roboczych"
 
@@ -17502,6 +17554,9 @@ msgstr "Odczytywanie lokalnego zużycia…"
 msgctxt "cloud workspace status"
 msgid "Ready"
 msgstr "Gotowy"
+
+msgid "Ready for a release"
+msgstr "Gotowe do wydania"
 
 msgid "Ready for review"
 msgstr "Gotowe do przeglądu"
@@ -18085,6 +18140,10 @@ msgstr "repo"
 
 msgid "Report"
 msgstr "Zgłoś"
+
+msgctxt "the tab with the morning report"
+msgid "Report"
+msgstr "Raport"
 
 msgid "Report Issue"
 msgstr "Zgłoś problem"
@@ -19676,6 +19735,9 @@ msgstr "Wartości poufne są szyfrowane i po zapisaniu nie można ich wyświetli
 msgid "Sent"
 msgstr "Wysłano"
 
+msgid "Sent {at}"
+msgstr "Wysłano {at}"
+
 #. placeholder {0}: grantee.email
 msgid "Sent the invite to {0} again"
 msgstr "Ponownie wysłano zaproszenie do: {0}"
@@ -20158,6 +20220,9 @@ msgstr "Pokazuj status i wysyłaj powiadomienia dla tego agenta."
 
 msgid "Show text"
 msgstr "Pokaż tekst"
+
+msgid "Show the cards"
+msgstr "Pokaż karty"
 
 msgid "Show the next tab in the right sidebar without moving focus"
 msgstr "Pokaż następną kartę w prawym pasku bocznym bez przenoszenia fokusu"
@@ -22171,6 +22236,9 @@ msgstr "Połączenie sieciowe się zmieniło"
 msgid "The next release"
 msgstr "Następne wydanie"
 
+msgid "The night"
+msgstr "Noc"
+
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Otwartoźródłowy obszar roboczy dla Claude Code, Codex i dowolnego agenta. Lokalnie lub w chmurze."
 
@@ -22263,6 +22331,9 @@ msgstr "Okres odzyskiwania dobiegł końca. Napisz na support@paradev.com."
 msgid "The remote branch has diverged. Pull before continuing."
 msgstr "Zdalna gałąź się rozjechała. Pobierz zmiany przed kontynuowaniem."
 
+msgid "The reporting session no longer runs; the answer waits for the next one."
+msgstr "Sesja, która napisała raport, już nie działa; odpowiedź poczeka na następną."
+
 msgid "The request failed."
 msgstr "Żądanie nie powiodło się."
 
@@ -22305,6 +22376,9 @@ msgstr "Sesja milczy od {elapsed}"
 
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "Sesja, która zapytała, już nie działa. Voorman to przejmuje."
+
+msgid "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
+msgstr "Sesja, która napisała ten raport, już nie działa. Twoja odpowiedź zostaje przy raporcie, dopóki jakaś sesja jej nie odbierze."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Link logowania był niepełny. Spróbuj ponownie."
@@ -23321,6 +23395,9 @@ msgstr "Tufte"
 msgid "Tunnel established"
 msgstr "Tunel nawiązany"
 
+msgid "Turn around"
+msgstr "Odwróć"
+
 msgid "Turn Fast mode on or off"
 msgstr "Włącz lub wyłącz tryb szybki"
 
@@ -23353,6 +23430,9 @@ msgstr "Zamieniaj rozmowy na Slacku w zadania, uruchamiaj agentów ze swojego ob
 
 msgid "turn the onboarding findings into a page"
 msgstr "zrób stronę z wniosków o onboardingu"
+
+msgid "turned around"
+msgstr "odwrócone"
 
 msgid "Turned off because its files changed"
 msgstr "Wyłączone, ponieważ zmieniły się jego pliki"
@@ -24652,6 +24732,9 @@ msgstr "Tu są poważne zespoły"
 
 msgid "Where the industry is, honestly"
 msgstr "Gdzie naprawdę jest branża"
+
+msgid "Where the plans stand"
+msgstr "Stan planów"
 
 msgid "Where the repository and new worktrees live on this host."
 msgstr "Gdzie na tym hoście znajduje się repozytorium i nowe worktree."

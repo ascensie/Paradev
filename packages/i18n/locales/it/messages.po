@@ -1652,6 +1652,9 @@ msgstr "{totalWorkspaceCount, plural, one {# workspace} other {# workspace}}"
 msgid "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 msgstr "{uncommittedCount, plural, one {# file modificato} other {# file modificati}}"
 
+msgid "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+msgstr "{undoCount, plural, one {# scelta ribaltata} other {# scelte ribaltate}}"
+
 msgid "{updatedLabel} restored to defaults"
 msgstr "{updatedLabel} ripristinato ai valori predefiniti"
 
@@ -2137,8 +2140,17 @@ msgstr "Chi siamo"
 msgid "About {displayName}"
 msgstr "Informazioni su {displayName}"
 
+msgid "About check {name}: "
+msgstr "Sul controllo {name}: "
+
 msgid "About Paradev"
 msgstr "Chi è Paradev"
+
+msgid "About plan {name}: "
+msgstr "Sul piano {name}: "
+
+msgid "About PR {name}: "
+msgstr "Sulla PR {name}: "
 
 msgid "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
 msgstr "Circa tre settimane dalla prima chiamata all'offerta, con una prova di lavoro retribuita alla fine. Ogni fase è con un fondatore, e ricevi una risposta entro 48 ore."
@@ -2809,6 +2821,9 @@ msgstr "Tutte le funzioni, a confronto"
 msgid "All files exceed the maximum size."
 msgstr "Tutti i file superano la dimensione massima."
 
+msgid "All good"
+msgstr "Tutto ok"
+
 msgid "All hosts"
 msgstr "Tutti gli host"
 
@@ -3210,6 +3225,9 @@ msgstr "Chiunque abbia il link può vederlo, con o senza accesso"
 
 msgid "anything"
 msgstr "qualsiasi cosa"
+
+msgid "Anything else?"
+msgstr "Altro?"
 
 msgid "Anything else? (optional)"
 msgstr "Altro? (facoltativo)"
@@ -4780,6 +4798,10 @@ msgstr "Checkpoint salvato in {name}"
 msgid "Checks"
 msgstr "Controlli"
 
+msgctxt "report section"
+msgid "Checks"
+msgstr "Controlli"
+
 msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Controlli"
@@ -4801,6 +4823,9 @@ msgstr "Controlli saltati"
 
 msgid "Checks unavailable"
 msgstr "Controlli non disponibili"
+
+msgid "Choices I made"
+msgstr "Scelte che ho fatto"
 
 msgid "Choose a {pluginLabel} account"
 msgstr "Scegli un account {pluginLabel}"
@@ -4921,6 +4946,9 @@ msgstr "Ripulisci i TODO obsoleti…"
 
 msgid "Clean up the workspace"
 msgstr "Pulisci il workspace"
+
+msgid "Cleaned up"
+msgstr "Ripulito"
 
 msgid "Clear"
 msgstr "Trasparente"
@@ -8472,6 +8500,9 @@ msgstr "Ogni superficie ha la sua tipografia. Le modifiche compaiono subito nell
 msgid "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 msgstr "Ogni spazio di lavoro ha la sua macchina cloud e continua a lavorare anche a portatile chiuso. Controllalo da desktop o telefono."
 
+msgid "Earlier reports"
+msgstr "Report precedenti"
+
 msgid "Early 2024"
 msgstr "Inizio 2024"
 
@@ -9713,6 +9744,9 @@ msgstr "Completato"
 
 msgid "Finished · unread"
 msgstr "Terminato · non letto"
+
+msgid "Finished or further along"
+msgstr "Finito o avanzato"
 
 msgid "Finished without an error"
 msgstr "Finito senza errori"
@@ -11067,6 +11101,9 @@ msgstr "In corso"
 
 msgid "In review"
 msgstr "In revisione"
+
+msgid "In short"
+msgstr "In breve"
 
 msgid "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
 msgstr "Nell'app desktop di {appName}, apri Impostazioni → Accesso remoto e attiva “Consenti l'accesso remoto a questo dispositivo tramite relay”."
@@ -12918,6 +12955,9 @@ msgstr "Unita"
 msgid "Merged by {0}"
 msgstr "Unita da {0}"
 
+msgid "Merged to dev"
+msgstr "Unito in dev"
+
 msgid "Merged, but couldn't refresh PR state. Try again in a moment"
 msgstr "Unita, ma non è stato possibile aggiornare lo stato della PR. Riprova tra poco"
 
@@ -13422,6 +13462,9 @@ msgstr "Rete cambiata"
 
 msgid "Never"
 msgstr "Mai"
+
+msgid "new"
+msgstr "nuovo"
 
 msgctxt "changed file badge"
 msgid "new"
@@ -14190,6 +14233,9 @@ msgstr "Nessuna pull request trovata."
 msgid "No release notes at {url}"
 msgstr "Nessuna nota di rilascio su {url}"
 
+msgid "No report yet."
+msgstr "Ancora nessun report."
+
 msgid "No repositories found."
 msgstr "Nessun repository trovato."
 
@@ -14596,6 +14642,9 @@ msgstr "Nota per la sessione (facoltativo)"
 
 msgid "Notes"
 msgstr "Note"
+
+msgid "Nothing"
+msgstr "Niente"
 
 msgid "Nothing finished yet."
 msgstr "Ancora niente di completato."
@@ -17315,6 +17364,9 @@ msgstr "raggiungibile"
 msgid "Reached"
 msgstr "Raggiunto"
 
+msgid "React"
+msgstr "Rispondi"
+
 msgid "React layer of the shared pane/workspace layout engine"
 msgstr "Livello React del motore di layout condiviso di pannelli e workspace"
 
@@ -17502,6 +17554,9 @@ msgstr "Lettura dell'utilizzo locale…"
 msgctxt "cloud workspace status"
 msgid "Ready"
 msgstr "Pronto"
+
+msgid "Ready for a release"
+msgstr "Pronto per un rilascio"
 
 msgid "Ready for review"
 msgstr "Pronto per la revisione"
@@ -18085,6 +18140,10 @@ msgstr "repo"
 
 msgid "Report"
 msgstr "Segnala"
+
+msgctxt "the tab with the morning report"
+msgid "Report"
+msgstr "Report"
 
 msgid "Report Issue"
 msgstr "Segnala un problema"
@@ -19676,6 +19735,9 @@ msgstr "I valori sensibili sono cifrati e non possono essere mostrati dopo il sa
 msgid "Sent"
 msgstr "Inviato"
 
+msgid "Sent {at}"
+msgstr "Inviato alle {at}"
+
 #. placeholder {0}: grantee.email
 msgid "Sent the invite to {0} again"
 msgstr "Invito inviato di nuovo a {0}"
@@ -20158,6 +20220,9 @@ msgstr "Mostra lo stato e invia notifiche per questo agente."
 
 msgid "Show text"
 msgstr "Mostra testo"
+
+msgid "Show the cards"
+msgstr "Mostra le schede"
 
 msgid "Show the next tab in the right sidebar without moving focus"
 msgstr "Mostra la scheda successiva nella barra laterale destra senza spostare il focus"
@@ -22171,6 +22236,9 @@ msgstr "La connessione di rete è cambiata"
 msgid "The next release"
 msgstr "Il prossimo rilascio"
 
+msgid "The night"
+msgstr "La notte"
+
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Il workspace open source per Claude Code, Codex e qualsiasi agente. In locale o nel cloud."
 
@@ -22263,6 +22331,9 @@ msgstr "Il periodo di recupero è terminato. Contatta support@paradev.com."
 msgid "The remote branch has diverged. Pull before continuing."
 msgstr "Il branch remoto è divergente. Fai pull prima di continuare."
 
+msgid "The reporting session no longer runs; the answer waits for the next one."
+msgstr "La sessione che ha scritto il report non è più attiva; la risposta aspetta la prossima."
+
 msgid "The request failed."
 msgstr "La richiesta non è riuscita."
 
@@ -22305,6 +22376,9 @@ msgstr "La sessione è silenziosa da {elapsed}"
 
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "La sessione che ha chiesto non è più in esecuzione. Il voorman se ne occupa."
+
+msgid "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
+msgstr "La sessione che ha scritto questo report non è più attiva. La tua risposta resta con il report finché una sessione non la prende."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Il link di accesso era incompleto. Riprova."
@@ -23321,6 +23395,9 @@ msgstr "Tufte"
 msgid "Tunnel established"
 msgstr "Tunnel stabilito"
 
+msgid "Turn around"
+msgstr "Ribalta"
+
 msgid "Turn Fast mode on or off"
 msgstr "Attiva o disattiva la modalità veloce"
 
@@ -23353,6 +23430,9 @@ msgstr "Trasforma le conversazioni Slack in task, esegui agenti dal tuo workspac
 
 msgid "turn the onboarding findings into a page"
 msgstr "trasforma i risultati sull'onboarding in una pagina"
+
+msgid "turned around"
+msgstr "ribaltata"
 
 msgid "Turned off because its files changed"
 msgstr "Disattivata perché i suoi file sono cambiati"
@@ -24652,6 +24732,9 @@ msgstr "Dove sono i team seri"
 
 msgid "Where the industry is, honestly"
 msgstr "Dov'è il settore, onestamente"
+
+msgid "Where the plans stand"
+msgstr "A che punto sono i piani"
 
 msgid "Where the repository and new worktrees live on this host."
 msgstr "Dove si trovano il repository e i nuovi worktree su questo host."

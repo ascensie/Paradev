@@ -1652,6 +1652,9 @@ msgstr "{totalWorkspaceCount, plural, one {#件のワークスペース} other {
 msgid "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 msgstr "{uncommittedCount, plural, one {#件のファイルが変更されました} other {#件のファイルが変更されました}}"
 
+msgid "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+msgstr "{undoCount, plural, one {# 件の判断を取り消し} other {# 件の判断を取り消し}}"
+
 msgid "{updatedLabel} restored to defaults"
 msgstr "{updatedLabel}をデフォルトに復元しました"
 
@@ -2137,8 +2140,17 @@ msgstr "会社概要"
 msgid "About {displayName}"
 msgstr "{displayName}について"
 
+msgid "About check {name}: "
+msgstr "チェック {name} について: "
+
 msgid "About Paradev"
 msgstr "Paradevについて"
+
+msgid "About plan {name}: "
+msgstr "プラン {name} について: "
+
+msgid "About PR {name}: "
+msgstr "PR {name} について: "
 
 msgid "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
 msgstr "最初の面談からオファーまで約3週間で、最後は有給のワークトライアルです。すべてのステップを創業者が担当し、48時間以内にご連絡します。"
@@ -2809,6 +2821,9 @@ msgstr "全機能を並べて比較"
 msgid "All files exceed the maximum size."
 msgstr "すべてのファイルが最大サイズを超えています。"
 
+msgid "All good"
+msgstr "問題なし"
+
 msgid "All hosts"
 msgstr "すべてのホスト"
 
@@ -3210,6 +3225,9 @@ msgstr "リンクを知っている人は誰でも、サインインしていな
 
 msgid "anything"
 msgstr "何でも"
+
+msgid "Anything else?"
+msgstr "ほかに何かありますか？"
 
 msgid "Anything else? (optional)"
 msgstr "他にありますか？（任意）"
@@ -4780,6 +4798,10 @@ msgstr "{name} にチェックポイントを保存しました"
 msgid "Checks"
 msgstr "チェック"
 
+msgctxt "report section"
+msgid "Checks"
+msgstr "チェック"
+
 msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "チェック"
@@ -4801,6 +4823,9 @@ msgstr "チェックをスキップ"
 
 msgid "Checks unavailable"
 msgstr "チェックを取得できません"
+
+msgid "Choices I made"
+msgstr "自分で決めたこと"
 
 msgid "Choose a {pluginLabel} account"
 msgstr "{pluginLabel} アカウントを選択"
@@ -4921,6 +4946,9 @@ msgstr "古いTODOを整理…"
 
 msgid "Clean up the workspace"
 msgstr "ワークスペースを片付ける"
+
+msgid "Cleaned up"
+msgstr "片付けたもの"
 
 msgid "Clear"
 msgstr "クリア"
@@ -8472,6 +8500,9 @@ msgstr "サーフェスごとに独自のタイポグラフィがあります。
 msgid "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 msgstr "ワークスペースごとに専用のクラウドマシンが割り当てられ、ノートパソコンを閉じても動き続けます。デスクトップやスマートフォンから様子を確認できます。"
 
+msgid "Earlier reports"
+msgstr "以前のレポート"
+
 msgid "Early 2024"
 msgstr "2024年前半"
 
@@ -9713,6 +9744,9 @@ msgstr "完了"
 
 msgid "Finished · unread"
 msgstr "完了 · 未読"
+
+msgid "Finished or further along"
+msgstr "完了または進んだもの"
 
 msgid "Finished without an error"
 msgstr "エラーなく完了しました"
@@ -11067,6 +11101,9 @@ msgstr "進行中"
 
 msgid "In review"
 msgstr "レビュー中"
+
+msgid "In short"
+msgstr "要約"
 
 msgid "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
 msgstr "{appName}デスクトップアプリで設定 → リモートアクセスを開き、「リレー経由でこのデバイスへのリモートアクセスを許可」をオンにしてください。"
@@ -12918,6 +12955,9 @@ msgstr "マージ済み"
 msgid "Merged by {0}"
 msgstr "{0}がマージ"
 
+msgid "Merged to dev"
+msgstr "dev にマージ"
+
 msgid "Merged, but couldn't refresh PR state. Try again in a moment"
 msgstr "マージしましたが、PRの状態を更新できませんでした。少し待って再試行してください"
 
@@ -13422,6 +13462,9 @@ msgstr "ネットワークが変更されました"
 
 msgid "Never"
 msgstr "未使用"
+
+msgid "new"
+msgstr "新着"
 
 msgctxt "changed file badge"
 msgid "new"
@@ -14190,6 +14233,9 @@ msgstr "プルリクエストが見つかりません。"
 msgid "No release notes at {url}"
 msgstr "{url} にリリースノートがありません"
 
+msgid "No report yet."
+msgstr "まだレポートはありません。"
+
 msgid "No repositories found."
 msgstr "リポジトリが見つかりません。"
 
@@ -14596,6 +14642,9 @@ msgstr "セッションへのメモ（任意）"
 
 msgid "Notes"
 msgstr "ノート"
+
+msgid "Nothing"
+msgstr "なし"
 
 msgid "Nothing finished yet."
 msgstr "完了したものはまだありません。"
@@ -17315,6 +17364,9 @@ msgstr "接続可"
 msgid "Reached"
 msgstr "到達"
 
+msgid "React"
+msgstr "返信"
+
 msgid "React layer of the shared pane/workspace layout engine"
 msgstr "共有のペイン/ワークスペースレイアウトエンジンのReact層"
 
@@ -17502,6 +17554,9 @@ msgstr "ローカルの使用量を読み取り中…"
 msgctxt "cloud workspace status"
 msgid "Ready"
 msgstr "準備完了"
+
+msgid "Ready for a release"
+msgstr "リリース準備完了"
 
 msgid "Ready for review"
 msgstr "レビュー可能"
@@ -18085,6 +18140,10 @@ msgstr "リポジトリ"
 
 msgid "Report"
 msgstr "報告"
+
+msgctxt "the tab with the morning report"
+msgid "Report"
+msgstr "レポート"
 
 msgid "Report Issue"
 msgstr "問題を報告"
@@ -19676,6 +19735,9 @@ msgstr "機密値は暗号化され、保存後は表示できません。"
 msgid "Sent"
 msgstr "送信日"
 
+msgid "Sent {at}"
+msgstr "{at} に送信済み"
+
 #. placeholder {0}: grantee.email
 msgid "Sent the invite to {0} again"
 msgstr "{0}に招待を再送信しました"
@@ -20158,6 +20220,9 @@ msgstr "このエージェントのステータス表示と通知を有効にし
 
 msgid "Show text"
 msgstr "テキストを表示"
+
+msgid "Show the cards"
+msgstr "カードを表示"
 
 msgid "Show the next tab in the right sidebar without moving focus"
 msgstr "フォーカスを移動せずに右サイドバーの次のタブを表示"
@@ -22171,6 +22236,9 @@ msgstr "ネットワーク接続が変更されました"
 msgid "The next release"
 msgstr "次のリリース"
 
+msgid "The night"
+msgstr "夜間"
+
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Claude Code、Codex、そしてあらゆるエージェントのための、オープンソースのワークスペース。ローカルでもクラウドでも。"
 
@@ -22263,6 +22331,9 @@ msgstr "復元期間は終了しました。support@paradev.comまでご連絡�
 msgid "The remote branch has diverged. Pull before continuing."
 msgstr "リモートブランチが分岐しています。続ける前にpullしてください。"
 
+msgid "The reporting session no longer runs; the answer waits for the next one."
+msgstr "レポートを書いたセッションは終了しています。返信は次のセッションを待ちます。"
+
 msgid "The request failed."
 msgstr "リクエストに失敗しました。"
 
@@ -22305,6 +22376,9 @@ msgstr "セッションは {elapsed} 静かです"
 
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "質問したセッションはもう実行されていません。Voorman が引き継ぎます。"
+
+msgid "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
+msgstr "このレポートを書いたセッションは終了しています。返信は、どこかのセッションが受け取るまでレポートに残ります。"
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "サインインリンクが不完全でした。もう一度お試しください。"
@@ -23321,6 +23395,9 @@ msgstr "Tufte"
 msgid "Tunnel established"
 msgstr "トンネル確立"
 
+msgid "Turn around"
+msgstr "取り消す"
+
 msgid "Turn Fast mode on or off"
 msgstr "高速モードのオン/オフを切り替え"
 
@@ -23353,6 +23430,9 @@ msgstr "Slackの会話をタスクに変え、ワークスペースからエー�
 
 msgid "turn the onboarding findings into a page"
 msgstr "オンボーディングの調査結果をページにして"
+
+msgid "turned around"
+msgstr "取り消し済み"
 
 msgid "Turned off because its files changed"
 msgstr "ファイルが変更されたためオフになっています"
@@ -24652,6 +24732,9 @@ msgstr "本気のチームの現在地"
 
 msgid "Where the industry is, honestly"
 msgstr "業界の現在地、正直なところ"
+
+msgid "Where the plans stand"
+msgstr "プランの状況"
 
 msgid "Where the repository and new worktrees live on this host."
 msgstr "このホスト上でリポジトリと新規ワークツリーを置く場所。"

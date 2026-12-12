@@ -1652,6 +1652,9 @@ msgstr "{totalWorkspaceCount, plural, one {# werkruimte} other {# werkruimtes}}"
 msgid "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 msgstr "{uncommittedCount, plural, one {# bestand gewijzigd} other {# bestanden gewijzigd}}"
 
+msgid "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+msgstr "{undoCount, plural, one {# keuze omgedraaid} other {# keuzes omgedraaid}}"
+
 msgid "{updatedLabel} restored to defaults"
 msgstr "{updatedLabel} teruggezet naar standaardwaarden"
 
@@ -2137,8 +2140,17 @@ msgstr "Over ons"
 msgid "About {displayName}"
 msgstr "Over {displayName}"
 
+msgid "About check {name}: "
+msgstr "Over controle {name}: "
+
 msgid "About Paradev"
 msgstr "Over Paradev"
+
+msgid "About plan {name}: "
+msgstr "Over plan {name}: "
+
+msgid "About PR {name}: "
+msgstr "Over PR {name}: "
 
 msgid "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
 msgstr "Ongeveer drie weken van eerste gesprek tot aanbod, afgesloten met een betaalde proefweek. Elke stap is met een oprichter, en je hoort binnen 48 uur van ons."
@@ -2809,6 +2821,9 @@ msgstr "Alle functies naast elkaar"
 msgid "All files exceed the maximum size."
 msgstr "Alle bestanden zijn groter dan de maximale grootte."
 
+msgid "All good"
+msgstr "Goed zo"
+
 msgid "All hosts"
 msgstr "Alle hosts"
 
@@ -3210,6 +3225,9 @@ msgstr "Iedereen met de link kan het bekijken, ingelogd of niet"
 
 msgid "anything"
 msgstr "wat dan ook"
+
+msgid "Anything else?"
+msgstr "Iets anders?"
 
 msgid "Anything else? (optional)"
 msgstr "Nog iets? (optioneel)"
@@ -4780,6 +4798,10 @@ msgstr "Checkpoint opgeslagen in {name}"
 msgid "Checks"
 msgstr "Checks"
 
+msgctxt "report section"
+msgid "Checks"
+msgstr "Controles"
+
 msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Controles"
@@ -4801,6 +4823,9 @@ msgstr "Checks overgeslagen"
 
 msgid "Checks unavailable"
 msgstr "Checks niet beschikbaar"
+
+msgid "Choices I made"
+msgstr "Keuzes die ik maakte"
 
 msgid "Choose a {pluginLabel} account"
 msgstr "Kies een {pluginLabel}-account"
@@ -4921,6 +4946,9 @@ msgstr "Ruim verouderde TODO's op…"
 
 msgid "Clean up the workspace"
 msgstr "Werkruimte opruimen"
+
+msgid "Cleaned up"
+msgstr "Opgeruimd"
 
 msgid "Clear"
 msgstr "Helder"
@@ -8472,6 +8500,9 @@ msgstr "Elk oppervlak heeft zijn eigen typografie. Wijzigingen zie je meteen in 
 msgid "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 msgstr "Elke werkruimte krijgt een eigen cloudmachine en werkt door als je laptop dicht is. Kijk mee op je desktop of telefoon."
 
+msgid "Earlier reports"
+msgstr "Eerdere rapporten"
+
 msgid "Early 2024"
 msgstr "Begin 2024"
 
@@ -9713,6 +9744,9 @@ msgstr "Voltooid"
 
 msgid "Finished · unread"
 msgstr "Klaar · ongelezen"
+
+msgid "Finished or further along"
+msgstr "Afgerond of verder"
 
 msgid "Finished without an error"
 msgstr "Klaar zonder fout"
@@ -11067,6 +11101,9 @@ msgstr "Bezig"
 
 msgid "In review"
 msgstr "In review"
+
+msgid "In short"
+msgstr "Kort"
 
 msgid "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
 msgstr "Open in de {appName}-desktopapp Instellingen → Externe toegang en zet “Externe toegang tot dit apparaat via de relay toestaan” aan."
@@ -12918,6 +12955,9 @@ msgstr "Gemerged"
 msgid "Merged by {0}"
 msgstr "Gemerged door {0}"
 
+msgid "Merged to dev"
+msgstr "Naar dev"
+
 msgid "Merged, but couldn't refresh PR state. Try again in a moment"
 msgstr "Gemerged, maar de PR-status kon niet worden ververst. Probeer het zo opnieuw"
 
@@ -13422,6 +13462,9 @@ msgstr "Netwerk gewijzigd"
 
 msgid "Never"
 msgstr "Nooit"
+
+msgid "new"
+msgstr "nieuw"
 
 msgctxt "changed file badge"
 msgid "new"
@@ -14190,6 +14233,9 @@ msgstr "Geen pull requests gevonden."
 msgid "No release notes at {url}"
 msgstr "Geen releasenotes op {url}"
 
+msgid "No report yet."
+msgstr "Nog geen rapport."
+
 msgid "No repositories found."
 msgstr "Geen repositories gevonden."
 
@@ -14596,6 +14642,9 @@ msgstr "Opmerking voor de sessie (optioneel)"
 
 msgid "Notes"
 msgstr "Notities"
+
+msgid "Nothing"
+msgstr "Niets"
 
 msgid "Nothing finished yet."
 msgstr "Nog niets afgerond."
@@ -17315,6 +17364,9 @@ msgstr "bereikbaar"
 msgid "Reached"
 msgstr "Bereikt"
 
+msgid "React"
+msgstr "Reageer"
+
 msgid "React layer of the shared pane/workspace layout engine"
 msgstr "React-laag van de gedeelde lay-outengine voor panelen/werkruimtes"
 
@@ -17502,6 +17554,9 @@ msgstr "Je lokale gebruik wordt gelezen…"
 msgctxt "cloud workspace status"
 msgid "Ready"
 msgstr "Gereed"
+
+msgid "Ready for a release"
+msgstr "Klaar voor een release"
 
 msgid "Ready for review"
 msgstr "Klaar voor review"
@@ -18085,6 +18140,10 @@ msgstr "repo"
 
 msgid "Report"
 msgstr "Melden"
+
+msgctxt "the tab with the morning report"
+msgid "Report"
+msgstr "Rapport"
 
 msgid "Report Issue"
 msgstr "Probleem melden"
@@ -19676,6 +19735,9 @@ msgstr "Gevoelige waarden worden versleuteld en kunnen na het opslaan niet meer 
 msgid "Sent"
 msgstr "Verstuurd"
 
+msgid "Sent {at}"
+msgstr "Verstuurd {at}"
+
 #. placeholder {0}: grantee.email
 msgid "Sent the invite to {0} again"
 msgstr "Uitnodiging opnieuw verstuurd naar {0}"
@@ -20158,6 +20220,9 @@ msgstr "Status tonen en meldingen sturen voor deze agent."
 
 msgid "Show text"
 msgstr "Tekst tonen"
+
+msgid "Show the cards"
+msgstr "Toon de kaarten"
 
 msgid "Show the next tab in the right sidebar without moving focus"
 msgstr "Het volgende tabblad in de rechterzijbalk tonen zonder de focus te verplaatsen"
@@ -22171,6 +22236,9 @@ msgstr "De netwerkverbinding is gewijzigd"
 msgid "The next release"
 msgstr "De volgende release"
 
+msgid "The night"
+msgstr "De nacht"
+
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "De open-source werkruimte voor Claude Code, Codex en elke andere agent. Lokaal of in de cloud."
 
@@ -22263,6 +22331,9 @@ msgstr "De herstelperiode is voorbij. Neem contact op via support@paradev.com."
 msgid "The remote branch has diverged. Pull before continuing."
 msgstr "De remote branch is uiteengelopen. Pull voordat je verdergaat."
 
+msgid "The reporting session no longer runs; the answer waits for the next one."
+msgstr "De sessie die het rapport schreef, loopt niet meer; het antwoord wacht op de volgende."
+
 msgid "The request failed."
 msgstr "Het verzoek is mislukt."
 
@@ -22305,6 +22376,9 @@ msgstr "De sessie is stil sinds {elapsed}"
 
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "De sessie die het vroeg, draait niet meer. De voorman neemt het over."
+
+msgid "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
+msgstr "De sessie die dit rapport schreef, loopt niet meer. Je antwoord blijft bij het rapport tot een sessie het oppakt."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "De inloglink was onvolledig. Probeer het opnieuw."
@@ -23321,6 +23395,9 @@ msgstr "Tufte"
 msgid "Tunnel established"
 msgstr "Tunnel opgezet"
 
+msgid "Turn around"
+msgstr "Draai om"
+
 msgid "Turn Fast mode on or off"
 msgstr "Snelle modus in- of uitschakelen"
 
@@ -23353,6 +23430,9 @@ msgstr "Zet Slack-gesprekken om in taken, laat agents draaien vanuit je werkruim
 
 msgid "turn the onboarding findings into a page"
 msgstr "maak van de onboarding-bevindingen een pagina"
+
+msgid "turned around"
+msgstr "omgedraaid"
 
 msgid "Turned off because its files changed"
 msgstr "Uitgeschakeld omdat de bestanden zijn gewijzigd"
@@ -24652,6 +24732,9 @@ msgstr "Waar serieuze teams staan"
 
 msgid "Where the industry is, honestly"
 msgstr "Waar de sector staat, eerlijk gezegd"
+
+msgid "Where the plans stand"
+msgstr "Stand van de plannen"
 
 msgid "Where the repository and new worktrees live on this host."
 msgstr "Waar de repository en nieuwe worktrees op deze host staan."

@@ -1652,6 +1652,9 @@ msgstr "{totalWorkspaceCount, plural, one {# workspace} other {# workspaces}}"
 msgid "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 msgstr "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 
+msgid "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+msgstr "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+
 msgid "{updatedLabel} restored to defaults"
 msgstr "{updatedLabel} restored to defaults"
 
@@ -2137,8 +2140,17 @@ msgstr "About"
 msgid "About {displayName}"
 msgstr "About {displayName}"
 
+msgid "About check {name}: "
+msgstr "About check {name}: "
+
 msgid "About Paradev"
 msgstr "About Paradev"
+
+msgid "About plan {name}: "
+msgstr "About plan {name}: "
+
+msgid "About PR {name}: "
+msgstr "About PR {name}: "
 
 msgid "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
 msgstr "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
@@ -2809,6 +2821,9 @@ msgstr "All features, side by side"
 msgid "All files exceed the maximum size."
 msgstr "All files exceed the maximum size."
 
+msgid "All good"
+msgstr "All good"
+
 msgid "All hosts"
 msgstr "All hosts"
 
@@ -3210,6 +3225,9 @@ msgstr "Anyone with the link can view it, signed in or not"
 
 msgid "anything"
 msgstr "anything"
+
+msgid "Anything else?"
+msgstr "Anything else?"
 
 msgid "Anything else? (optional)"
 msgstr "Anything else? (optional)"
@@ -4780,6 +4798,10 @@ msgstr "Checkpoint saved to {name}"
 msgid "Checks"
 msgstr "Checks"
 
+msgctxt "report section"
+msgid "Checks"
+msgstr "Checks"
+
 msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Checks"
@@ -4801,6 +4823,9 @@ msgstr "Checks Skipped"
 
 msgid "Checks unavailable"
 msgstr "Checks unavailable"
+
+msgid "Choices I made"
+msgstr "Choices I made"
 
 msgid "Choose a {pluginLabel} account"
 msgstr "Choose a {pluginLabel} account"
@@ -4921,6 +4946,9 @@ msgstr "Clean up stale TODOs…"
 
 msgid "Clean up the workspace"
 msgstr "Clean up the workspace"
+
+msgid "Cleaned up"
+msgstr "Cleaned up"
 
 msgid "Clear"
 msgstr "Clear"
@@ -8472,6 +8500,9 @@ msgstr "Each surface has its own typography. Changes appear immediately in the l
 msgid "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 msgstr "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 
+msgid "Earlier reports"
+msgstr "Earlier reports"
+
 msgid "Early 2024"
 msgstr "Early 2024"
 
@@ -9713,6 +9744,9 @@ msgstr "Finished"
 
 msgid "Finished · unread"
 msgstr "Finished · unread"
+
+msgid "Finished or further along"
+msgstr "Finished or further along"
 
 msgid "Finished without an error"
 msgstr "Finished without an error"
@@ -11067,6 +11101,9 @@ msgstr "In Progress"
 
 msgid "In review"
 msgstr "In review"
+
+msgid "In short"
+msgstr "In short"
 
 msgid "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
 msgstr "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
@@ -12918,6 +12955,9 @@ msgstr "Merged"
 msgid "Merged by {0}"
 msgstr "Merged by {0}"
 
+msgid "Merged to dev"
+msgstr "Merged to dev"
+
 msgid "Merged, but couldn't refresh PR state. Try again in a moment"
 msgstr "Merged, but couldn't refresh PR state. Try again in a moment"
 
@@ -13422,6 +13462,9 @@ msgstr "Network Changed"
 
 msgid "Never"
 msgstr "Never"
+
+msgid "new"
+msgstr "new"
 
 msgctxt "changed file badge"
 msgid "new"
@@ -14190,6 +14233,9 @@ msgstr "No pull requests found."
 msgid "No release notes at {url}"
 msgstr "No release notes at {url}"
 
+msgid "No report yet."
+msgstr "No report yet."
+
 msgid "No repositories found."
 msgstr "No repositories found."
 
@@ -14596,6 +14642,9 @@ msgstr "Note for the session (optional)"
 
 msgid "Notes"
 msgstr "Notes"
+
+msgid "Nothing"
+msgstr "Nothing"
 
 msgid "Nothing finished yet."
 msgstr "Nothing finished yet."
@@ -17315,6 +17364,9 @@ msgstr "reachable"
 msgid "Reached"
 msgstr "Reached"
 
+msgid "React"
+msgstr "React"
+
 msgid "React layer of the shared pane/workspace layout engine"
 msgstr "React layer of the shared pane/workspace layout engine"
 
@@ -17502,6 +17554,9 @@ msgstr "Reading your local usage…"
 msgctxt "cloud workspace status"
 msgid "Ready"
 msgstr "Ready"
+
+msgid "Ready for a release"
+msgstr "Ready for a release"
 
 msgid "Ready for review"
 msgstr "Ready for review"
@@ -18083,6 +18138,10 @@ msgstr "Replying to comment"
 msgid "repo"
 msgstr "repo"
 
+msgid "Report"
+msgstr "Report"
+
+msgctxt "the tab with the morning report"
 msgid "Report"
 msgstr "Report"
 
@@ -19676,6 +19735,9 @@ msgstr "Sensitive values are encrypted and cannot be revealed in the UI after sa
 msgid "Sent"
 msgstr "Sent"
 
+msgid "Sent {at}"
+msgstr "Sent {at}"
+
 #. placeholder {0}: grantee.email
 msgid "Sent the invite to {0} again"
 msgstr "Sent the invite to {0} again"
@@ -20158,6 +20220,9 @@ msgstr "Show status and send notifications for this agent."
 
 msgid "Show text"
 msgstr "Show text"
+
+msgid "Show the cards"
+msgstr "Show the cards"
 
 msgid "Show the next tab in the right sidebar without moving focus"
 msgstr "Show the next tab in the right sidebar without moving focus"
@@ -22171,6 +22236,9 @@ msgstr "The network connection changed"
 msgid "The next release"
 msgstr "The next release"
 
+msgid "The night"
+msgstr "The night"
+
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 
@@ -22263,6 +22331,9 @@ msgstr "The recovery period has ended. Contact support@paradev.com."
 msgid "The remote branch has diverged. Pull before continuing."
 msgstr "The remote branch has diverged. Pull before continuing."
 
+msgid "The reporting session no longer runs; the answer waits for the next one."
+msgstr "The reporting session no longer runs; the answer waits for the next one."
+
 msgid "The request failed."
 msgstr "The request failed."
 
@@ -22305,6 +22376,9 @@ msgstr "The session is quiet for {elapsed}"
 
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "The session that asked is no longer running. The voorman picks it up."
+
+msgid "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
+msgstr "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "The sign-in link was incomplete. Please try again."
@@ -23321,6 +23395,9 @@ msgstr "Tufte"
 msgid "Tunnel established"
 msgstr "Tunnel established"
 
+msgid "Turn around"
+msgstr "Turn around"
+
 msgid "Turn Fast mode on or off"
 msgstr "Turn Fast mode on or off"
 
@@ -23353,6 +23430,9 @@ msgstr "Turn Slack conversations into tasks, run agents from your workspace, and
 
 msgid "turn the onboarding findings into a page"
 msgstr "turn the onboarding findings into a page"
+
+msgid "turned around"
+msgstr "turned around"
 
 msgid "Turned off because its files changed"
 msgstr "Turned off because its files changed"
@@ -24652,6 +24732,9 @@ msgstr "Where serious teams are"
 
 msgid "Where the industry is, honestly"
 msgstr "Where the industry is, honestly"
+
+msgid "Where the plans stand"
+msgstr "Where the plans stand"
 
 msgid "Where the repository and new worktrees live on this host."
 msgstr "Where the repository and new worktrees live on this host."

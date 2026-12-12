@@ -1652,6 +1652,9 @@ msgstr "{totalWorkspaceCount, plural, one {# pracovní prostor} few {# pracovní
 msgid "{uncommittedCount, plural, one {# file changed} other {# files changed}}"
 msgstr "{uncommittedCount, plural, one {# změněný soubor} few {# změněné soubory} many {# změněného souboru} other {# změněných souborů}}"
 
+msgid "{undoCount, plural, one {# choice turned around} other {# choices turned around}}"
+msgstr "{undoCount, plural, one {# volba obrácena} few {# volby obráceny} many {# volby obráceno} other {# voleb obráceno}}"
+
 msgid "{updatedLabel} restored to defaults"
 msgstr "{updatedLabel} obnoveno na výchozí"
 
@@ -2137,8 +2140,17 @@ msgstr "O nás"
 msgid "About {displayName}"
 msgstr "O aplikaci {displayName}"
 
+msgid "About check {name}: "
+msgstr "K kontrole {name}: "
+
 msgid "About Paradev"
 msgstr "O Paradev"
+
+msgid "About plan {name}: "
+msgstr "K plánu {name}: "
+
+msgid "About PR {name}: "
+msgstr "K PR {name}: "
 
 msgid "About three weeks from first call to offer, ending with a paid work trial. Every step is with a founder, and you hear back within 48 hours."
 msgstr "Zhruba tři týdny od prvního hovoru po nabídku, na konci placená zkušební spolupráce. Každý krok probíhá se zakladatelem a odpověď dostanete do 48 hodin."
@@ -2809,6 +2821,9 @@ msgstr "Všechny funkce vedle sebe"
 msgid "All files exceed the maximum size."
 msgstr "Všechny soubory překračují maximální velikost."
 
+msgid "All good"
+msgstr "Vše v pořádku"
+
 msgid "All hosts"
 msgstr "Všechny hosty"
 
@@ -3210,6 +3225,9 @@ msgstr "Kdokoli s odkazem ho může zobrazit, přihlášený i nepřihlášený"
 
 msgid "anything"
 msgstr "cokoli"
+
+msgid "Anything else?"
+msgstr "Ještě něco?"
 
 msgid "Anything else? (optional)"
 msgstr "Ještě něco? (nepovinné)"
@@ -4780,6 +4798,10 @@ msgstr "Checkpoint uložen do {name}"
 msgid "Checks"
 msgstr "Kontroly"
 
+msgctxt "report section"
+msgid "Checks"
+msgstr "Kontroly"
+
 msgctxt "the tab with the check queue"
 msgid "Checks"
 msgstr "Kontroly"
@@ -4801,6 +4823,9 @@ msgstr "Kontroly přeskočeny"
 
 msgid "Checks unavailable"
 msgstr "Kontroly nejsou dostupné"
+
+msgid "Choices I made"
+msgstr "Moje rozhodnutí"
 
 msgid "Choose a {pluginLabel} account"
 msgstr "Vyberte účet {pluginLabel}"
@@ -4921,6 +4946,9 @@ msgstr "Ukliď zastaralé TODO…"
 
 msgid "Clean up the workspace"
 msgstr "Uklidit pracovní prostor"
+
+msgid "Cleaned up"
+msgstr "Uklizeno"
 
 msgid "Clear"
 msgstr "Čirý"
@@ -8472,6 +8500,9 @@ msgstr "Každá plocha má vlastní typografii. Změny se okamžitě projeví v 
 msgid "Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from your desktop or phone."
 msgstr "Každý pracovní prostor dostane vlastní cloudový stroj a pracuje dál i se zavřeným notebookem. Stav sledujte na počítači nebo telefonu."
 
+msgid "Earlier reports"
+msgstr "Dřívější zprávy"
+
 msgid "Early 2024"
 msgstr "Zač. 2024"
 
@@ -9713,6 +9744,9 @@ msgstr "Dokončeno"
 
 msgid "Finished · unread"
 msgstr "Hotovo · nepřečteno"
+
+msgid "Finished or further along"
+msgstr "Hotovo nebo dál"
 
 msgid "Finished without an error"
 msgstr "Dokončeno bez chyby"
@@ -11067,6 +11101,9 @@ msgstr "Probíhá"
 
 msgid "In review"
 msgstr "V revizi"
+
+msgid "In short"
+msgstr "Stručně"
 
 msgid "In the {appName} desktop app, open Settings → Remote Access and turn on “Allow remote access to this device via relay”."
 msgstr "V desktopové aplikaci {appName} otevřete Nastavení → Vzdálený přístup a zapněte „Povolit vzdálený přístup k tomuto zařízení přes relay“."
@@ -12918,6 +12955,9 @@ msgstr "Sloučeno"
 msgid "Merged by {0}"
 msgstr "Sloučil {0}"
 
+msgid "Merged to dev"
+msgstr "Sloučeno do dev"
+
 msgid "Merged, but couldn't refresh PR state. Try again in a moment"
 msgstr "Sloučeno, ale nepodařilo se obnovit stav PR. Zkuste to za chvíli znovu"
 
@@ -13422,6 +13462,9 @@ msgstr "Síť se změnila"
 
 msgid "Never"
 msgstr "Nikdy"
+
+msgid "new"
+msgstr "nové"
 
 msgctxt "changed file badge"
 msgid "new"
@@ -14190,6 +14233,9 @@ msgstr "Nenalezeny žádné pull requesty."
 msgid "No release notes at {url}"
 msgstr "Žádné poznámky k vydání na {url}"
 
+msgid "No report yet."
+msgstr "Zatím žádná zpráva."
+
 msgid "No repositories found."
 msgstr "Nenalezeny žádné repozitáře."
 
@@ -14596,6 +14642,9 @@ msgstr "Poznámka pro relaci (nepovinné)"
 
 msgid "Notes"
 msgstr "Poznámky"
+
+msgid "Nothing"
+msgstr "Nic"
 
 msgid "Nothing finished yet."
 msgstr "Zatím nic dokončeného."
@@ -17315,6 +17364,9 @@ msgstr "dostupný"
 msgid "Reached"
 msgstr "Dosaženo"
 
+msgid "React"
+msgstr "Reagovat"
+
 msgid "React layer of the shared pane/workspace layout engine"
 msgstr "React vrstva sdíleného enginu rozvržení panelů/pracovních prostorů"
 
@@ -17502,6 +17554,9 @@ msgstr "Načítám vaše lokální využití…"
 msgctxt "cloud workspace status"
 msgid "Ready"
 msgstr "Připraveno"
+
+msgid "Ready for a release"
+msgstr "Připraveno k vydání"
 
 msgid "Ready for review"
 msgstr "Připraveno k revizi"
@@ -18085,6 +18140,10 @@ msgstr "repo"
 
 msgid "Report"
 msgstr "Nahlásit"
+
+msgctxt "the tab with the morning report"
+msgid "Report"
+msgstr "Zpráva"
 
 msgid "Report Issue"
 msgstr "Nahlásit problém"
@@ -19676,6 +19735,9 @@ msgstr "Citlivé hodnoty jsou šifrované a po uložení je nelze zobrazit."
 msgid "Sent"
 msgstr "Odesláno"
 
+msgid "Sent {at}"
+msgstr "Odesláno {at}"
+
 #. placeholder {0}: grantee.email
 msgid "Sent the invite to {0} again"
 msgstr "Pozvánka byla znovu odeslána na {0}"
@@ -20158,6 +20220,9 @@ msgstr "Zobrazovat stav a posílat oznámení pro tohoto agenta."
 
 msgid "Show text"
 msgstr "Zobrazit text"
+
+msgid "Show the cards"
+msgstr "Zobrazit karty"
 
 msgid "Show the next tab in the right sidebar without moving focus"
 msgstr "Zobrazit další kartu v pravém postranním panelu bez přesunu fokusu"
@@ -22171,6 +22236,9 @@ msgstr "Síťové připojení se změnilo"
 msgid "The next release"
 msgstr "Další vydání"
 
+msgid "The night"
+msgstr "Noc"
+
 msgid "The open-source workspace for Claude Code, Codex, and any agent. Locally or in the cloud."
 msgstr "Open-source pracovní prostor pro Claude Code, Codex a jakéhokoli agenta. Lokálně nebo v cloudu."
 
@@ -22263,6 +22331,9 @@ msgstr "Lhůta pro obnovení skončila. Napište na support@paradev.com."
 msgid "The remote branch has diverged. Pull before continuing."
 msgstr "Vzdálená větev se rozešla. Před pokračováním udělejte pull."
 
+msgid "The reporting session no longer runs; the answer waits for the next one."
+msgstr "Relace, která zprávu napsala, už neběží; odpověď počká na další."
+
 msgid "The request failed."
 msgstr "Požadavek selhal."
 
@@ -22305,6 +22376,9 @@ msgstr "Relace mlčí už {elapsed}"
 
 msgid "The session that asked is no longer running. The voorman picks it up."
 msgstr "Relace, která se ptala, už neběží. Převezme to voorman."
+
+msgid "The session that wrote this report no longer runs. Your answer stays with the report until a session picks it up."
+msgstr "Relace, která tuto zprávu napsala, už neběží. Vaše odpověď zůstane u zprávy, dokud ji nějaká relace nepřevezme."
 
 msgid "The sign-in link was incomplete. Please try again."
 msgstr "Přihlašovací odkaz byl neúplný. Zkuste to prosím znovu."
@@ -23321,6 +23395,9 @@ msgstr "Tufte"
 msgid "Tunnel established"
 msgstr "Tunel navázán"
 
+msgid "Turn around"
+msgstr "Obrátit"
+
 msgid "Turn Fast mode on or off"
 msgstr "Zapnout nebo vypnout rychlý režim"
 
@@ -23353,6 +23430,9 @@ msgstr "Proměňte konverzace ve Slacku v úkoly, spouštějte agenty ze svého 
 
 msgid "turn the onboarding findings into a page"
 msgstr "udělej z poznatků o onboardingu stránku"
+
+msgid "turned around"
+msgstr "obráceno"
 
 msgid "Turned off because its files changed"
 msgstr "Vypnuto, protože se změnily jeho soubory"
@@ -24652,6 +24732,9 @@ msgstr "Kde jsou seriózní týmy"
 
 msgid "Where the industry is, honestly"
 msgstr "Kde obor upřímně je"
+
+msgid "Where the plans stand"
+msgstr "Stav plánů"
 
 msgid "Where the repository and new worktrees live on this host."
 msgstr "Kde na tomto hostu leží repozitář a nové worktree."
